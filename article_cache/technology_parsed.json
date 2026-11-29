@@ -1,16 +1,16 @@
 [
   {
-    "id": "Mw==",
-    "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
-    "title": "The $2 trillion chip rally is unraveling \u2014 here's what history says comes next",
-    "summary": "Jensen Huang returned to Nvidia, and Wall Street's AI doubts are back with a vengeance.\nOn Wednesday, the index briefly dropped below last Friday's low, as Nvidia and Micron fell as much as 9% and 13%, before buyers stepped in and cut its loss to less than 1%.\nThe pain spread Wednesday morning, when the S&P 500 (^GSPC) fell more than 3% and the Nasdaq 100 (^NDX) nearly 5%.\nNvidia's board brought Jensen Huang back as CEO on Monday at the White House's urging.\nEvery one of those fades went on to break the prior Friday's low within three months, most of them within a week.",
+    "id": "Ng==",
+    "url": "https://www.businessinsider.com/elon-musk-spacex-stock-valuation-multiplanetary-sun-energy-trump-accounts-2026-11",
+    "title": "Elon Musk Says SpaceX Could Be Worth $128 Quintillion One Day",
+    "summary": "Elon Musk is going galactic with his latest claim of what SpaceX might be worth one day: $128 quintillion.\nThat's 128 billion billions, or 128 trillion millions, or 128 followed by 18 zeros: 128,000,000,000,000,000,000.\nThe IMF puts the value of the world economy at around $128 trillion.\nMusk's post suggests SpaceX could be worth a million times that much, or $128 quintillion.\n\u2014 Elon Musk (@elonmusk) November 26, 2026Musk's post implies that a single SpaceX share, worth around $127 at Wednesday's close, could one day be worth $9.5 billion or so, assuming no dilution.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-11-25T21:28:53Z",
-    "source": "Yahoo Entertainment"
+    "publishedAt": "2026-11-26T14:38:42Z",
+    "source": "Business Insider"
   },
   {
-    "id": "MTE=",
+    "id": "Nw==",
     "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
     "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
     "summary": "Meta declined a suggestion from the UK\u2019s financial regulator last week that they joint-test Muse using their sandbox, according to the watchdog\u2019s head of innovation Colin Payne.\nIt comes as regulators across the UK, including the competition and data watchdogs, warned Meta it needs to ensure its AI products comply with UK consumer protection laws.\n\u201cWe\u2019ve engaged constructively with the appropriate regulatory authorities and will continue to do so,\u201d Meta Spokesperson Matthew Pollard tells WIRED.\n\u201cIf it\u2019s going to be equally popular in the UK, we need to be able to see what it\u2019s going to do,\u201d Payne says.\n\u201cIf we have concerns, we will not hesitate to act to protect UK consumers,\u201d the CMA said in a statement.",
@@ -20,37 +20,7 @@
     "source": "Wired"
   },
   {
-    "id": "MTI=",
-    "url": "https://www.businessinsider.com/yahoo-jim-lanzone-ai-search-scout-podcast-kafka-2026-11",
-    "title": "Yahoo CEO Jim Lanzone on Using AI to Keep Users Engaged",
-    "summary": "That's because other properties have done it clumsily \u2014 shoving AI answers on top of 10 blue links, randomly pushing everything else down the page.\nIf you do it right, AI search can be really helpful.\nGoogle launched Google Finance, and Yahoo Finance is still doing really well.\nSo this isn't just altruism: If AI companies don't send traffic to websites, the websites go away and there's no new content.\nAI search leads to more questions.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-25T11:00:02Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTQ=",
-    "url": "https://www.businessinsider.com/aws-cfo-john-felton-amazon-record-220-billion-ai-push-2026-11",
-    "title": "AWS CFO John Felton explains the thinking behind Amazon\u2019s $220 billion AI spending strategy",
-    "summary": "Amazon expects record capital expenditure of roughly $220 billion this year, much of it for AWS and AI infrastructure.\nHe also explained why AWS believes the risk of moving too slowly in AI outweighs the risk of spending aggressively.\nAt Amazon, finance leaders are meant to help run the business, and that means asking how we run it better and how we add value.\nIn AI, customers commit for years, and we buy servers only a few months before they go live.\nWe knew AI was going to transform every part of our business, and I wanted to be part of that.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-25T10:00:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTk=",
-    "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
-    "title": "US financial crimes bureau discloses \u2018cybersecurity incident\u2019",
-    "summary": "It\u2019s unclear if the FinCEN breach is related.\nAmericans have been on high alert about security incidents after a series of seemingly unrelated outages earlier this month.\nAmericans have been on high alert about security incidentsFinCEN\u2019s role is to protect the financial system from illegal activity, including by combatting money laundering and terrorism financing.\nThe bureau maintains financial transaction data and distributes it for law enforcement purposes.\nFinCEN also houses reports of suspicious activity that financial institutions file as part of the Bank Secrecy Act.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-25T00:43:13Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjA=",
+    "id": "MTc=",
     "url": "https://www.businessinsider.com/firefox-head-cybersecurity-ai-models-vulnerabilities-ai-2026-11",
     "title": "Mozilla Firefox head says the company is \u2018ramping up' the time it devotes to cybersecurity issues",
     "summary": "Mozilla's Firefox chief says the pace of AI advancements is still giving his team \"enough time\" to make sure it addresses any cybersecurity vulnerabilities.\nVarma said both OpenAI and Anthropic are giving Mozilla, which is a nonprofit, \"a lot of tokens for free.\"\nOnce Mozilla's team got in touch, they realized that the Anthropic employee had found a lot more vulnerabilities.\nBeyond cybersecurity, Varma said, is finding other ways to deploy AI tools to make \"Firefox even faster\" and prevent issues like memory leaks.\nHe said he encourages his team to view AI as a tool and to \"triage\" what truly needs human attention.",
@@ -60,7 +30,7 @@
     "source": "Business Insider"
   },
   {
-    "id": "MjE=",
+    "id": "MTg=",
     "url": "https://www.entrepreneur.com/business-news/stop-using-ai-as-an-excuse-for-layoffs-heres-how-to-use-ai-to-retain-talent-instead",
     "title": "Stop Using AI as an Excuse for Layoffs. Here\u2019s How to Use AI to Retain Talent Instead",
     "summary": "Listen to this postKey Takeaways Before using AI to cut jobs, decide where your team\u2019s recovered time should go.\nEmployees embrace AI when they see it remove frustrating work, not when they fear it will replace them.\nTake one team and map how AI could change its work, then answer these four questions together before deployment.\nAI will change jobs, and some roles will change significantly as companies redesign how work gets done.\nBut leaders still control a critical decision about what they do with the capacity AI creates.",
@@ -70,27 +40,7 @@
     "source": "Entrepreneur"
   },
   {
-    "id": "MjI=",
-    "url": "https://www.businessinsider.com/google-ai-agent-access-limits-fees-gmail-drive-microsoft-copilot-2026-11",
-    "title": "Google Sets New AI Agent Access Limits and Fees for Gmail, Drive",
-    "summary": "The search giant announced new limits on how often AI agents can access Gmail, Google Drive, Calendar, and other popular workplace software.\nMicrosoft, for example, could impose similar charges on independent AI agents accessing Outlook, Word, Excel, and other workplace applications.\nBusiness Insider asked Google whether its own AI agents will face the new limits and charges or be exempt.\nAI agents like these promise to transform how people work by operating software on their behalf.\nThe companies building the future of AI agents are about to discover that someone else owns the digital toll roads.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-25T18:13:40Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MjQ=",
-    "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space",
-    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company\u2019s \u201cStarmind\u201d initiative.\nWith several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency has granted for a full \u201cconstellation\u201d of AI satellites.\nSpaceX has described its Starmind project as a way to \u201ccapture solar energy in space to power\u201d AI capabilities on Earth.\nGoogle has already taken its first steps toward putting compute into space, with the launch of a \u201cProject Suncatcher\u201d AI server satellite last month.\nJeff Bezos\u2019 Blue Origin will carry out the first dedicated heavy-lift launch for Project Suncatcher in 2029.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-25T17:44:57Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjU=",
+    "id": "MTk=",
     "url": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
     "title": "Here\u2019s Everything You Can Do With With the New Gemini AI on Android Auto",
     "summary": "Google Assistant is being replaced by Google\u2019s more advanced Gemini AI across all platforms, and that includes Android Auto.\nIf you've used Gemini before on your phone, on the web, or somewhere else, then you're going to know the extras that it brings over Google Assistant.\nHere's what the upgraded app can do specifically when you're traveling on the road.\nIf you tell Gemini to \u201cread my last message,\u201d it'll speak it out for you and give you the opportunity to reply.\nYou can also specify the app, otherwise Google Messages will be used by default\u2014Google Chat and WhatsApp are among the others that are supported.",
@@ -100,17 +50,7 @@
     "source": "Wired"
   },
   {
-    "id": "MjY=",
-    "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-    "title": "Nothing offers a full look at its AI earbuds and charging case",
-    "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release.\nThe Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.\nLike the Ear 3, the Ear Note\u2019s microphone-equipped case comes with a \u201cTalk\u201d button that you can use to record your own voice.\nThere\u2019s also a new \u201cRecord\u201d button that can record and transcribe your conversations.\nApple also brought AI capabilities to its Watch Series 12, allowing Siri to listen to your conversations and generate recaps.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-25T16:00:59Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "Mjc=",
+    "id": "MjA=",
     "url": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
     "title": "Now Google\u2019s Familiar Faces AI feature works on Walmart\u2019s $35 smart home camera too",
     "summary": "Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\nPosts from this author will be added to your daily email digest and your homepage feed.\nA couple of Walmart\u2019s budget-friendly smart home cameras will be able to recognize people around your house now using Google\u2019s familiar face detection feature.\nA new Google Home update brings Familiar Faces support to the $35 Onn Outdoor Camera Plug-In and $77 Onn Floodlight Camera Hardwired.\nHowever, a Google Home Premium subscription is still required to access the feature.",
@@ -120,17 +60,7 @@
     "source": "The Verge"
   },
   {
-    "id": "Mjg=",
-    "url": "https://www.newyorker.com/culture/q-and-a/are-we-really-witnessing-a-cyber-apocalypse",
-    "title": "Are We Really Witnessing a Cyber Apocalypse?",
-    "summary": "But, also, I don\u2019t want to give us too much credit\u2014we don\u2019t really know exactly why there haven\u2019t been all these devastating attacks.\nWhat happened in cybersecurity as fear of Cyber Pearl Harbor receded?\nThey\u2019re not as secure as what we would normally require of a cyber system.\nAnd, every time you patch something, it usually goes right, but there\u2019s some risk that it screws up your system.\nThat also puts a higher pressure on these defenders to move their patches more quickly when they\u2019re already being overwhelmed.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-25T11:00:00Z",
-    "source": "The New Yorker"
-  },
-  {
-    "id": "Mjk=",
+    "id": "MjE=",
     "url": "https://www.businessinsider.com/thomson-reuters-us-china-ai-cut-model-costs-2026-11",
     "title": "Thomson Reuters Blends US, China AI to Cut Model Costs",
     "summary": "As China and the US race to compete on AI, Thomson Reuters, the Canadian data and legal giant, is having it both ways.\nIt's a shift for Thomson Reuters, which didn't use American AI for its previous in-house model, Thomson 1.0.\nHirundo, a startup in Israel, sent Business Insider an analysis showing that one version of the current Thomson model parrots Chinese government talking points.\nThe company's coming AI model further reduces bias, the spokesperson added.\n\"Thomson is what AI sovereignty actually looks like in practice,\" Andrew Bean, Thomson Reuters' lead AI scientist, said.",
@@ -140,47 +70,77 @@
     "source": "Business Insider"
   },
   {
-    "id": "MzA=",
-    "url": "https://www.businessinsider.com/chipotle-ai-restaurant-managers-arlie-sisson-2026-11",
-    "title": "How Chipotle Uses AI to Speed up Hiring, Cut Waste, and Help Managers",
-    "summary": "I met her recently at a dinner hosted by Snowflake CEO Sridhar Ramaswamy, whose company supplies some of the technology Chipotle uses.\nA third could change how restaurant managers organize their days.\nEvery morning, Chipotle managers face a deceptively difficult question: How much food should we prepare?\nYes, apparently avocado sizes are another thing restaurant managers have to worry about.\nSisson describes restaurant managers as coaches and quarterbacks.",
+    "id": "MjI=",
+    "url": "https://www.businessinsider.com/mark-zuckerberg-plays-gta-6-muse-charm-tracks-thanksgiving-turkey-2026-11",
+    "title": "Mark Zuckerberg's Thanksgiving menu: 'GTA 6,' smoked meat, and Meta's AI gadget",
+    "summary": "Mark Zuckerberg found time for a very Mark Zuckerberg \"GTA 6\" side quest this Thanksgiving: promoting Meta's AI hardware.\n\"You're supposed to be making the turkey,\" Chan says.\nInstead of answering her directly, Zuckerberg asks his Muse Charm \u2014 a pocket-sized device for speaking with Muse, Meta's AI agent \u2014 for an update.\n\"Tried a new strategy and got Muse to smoke my turkey this year,\" Zuckerberg wrote in the Instagram post's caption.\nThe standalone gadget gives users voice access to Muse, which Meta says can carry out tasks across connected apps and websites.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-11-25T07:00:01Z",
+    "publishedAt": "2026-11-27T12:02:44Z",
     "source": "Business Insider"
+  },
+  {
+    "id": "MjM=",
+    "url": "https://www.businessinsider.com/meet-10-robotics-companies-that-raised-most-money-2026-far-2026-11",
+    "title": "From Waymo to Jeff Bezos' Prometheus, meet the biggest fundraisers in robotics and physical AI",
+    "summary": "From robotaxis and military drones to humanoids that might someday fold your laundry, Silicon Valley is betting billions on a future filled with robots.\nSo far, robotics and physical AI companies have raised $97.3 billion dollars across more than 1,200 deals globally \u2014 more than double the $47.4 billion raised in all of 2025, according to Crunchbase.\nThe funding boom spans established businesses like Waymo and early bets on humanoids from companies like Neura Robotics.\nDefense companies, particularly drone makers such as Anduril, Shield AI, Helsing, and Saronic, account for some of the biggest rounds.\nHere are the 10 robotics and physical AI companies that have raised the most funding this year, according to data from Crunchbase.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-11-27T10:00:02Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjQ=",
+    "url": "https://www.nature.com/articles/d41586-026-03875-6",
+    "title": "Has AI just cracked Internet encryption? Rumoured \u2018bombshell\u2019 stuns scientists",
+    "summary": "Several researchers say they have heard that some of the leading AI laboratories have discovered algorithms capable of breaking public-key cryptography in \u2018polynomial time\u2019 (or \u2018P\u2019 in computer-science shorthand).\nPublic-key cryptography helps to secure everything from banking apps to Internet browsers.\nIn practical terms, an algorithm that could break public-key cryptography in polynomial time could undermine much of the security on which the Internet relies.\nSo is all public-key cryptography doomed?\nIf so, problems that underpin essentially all public-key cryptography could become much easier to crack.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-26T00:00:00Z",
+    "source": "Nature.com"
+  },
+  {
+    "id": "MjU=",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o",
+    "title": "Fifa confirms internal data stolen in cyber attack",
+    "summary": "Fifa has confirmed it has been the victim of a cyber attack which resulted in personal and business information being stolen.\nFootball Association chair Debbie Hewitt was this week granted access to the files upon condition of signing a non-disclosure agreement.\n\"Fifa can confirm that it has been the victim of a criminal cyber-attack resulting in unauthorised access to a limited set of personal and business information,\" Fifa said in a statement.\n\"Fifa condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data.\nAnalysis indicates this is less than 0.1% of all data held by Fifa and was targeted at the company rather than individuals.",
+    "category": "technology",
+    "bias": "right",
+    "publishedAt": "2026-11-26T11:30:07Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "MjY=",
+    "url": "https://neuralnetworksanddeeplearning.com/",
+    "title": "Neural Networks and Deep Learning",
+    "summary": "Neural Networks and Deep LearningI wrote this book between 2011 and 2015.\nAt the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity.\nAI systems will enable technologies which are far more destructive than matches.\nThe ethical justification for working on frontier AIMany people inside the frontier AI labs genuinely believe AI systems may pose a catastrophic threat.\nAnother is the pattern at all the frontier labs of making and later breaking crucial promises.",
+    "category": "technology",
+    "bias": "right",
+    "publishedAt": "2026-11-27T19:31:01Z",
+    "source": "Neuralnetworksanddeeplearning.com"
+  },
+  {
+    "id": "Mjc=",
+    "url": "https://www.nature.com/articles/d41586-026-03849-8",
+    "title": "Why the incoming US Congress should ban the development of self-improving AI",
+    "summary": "An immediate priority should be to ban AI systems that can improve themselves without human authorization or oversight.\nVoters fear that granting such autonomy to the technology would risk surrendering human control over AI altogether.\nMost of the major AI companies are already using the technology to automate parts of AI development.\nIf AI systems increasingly participate in building their successors, such failures could intensify.\nThe law should instead prevent AI systems from independently taking consequential steps in AI development, such as launching a training run for a new frontier model or deploying it internally for AI research.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-11-27T00:00:00Z",
+    "source": "Nature.com"
+  },
+  {
+    "id": "Mjg=",
+    "url": "https://janlukas.blog/posts/ai-self-hosting",
+    "title": "AI made self-hosting fun again",
+    "summary": "I\u2019ve been self-hosting things for many years.\nWith the help of AI, I\u2019m now making much more extensive use of NixOS on my home server.\nFor my VPS infrastructure, I\u2019ve also started building my own Debian-based bootc image (after thinking about it for some time).\nBut the software and infrastructure configurations I create with the help of AI can continue to exist independently of the AI services I used to create them.\nAI hasn\u2019t fundamentally changed why I like self-hosting.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-11-26T21:47:45Z",
+    "source": "Janlukas.blog"
   },
   {
     "id": "MzE=",
-    "url": "https://abcnews.com/US/treasurys-fincen-cybersecurity-incident-includes-unauthorized-access-systems/story?id=138432822",
-    "title": "Treasury's FinCEN says 'cybersecurity incident' includes 'unauthorized access' of some systems",
-    "summary": "Treasury's FinCEN says 'cybersecurity incident' includes 'unauthorized access' of some systemsThe seal of the Treasury Department is seen before a news conference, Aug. 24, 2026, at the Treasury Department in Washington.\nThe seal of the Treasury Department is seen before a news conference, Aug. 24, 2026, at the Treasury Department in Washington.\nThe seal of the Treasury Department is seen before a news conference, Aug. 24, 2026, at the Treasury Department in Washington.\nThe seal of the Treasury Department is seen before a news conference, Aug. 24, 2026, at the Treasury Department in Washington.\nThe Treasury Department\u2019s Financial Crimes Enforcement Network (FinCEN) is \"investigating a cybersecurity incident that resulted in unauthorized access to a limited subset of its systems,\" and has taken some systems offline as a precaution, according to an alert posted on its site.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-25T07:41:17Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "MzI=",
-    "url": "https://www.businessinsider.com/historian-openai-mystery-sketchbook-yale-2026-11",
-    "title": "Historian Says AI Solved 200-Year Mystery in 22 Minutes",
-    "summary": "Better yet, he said it took the AI tool almost no time: 22 minutes.\nDeep in a historian's Ph.D. dissertation, it found a reference to a diary Chabot kept, which he could order as microfilm copies.\nHow historians are feeling about AIMathematicians have had an emotional response to the rise of AI in their field.\nFor his part, Humphries doesn't think AI is equipped to do everything in history.\nAs math goes through what some call a \"crisis,\" Humphries said, historians should be clear about just what AI is good at.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-25T19:27:36Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzM=",
-    "url": "https://www.macrumors.com/2026/11/25/smart-glasses-promise-vision-pro-style-controls/",
-    "title": "$799 Smart Glasses Promise Vision Pro-Style Controls in a 45g Frame",
-    "summary": "Hong Kong startup Savage Technology has announced its first product, \"Orrorin Glasses,\" promising Vision Pro-style pinch controls and full-color displays for both eyes in a frame weighing just 45 grams.\nThe company describes the glasses as offering \"Vision Pro\u2013level interaction\" and being around 25 times lighter than Apple's headset, including its external battery.\nSavage highlights the bulky hardware currently required for Apple's spatial computing experience, although Orrorin offers substantially fewer capabilities.\nOrrorin lacks positional tracking and spatial mapping, so it cannot anchor virtual windows in a room like Vision Pro.\nOrrorin is the first product from Savage Technology, co-founded by Bill Pei and Elena Shi, and remains in engineering validation for now.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-25T17:09:22Z",
-    "source": "MacRumors"
-  },
-  {
-    "id": "MzU=",
     "url": "https://hackaday.com/2026/11/26/location-accurate-weather-for-your-gecko/",
     "title": "Location-Accurate Weather For Your Gecko",
     "summary": "When building a terrarium, most people do their best to make it an acceptable environment for its inhabitant.\n[Fraxinas] has taken this a step further though, by making a terrarium that simulates the weather conditions of a gecko\u2019s native New Caledonia.\nThese are used to simulate the New Caledonian climate, based on real climate data from the island.\nOn a sad note, the gecko for whom it was built is no longer with us, and after several months of emptiness the terrarium gained a new inhabitant.\nThis may be the first gecko we\u2019ve seen whose climate follows their real habitat, but it\u2019s not the first automated terrarium we\u2019ve seen.",
@@ -190,7 +150,7 @@
     "source": "Hackaday"
   },
   {
-    "id": "NDY=",
+    "id": "NDA=",
     "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
     "title": "US approves SpaceX plan to send a million data satellites to space",
     "summary": "US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind.\nThe company, which is owned by Elon Musk, wants to use sunlight to power satellites that will process data for AI and send the results back to Earth.\nThe Federal Communications Commission (FCC) said on Wednesday that the project, known as Starmind, would \"support America's booming super intelligence economy\".\nThere is increasing opposition to data centres on earth, including in the US where experts say they were a factor in the Republicans big losses in the midterm elections.\nSpaceX believes the \"orbital data centres\" are the most cost and energy-efficient way to meet the growing demand for artificial intelligence (AI) computing power that is beyond \"terrestrial capabilities\".",
@@ -200,33 +160,53 @@
     "source": "BBC News"
   },
   {
-    "id": "NTc=",
-    "url": "https://github.com/samueleverett01/bss-permanent-separations",
-    "title": "GitHub - samueleverett01/bss-permanent-separations: NP_R \u2260 PAR_R, \u03a32^R \u2260 PAR_R, BIP_R \u2260 PAR_R via the permanent (BSS model). Mostly AI-written; Lean formalized",
-    "summary": "NP_R \u2260 PAR_R: the permanent has no short real certificatesImportant The results in this repository grew out of a conversation between Samuel Everett and Claude Fable 5.2.\nClaude Fable 5.2 found the proofs through the conversation with Sam, and then wrote the paper under his guidance.\nAll results are formalized in Lean 4 (see Lean formalization below), with the results cited from the literature as explicit hypotheses.\nThe separations use the superpolynomial lower bound for the border complexity of the permanent (Theorem 2.3 in the paper, cited from the Anthropic manuscript \"VP \u2260 VNP over every field\" and its Lean formalization).\nThe results are formalized in Lean, conditional on the cited results listed above.",
+    "id": "NDE=",
+    "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
+    "title": "UK government rejects national consultation on AI datacenters",
+    "summary": "The UK government has rejected calls for a UK-wide public consultation on the environmental impacts of AI datacenters, despite a petition attracting more than 39,000 signatures.\nREG ADIn its response, published on November 23, the government ruled out the requested UK-wide environmental consultation, saying individual projects' impacts should be addressed through the planning process.\nIt pointed instead to a separate consultation on its draft datacenter planning policy, open until January 8, 2027.\nThey also provide the infrastructure needed to develop and use AI,\" the Department for Business, Innovation, Science and Trade (BIST) says.\n\"Building more capacity in the UK will support economic growth and innovation, while strengthening national resilience and ensuring the UK is well placed to realize the opportunities presented by AI.\"",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-11-27T12:38:00Z",
+    "source": "Theregister.com"
+  },
+  {
+    "id": "NDU=",
+    "url": "https://www.bgr.com/2326120/things-you-should-never-use-to-clean-solar-panels/",
+    "title": "4 Things You Should Never Do When Cleaning Your Solar Panels",
+    "summary": "Cleaning solar panels isn't too cumbersome if you know what you are doing and understand a few easy do's and don'ts.\nFor example, when using water, avoid hard tap water, which has more minerals than distilled water, which lacks minerals.\nMineral deposits can affect how your solar panel works, forcing you to clean it again with a less abrasive method to remove them.\nBefore you clean solar panels manually, always turn them off first.\nOtherwise, the panels can still shock or short-circuit if you leave them on while cleaning.",
     "category": "technology",
     "bias": "lean right",
-    "publishedAt": "2026-11-26T16:50:55Z",
-    "source": "Github.com"
+    "publishedAt": "2026-11-27T16:17:00Z",
+    "source": "BGR"
+  },
+  {
+    "id": "NTk=",
+    "url": "https://www.project-syndicate.org/commentary/fixing-broken-food-system-requires-social-not-technological-innovation-by-andrea-borghini-et-al-2026-11",
+    "title": "Reimagining Food Innovation",
+    "summary": "Food innovation is as much about sociocultural processes and cultivating human relationships as it is about scientific breakthroughs and environmental sustainability.\nRefugee Food, a French festival that connects diners with refugee chefs, shows how food can bridge societal and cultural divides.\nIn 2024, an estimated 673 million people faced hunger, while roughly 2.3 billion experienced moderate or severe food insecurity.\nFood offers opportunities to promote human flourishing and social cohesion because eating is a continuous need that encourages informality and allows for spontaneity and creativity.\nThat is why social innovations are superior to high-tech fixes for our broken food systems.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-27T16:13:16Z",
+    "source": "Project Syndicate"
+  },
+  {
+    "id": "NjQ=",
+    "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower",
+    "title": "How Israel is fast-tracking data centres in bid to become \u2018AI superpower\u2019",
+    "summary": "Israel is looking to data centres to boost its data processing, military strength and global clout.\nIsrael currently counts 67 data centres, according to research group Data Center Map, and Netanyahu\u2019s government has been removing regulatory bottlenecks to facilitate new projects.\n\u201cOn pure market-efficiency grounds, domestic AI data centres are often hard to justify,\u201d Esposito told Al Jazeera.\n\u201cWe must do this because we are a small and threatened country.\u201dErez Askal, the head of Israel\u2019s National AI Directorate, echoed this sentiment.\nEurope\u2019s conundrumAs Israel fast-tracks data centres, Europe is lagging behind due to severe power grid bottlenecks, slow permitting processes and public backlash against data centres.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-11-28T07:21:22Z",
+    "source": "Al Jazeera English"
   },
   {
     "id": "NjU=",
-    "url": "https://time.com/article/2026/11/25/australia-digital-duty-of-care-big-tech-fines-social-media-platforms-risks-harms-safety/",
-    "title": "What Australia\u2019s \u2018Digital Duty of Care\u2019 Law Means for Big Tech",
-    "summary": "Under the Digital Duty of Care law, platforms must provide risk assessments to regulators at least once a year, and they must notify regulators before they introduce significant changes to their platforms that could allow for new risks of harm, such as \u201caddictive\u201d design features.\nThe amendments also make it easier for Australian citizens to hold tech companies to account.\nPreviously, one needed to rely on complex legal avenues concerning company negligence and consumer protection.\nThe new law grants Australians the \u201cprivate right of action,\u201d which means they can directly sue digital platforms for breaching their duty of care.",
-    "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-11-25T10:30:03Z",
-    "source": "Time"
-  },
-  {
-    "id": "NzA=",
-    "url": "https://www.businessinsider.com/jensen-huangs-succession-message-nvidia-we-dont-need-plan-b-2026-11",
-    "title": "Jensen Huang's Message to Nvidia",
-    "summary": "At Nvidia, Jensen Huang appears to have little interest in planning for the inevitable.\nAssuming Huang is as mortal as the rest of us, Nvidia will eventually need a new leader.\nWhile he may not believe in succession planning, experts in corporate governance say it's the board's responsibility to prepare for a future without him.\n\"Weak executive oversight and lack of succession planning have brought questions around the 'key man' risk to the forefront,\" S&P said.\nAdd to Preferred SourcesAt Nvidia, Huang has around 60 direct reports, an unusual structure he has credited with keeping information flowing and empowering employees.",
+    "url": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo",
+    "title": "Noida: 164 foreigners rescued from cyberfraud racket",
+    "summary": "Police in India say they have uncovered an international cyberfraud and human trafficking operation on the outskirts of capital city Delhi and rescued 92 Indonesian and 72 Malaysian nationals.\nPolice and Indian banks have been trying to contend with an alarming rise in cyber fraud operations in recent years.\nThe federal government said most cases involved fake investment and trading scams.\nIn July, Lucknow Police arrested 119 people after raiding a fake international call centre targeting US citizens.\nFollow BBC News India on Instagram, external, YouTube,, external Twitter, external and Facebook, external.",
     "category": "technology",
     "bias": "lean right",
-    "publishedAt": "2026-11-25T22:57:05Z",
-    "source": "Business Insider"
+    "publishedAt": "2026-11-27T10:01:07Z",
+    "source": "BBC News"
   }
 ]
