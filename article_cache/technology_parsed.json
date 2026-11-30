@@ -1,76 +1,26 @@
 [
   {
-    "id": "Ng==",
-    "url": "https://www.businessinsider.com/elon-musk-spacex-stock-valuation-multiplanetary-sun-energy-trump-accounts-2026-11",
-    "title": "Elon Musk Says SpaceX Could Be Worth $128 Quintillion One Day",
-    "summary": "Elon Musk is going galactic with his latest claim of what SpaceX might be worth one day: $128 quintillion.\nThat's 128 billion billions, or 128 trillion millions, or 128 followed by 18 zeros: 128,000,000,000,000,000,000.\nThe IMF puts the value of the world economy at around $128 trillion.\nMusk's post suggests SpaceX could be worth a million times that much, or $128 quintillion.\n\u2014 Elon Musk (@elonmusk) November 26, 2026Musk's post implies that a single SpaceX share, worth around $127 at Wednesday's close, could one day be worth $9.5 billion or so, assuming no dilution.",
+    "id": "MTU=",
+    "url": "https://www.london.edu/think/ai-bubble-about-to-burst",
+    "title": "New research suggests AI bubble bursting and to expect major market collapse",
+    "summary": "Speak to most AI investors and you will hear a level of anxiety about the current financial markets, despite record profits in recent years from the likes of Nvidia, Anthropic et al.\nA bubble occurs when prices rise above what fundamentals can justify, because investors expect to sell to someone else at a still higher price.\n\u201cBut we observe neither fundamentals nor investors' expectations, so bubbles have historically been identified only ex post.\nWe built our index using data from 1843, and we went all the way until 2013.\u201dThe index was then extended with Economist articles from 2014 to September 2026.\n\u201cThe Economist talks about bubbles all the time, even in very quiet periods, so the level alone tells you little,\u201d Grotteria says.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-26T14:38:42Z",
-    "source": "Business Insider"
+    "bias": "lean right",
+    "publishedAt": "2026-11-27T02:44:12Z",
+    "source": "London.edu"
   },
   {
-    "id": "Nw==",
-    "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-    "summary": "Meta declined a suggestion from the UK\u2019s financial regulator last week that they joint-test Muse using their sandbox, according to the watchdog\u2019s head of innovation Colin Payne.\nIt comes as regulators across the UK, including the competition and data watchdogs, warned Meta it needs to ensure its AI products comply with UK consumer protection laws.\n\u201cWe\u2019ve engaged constructively with the appropriate regulatory authorities and will continue to do so,\u201d Meta Spokesperson Matthew Pollard tells WIRED.\n\u201cIf it\u2019s going to be equally popular in the UK, we need to be able to see what it\u2019s going to do,\u201d Payne says.\n\u201cIf we have concerns, we will not hesitate to act to protect UK consumers,\u201d the CMA said in a statement.",
+    "id": "MTY=",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
+    "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+    "summary": "The Department for Work and Pensions (DWP) has confirmed the cyber incident affecting pension and benefit systems was an attack and not accidental.\nWork and Pensions Secretary Pat McFadden said there had been an \"unauthorised attempt to gain access to DWP systems\".\nOnline benefits and pensions services were still down on Saturday after the incident forced the government to take them offline.\nExperts from the National Cyber Security Centre and Government Cyber Co-ordination Centre are working to understand the cause of the attack.\n\"Cyber security is vital to our national security,\" she added.",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-11-26T10:51:27Z",
-    "source": "Wired"
+    "publishedAt": "2026-11-28T19:51:04Z",
+    "source": "BBC News"
   },
   {
     "id": "MTc=",
-    "url": "https://www.businessinsider.com/firefox-head-cybersecurity-ai-models-vulnerabilities-ai-2026-11",
-    "title": "Mozilla Firefox head says the company is \u2018ramping up' the time it devotes to cybersecurity issues",
-    "summary": "Mozilla's Firefox chief says the pace of AI advancements is still giving his team \"enough time\" to make sure it addresses any cybersecurity vulnerabilities.\nVarma said both OpenAI and Anthropic are giving Mozilla, which is a nonprofit, \"a lot of tokens for free.\"\nOnce Mozilla's team got in touch, they realized that the Anthropic employee had found a lot more vulnerabilities.\nBeyond cybersecurity, Varma said, is finding other ways to deploy AI tools to make \"Firefox even faster\" and prevent issues like memory leaks.\nHe said he encourages his team to view AI as a tool and to \"triage\" what truly needs human attention.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-26T10:01:02Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTg=",
-    "url": "https://www.entrepreneur.com/business-news/stop-using-ai-as-an-excuse-for-layoffs-heres-how-to-use-ai-to-retain-talent-instead",
-    "title": "Stop Using AI as an Excuse for Layoffs. Here\u2019s How to Use AI to Retain Talent Instead",
-    "summary": "Listen to this postKey Takeaways Before using AI to cut jobs, decide where your team\u2019s recovered time should go.\nEmployees embrace AI when they see it remove frustrating work, not when they fear it will replace them.\nTake one team and map how AI could change its work, then answer these four questions together before deployment.\nAI will change jobs, and some roles will change significantly as companies redesign how work gets done.\nBut leaders still control a critical decision about what they do with the capacity AI creates.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-26T00:00:00Z",
-    "source": "Entrepreneur"
-  },
-  {
-    "id": "MTk=",
-    "url": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
-    "title": "Here\u2019s Everything You Can Do With With the New Gemini AI on Android Auto",
-    "summary": "Google Assistant is being replaced by Google\u2019s more advanced Gemini AI across all platforms, and that includes Android Auto.\nIf you've used Gemini before on your phone, on the web, or somewhere else, then you're going to know the extras that it brings over Google Assistant.\nHere's what the upgraded app can do specifically when you're traveling on the road.\nIf you tell Gemini to \u201cread my last message,\u201d it'll speak it out for you and give you the opportunity to reply.\nYou can also specify the app, otherwise Google Messages will be used by default\u2014Google Chat and WhatsApp are among the others that are supported.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-26T12:00:00Z",
-    "source": "Wired"
-  },
-  {
-    "id": "MjA=",
-    "url": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-    "title": "Now Google\u2019s Familiar Faces AI feature works on Walmart\u2019s $35 smart home camera too",
-    "summary": "Stevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\nPosts from this author will be added to your daily email digest and your homepage feed.\nA couple of Walmart\u2019s budget-friendly smart home cameras will be able to recognize people around your house now using Google\u2019s familiar face detection feature.\nA new Google Home update brings Familiar Faces support to the $35 Onn Outdoor Camera Plug-In and $77 Onn Floodlight Camera Hardwired.\nHowever, a Google Home Premium subscription is still required to access the feature.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-26T00:04:34Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjE=",
-    "url": "https://www.businessinsider.com/thomson-reuters-us-china-ai-cut-model-costs-2026-11",
-    "title": "Thomson Reuters Blends US, China AI to Cut Model Costs",
-    "summary": "As China and the US race to compete on AI, Thomson Reuters, the Canadian data and legal giant, is having it both ways.\nIt's a shift for Thomson Reuters, which didn't use American AI for its previous in-house model, Thomson 1.0.\nHirundo, a startup in Israel, sent Business Insider an analysis showing that one version of the current Thomson model parrots Chinese government talking points.\nThe company's coming AI model further reduces bias, the spokesperson added.\n\"Thomson is what AI sovereignty actually looks like in practice,\" Andrew Bean, Thomson Reuters' lead AI scientist, said.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-26T10:00:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MjI=",
     "url": "https://www.businessinsider.com/mark-zuckerberg-plays-gta-6-muse-charm-tracks-thanksgiving-turkey-2026-11",
     "title": "Mark Zuckerberg's Thanksgiving menu: 'GTA 6,' smoked meat, and Meta's AI gadget",
     "summary": "Mark Zuckerberg found time for a very Mark Zuckerberg \"GTA 6\" side quest this Thanksgiving: promoting Meta's AI hardware.\n\"You're supposed to be making the turkey,\" Chan says.\nInstead of answering her directly, Zuckerberg asks his Muse Charm \u2014 a pocket-sized device for speaking with Muse, Meta's AI agent \u2014 for an update.\n\"Tried a new strategy and got Muse to smoke my turkey this year,\" Zuckerberg wrote in the Instagram post's caption.\nThe standalone gadget gives users voice access to Muse, which Meta says can carry out tasks across connected apps and websites.",
@@ -80,7 +30,7 @@
     "source": "Business Insider"
   },
   {
-    "id": "MjM=",
+    "id": "MTg=",
     "url": "https://www.businessinsider.com/meet-10-robotics-companies-that-raised-most-money-2026-far-2026-11",
     "title": "From Waymo to Jeff Bezos' Prometheus, meet the biggest fundraisers in robotics and physical AI",
     "summary": "From robotaxis and military drones to humanoids that might someday fold your laundry, Silicon Valley is betting billions on a future filled with robots.\nSo far, robotics and physical AI companies have raised $97.3 billion dollars across more than 1,200 deals globally \u2014 more than double the $47.4 billion raised in all of 2025, according to Crunchbase.\nThe funding boom spans established businesses like Waymo and early bets on humanoids from companies like Neura Robotics.\nDefense companies, particularly drone makers such as Anduril, Shield AI, Helsing, and Saronic, account for some of the biggest rounds.\nHere are the 10 robotics and physical AI companies that have raised the most funding this year, according to data from Crunchbase.",
@@ -90,27 +40,37 @@
     "source": "Business Insider"
   },
   {
-    "id": "MjQ=",
-    "url": "https://www.nature.com/articles/d41586-026-03875-6",
-    "title": "Has AI just cracked Internet encryption? Rumoured \u2018bombshell\u2019 stuns scientists",
-    "summary": "Several researchers say they have heard that some of the leading AI laboratories have discovered algorithms capable of breaking public-key cryptography in \u2018polynomial time\u2019 (or \u2018P\u2019 in computer-science shorthand).\nPublic-key cryptography helps to secure everything from banking apps to Internet browsers.\nIn practical terms, an algorithm that could break public-key cryptography in polynomial time could undermine much of the security on which the Internet relies.\nSo is all public-key cryptography doomed?\nIf so, problems that underpin essentially all public-key cryptography could become much easier to crack.",
+    "id": "MTk=",
+    "url": "https://www.cnet.com/tech/services-and-software/outage-prep-guide-for-emergencies/",
+    "title": "Tired of Sudden Outages? Your Go-To Prep Guide for Everyday Disruptions",
+    "summary": "\u201cEmergency preparedness is NOT just about earthquakes, floods, hurricanes, severe storms or wildfires,\u201d said Chris Reynolds, an emergency management professor and expert from American Military University.\nIf internet service is out for a long time, however, it could cause major problems.\nKeep supplies, like water, flashlights and batteries, food and a first aid kit, in your home, as suggested by Ready.gov.\nOther utility outages like water, sewage or gasUtilities have become increasingly popular targets for hackers.\n\u201cFinally, and most importantly, decide in advance how family members will reconnect if separated during a crisis or emergency,\u201d Reynolds said.",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-11-26T00:00:00Z",
-    "source": "Nature.com"
+    "publishedAt": "2026-11-28T13:00:10Z",
+    "source": "CNET"
   },
   {
-    "id": "MjU=",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o",
-    "title": "Fifa confirms internal data stolen in cyber attack",
-    "summary": "Fifa has confirmed it has been the victim of a cyber attack which resulted in personal and business information being stolen.\nFootball Association chair Debbie Hewitt was this week granted access to the files upon condition of signing a non-disclosure agreement.\n\"Fifa can confirm that it has been the victim of a criminal cyber-attack resulting in unauthorised access to a limited set of personal and business information,\" Fifa said in a statement.\n\"Fifa condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data.\nAnalysis indicates this is less than 0.1% of all data held by Fifa and was targeted at the company rather than individuals.",
+    "id": "MjA=",
+    "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html",
+    "title": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term",
+    "summary": "(Bloomberg) -- Donald Trump said the Securities and Exchange Commission is planning to make it mandatory to use the term \"super intelligence\" as the president renews his efforts to rebrand artificial-intelligence technology.\nMost Read from Bloomberg\"Our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory,\" Trump said in a social media post that criticized a Fox News host for using the AI term.\nThe SEC could take different approaches in trying to get publicly traded companies to comply with the president's preferred terminology.\nBut to create a binding legal requirement, the SEC would likely have to go through a rulemaking process, which would require it to conduct cost-benefit analysis for companies having to switch to using \"super intelligence.\"\nThe White House and the SEC did not immediately provide details about what changes the agency plans to make.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-11-28T20:38:25Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "MjE=",
+    "url": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight",
+    "title": "AI bionic eye breakthrough could help restore sight",
+    "summary": "Scientists are developing an AI bionic eye approach that learns how an individual's brain responds to electrical stimulation.\nAlthough the technology remains experimental, it could eventually help people who have lost their sight regain some degree of vision.\nHow an AI bionic eye worksWhen you look at something, your eyes send signals to your brain, which processes what you're seeing.\nCould an AI bionic eye restore actual vision?\nAI could help close that gap by learning how each person's brain responds and identifying better ways to deliver electrical signals.",
     "category": "technology",
     "bias": "right",
-    "publishedAt": "2026-11-26T11:30:07Z",
-    "source": "BBC News"
+    "publishedAt": "2026-11-27T18:45:13Z",
+    "source": "Fox News"
   },
   {
-    "id": "MjY=",
+    "id": "MjI=",
     "url": "https://neuralnetworksanddeeplearning.com/",
     "title": "Neural Networks and Deep Learning",
     "summary": "Neural Networks and Deep LearningI wrote this book between 2011 and 2015.\nAt the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity.\nAI systems will enable technologies which are far more destructive than matches.\nThe ethical justification for working on frontier AIMany people inside the frontier AI labs genuinely believe AI systems may pose a catastrophic threat.\nAnother is the pattern at all the frontier labs of making and later breaking crucial promises.",
@@ -120,7 +80,7 @@
     "source": "Neuralnetworksanddeeplearning.com"
   },
   {
-    "id": "Mjc=",
+    "id": "MjM=",
     "url": "https://www.nature.com/articles/d41586-026-03849-8",
     "title": "Why the incoming US Congress should ban the development of self-improving AI",
     "summary": "An immediate priority should be to ban AI systems that can improve themselves without human authorization or oversight.\nVoters fear that granting such autonomy to the technology would risk surrendering human control over AI altogether.\nMost of the major AI companies are already using the technology to automate parts of AI development.\nIf AI systems increasingly participate in building their successors, such failures could intensify.\nThe law should instead prevent AI systems from independently taking consequential steps in AI development, such as launching a training run for a new frontier model or deploying it internally for AI research.",
@@ -130,37 +90,27 @@
     "source": "Nature.com"
   },
   {
+    "id": "MjU=",
+    "url": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11",
+    "title": "The 5 wildest AI predictions from Leopold Aschenbrenner\u2019s leaked investor letter",
+    "summary": "As Aschenbrenner games out his comeback, here are five of his wildest predictions about what AI will do to the economy.\nAnd of the actual structure, Aschenbrenner predicted that teams of robotic engineers will collapse the replacement cost of grand buildings.\nNvidia will declineFor a time the world's most valuable company, Aschenbrenner is bearish on the blockbuster chip maker continuing to make a profit.\nHe said that recursive self-improvement, the process by which AI models improve themselves, will eventually enable AI models to design and build chips much more cheaply.\nIn his investor letter, Aschenbrenner said he remained bullish on the Claude-maker.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-28T21:11:15Z",
+    "source": "Business Insider"
+  },
+  {
     "id": "Mjg=",
-    "url": "https://janlukas.blog/posts/ai-self-hosting",
-    "title": "AI made self-hosting fun again",
-    "summary": "I\u2019ve been self-hosting things for many years.\nWith the help of AI, I\u2019m now making much more extensive use of NixOS on my home server.\nFor my VPS infrastructure, I\u2019ve also started building my own Debian-based bootc image (after thinking about it for some time).\nBut the software and infrastructure configurations I create with the help of AI can continue to exist independently of the AI services I used to create them.\nAI hasn\u2019t fundamentally changed why I like self-hosting.",
+    "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+    "title": "Schneier on Security",
+    "summary": "It\u2019s an expanded version of the one I posted as \u201cWe Get the Infrastructure We Pay For.\u201dIt\u2019s been a bad week for our computerized infrastructure.\nOur computerized infrastructure is both vulnerable and fragile.\nThe technologies we rely on are built and maintained within our economic system\u2014and that\u2019s where the core problems lie.\nSecurity, safety, resilience, redundancy and recoverability are all essential parts of reliable technology, but they are all costs.\nUpgrading our computerized systems, increasing their reliability, removing single points of failure, and making them more resilient are all technical problems.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-26T21:47:45Z",
-    "source": "Janlukas.blog"
+    "bias": "left",
+    "publishedAt": "2026-11-27T12:02:49Z",
+    "source": "Schneier.com"
   },
   {
-    "id": "MzE=",
-    "url": "https://hackaday.com/2026/11/26/location-accurate-weather-for-your-gecko/",
-    "title": "Location-Accurate Weather For Your Gecko",
-    "summary": "When building a terrarium, most people do their best to make it an acceptable environment for its inhabitant.\n[Fraxinas] has taken this a step further though, by making a terrarium that simulates the weather conditions of a gecko\u2019s native New Caledonia.\nThese are used to simulate the New Caledonian climate, based on real climate data from the island.\nOn a sad note, the gecko for whom it was built is no longer with us, and after several months of emptiness the terrarium gained a new inhabitant.\nThis may be the first gecko we\u2019ve seen whose climate follows their real habitat, but it\u2019s not the first automated terrarium we\u2019ve seen.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-26T18:00:31Z",
-    "source": "Hackaday"
-  },
-  {
-    "id": "NDA=",
-    "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo",
-    "title": "US approves SpaceX plan to send a million data satellites to space",
-    "summary": "US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind.\nThe company, which is owned by Elon Musk, wants to use sunlight to power satellites that will process data for AI and send the results back to Earth.\nThe Federal Communications Commission (FCC) said on Wednesday that the project, known as Starmind, would \"support America's booming super intelligence economy\".\nThere is increasing opposition to data centres on earth, including in the US where experts say they were a factor in the Republicans big losses in the midterm elections.\nSpaceX believes the \"orbital data centres\" are the most cost and energy-efficient way to meet the growing demand for artificial intelligence (AI) computing power that is beyond \"terrestrial capabilities\".",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-26T00:07:51Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "NDE=",
+    "id": "Mjk=",
     "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
     "title": "UK government rejects national consultation on AI datacenters",
     "summary": "The UK government has rejected calls for a UK-wide public consultation on the environmental impacts of AI datacenters, despite a petition attracting more than 39,000 signatures.\nREG ADIn its response, published on November 23, the government ruled out the requested UK-wide environmental consultation, saying individual projects' impacts should be addressed through the planning process.\nIt pointed instead to a separate consultation on its draft datacenter planning policy, open until January 8, 2027.\nThey also provide the infrastructure needed to develop and use AI,\" the Department for Business, Innovation, Science and Trade (BIST) says.\n\"Building more capacity in the UK will support economic growth and innovation, while strengthening national resilience and ensuring the UK is well placed to realize the opportunities presented by AI.\"",
@@ -170,7 +120,27 @@
     "source": "Theregister.com"
   },
   {
-    "id": "NDU=",
+    "id": "MzA=",
+    "url": "https://www.businessinsider.com/kids-ipod-music-player-offline-device-globluum-2026-11",
+    "title": "My Quest to Find a Modern-Day iPod for My Kids",
+    "summary": "Something I've heard over and over, both in real conversations with mom friends and in online parenting groups, is the desire to have some form of kid-friendly music player.\nI've found the solution: it's this $70 music player from Globluum.\nThe Globluum music player for kids can offline sync Spotify, Amazon Music, and Apple Music, but has no apps or internet access.\nThere are some great screen-free audio devices \u2014 the Toniebox or the Yoto player, but these are generally designed for preschoolers and young kids.\nKatie Notopoulos / Business InsiderThat's how I ended up with the Globluum MP3 player for kids.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-11-27T10:15:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MzU=",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+    "title": "Scientists turn one of the world\u2019s hardest-to-recycle plastics into high-performance lubricating oil",
+    "summary": "Researchers at Virginia Tech have developed a new chemical process that transforms one of the world's most difficult plastics to recycle into a high-performance lubricant material.\nTurning Plastic Waste Into High-Performance LubricantsMeanwhile, global demand for lubricants continues to grow, and producing these materials can come with significant environmental costs.\n\"Number one, we have proved that it is feasible to use plastic waste to make high-performance lubricants.\n\"We want to help improve the recycling and upcycling of PVC,\" Liu said.\nThe research establishes that discarded PVC can serve as a starting material for producing high-performance lubricants.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-11-27T09:52:24Z",
+    "source": "Science Daily"
+  },
+  {
+    "id": "NDQ=",
     "url": "https://www.bgr.com/2326120/things-you-should-never-use-to-clean-solar-panels/",
     "title": "4 Things You Should Never Do When Cleaning Your Solar Panels",
     "summary": "Cleaning solar panels isn't too cumbersome if you know what you are doing and understand a few easy do's and don'ts.\nFor example, when using water, avoid hard tap water, which has more minerals than distilled water, which lacks minerals.\nMineral deposits can affect how your solar panel works, forcing you to clean it again with a less abrasive method to remove them.\nBefore you clean solar panels manually, always turn them off first.\nOtherwise, the panels can still shock or short-circuit if you leave them on while cleaning.",
@@ -180,7 +150,17 @@
     "source": "BGR"
   },
   {
-    "id": "NTk=",
+    "id": "NTc=",
+    "url": "https://marvindanig.com/blog/nations-must-die/",
+    "title": "Nations must die: AI, abundance, and a future beyond borders \u2014 Marvin Danig",
+    "summary": "The Router Called NationA nation is an old answer to a hard problem: how do millions of people share land, food, work, risk, and responsibility?\nFields still need water.\nShared systems need rules people can challenge and operators they can remove.\nIf a company can shut off a town\u2019s water, a national government may be the only institution strong enough to stop it.\nIf your community has fought over who owns its water, power, or land, I\u2019d like to hear what happened.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-28T11:05:35Z",
+    "source": "Marvindanig.com"
+  },
+  {
+    "id": "NTg=",
     "url": "https://www.project-syndicate.org/commentary/fixing-broken-food-system-requires-social-not-technological-innovation-by-andrea-borghini-et-al-2026-11",
     "title": "Reimagining Food Innovation",
     "summary": "Food innovation is as much about sociocultural processes and cultivating human relationships as it is about scientific breakthroughs and environmental sustainability.\nRefugee Food, a French festival that connects diners with refugee chefs, shows how food can bridge societal and cultural divides.\nIn 2024, an estimated 673 million people faced hunger, while roughly 2.3 billion experienced moderate or severe food insecurity.\nFood offers opportunities to promote human flourishing and social cohesion because eating is a continuous need that encourages informality and allows for spontaneity and creativity.\nThat is why social innovations are superior to high-tech fixes for our broken food systems.",
@@ -190,7 +170,7 @@
     "source": "Project Syndicate"
   },
   {
-    "id": "NjQ=",
+    "id": "NjU=",
     "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower",
     "title": "How Israel is fast-tracking data centres in bid to become \u2018AI superpower\u2019",
     "summary": "Israel is looking to data centres to boost its data processing, military strength and global clout.\nIsrael currently counts 67 data centres, according to research group Data Center Map, and Netanyahu\u2019s government has been removing regulatory bottlenecks to facilitate new projects.\n\u201cOn pure market-efficiency grounds, domestic AI data centres are often hard to justify,\u201d Esposito told Al Jazeera.\n\u201cWe must do this because we are a small and threatened country.\u201dErez Askal, the head of Israel\u2019s National AI Directorate, echoed this sentiment.\nEurope\u2019s conundrumAs Israel fast-tracks data centres, Europe is lagging behind due to severe power grid bottlenecks, slow permitting processes and public backlash against data centres.",
@@ -198,15 +178,5 @@
     "bias": "lean left",
     "publishedAt": "2026-11-28T07:21:22Z",
     "source": "Al Jazeera English"
-  },
-  {
-    "id": "NjU=",
-    "url": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo",
-    "title": "Noida: 164 foreigners rescued from cyberfraud racket",
-    "summary": "Police in India say they have uncovered an international cyberfraud and human trafficking operation on the outskirts of capital city Delhi and rescued 92 Indonesian and 72 Malaysian nationals.\nPolice and Indian banks have been trying to contend with an alarming rise in cyber fraud operations in recent years.\nThe federal government said most cases involved fake investment and trading scams.\nIn July, Lucknow Police arrested 119 people after raiding a fake international call centre targeting US citizens.\nFollow BBC News India on Instagram, external, YouTube,, external Twitter, external and Facebook, external.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-27T10:01:07Z",
-    "source": "BBC News"
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "id": "MA==",
-    "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-    "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-    "summary": "Sponsor Message\ud83c\udfa7 NPR's Alina Selyukh says surveys indicate people are cutting back on other spending to spend during the holiday season.\nAlthough most people are doing their holiday shopping online, more are choosing to shop in person.\nOthers are turning to AI for holiday shopping.\nMy next attempt with AI, though, might not be this holiday season.\nCheck out what NPR is watching, reading and listening to this weekend:\ud83c\udf7f Movies: The holiday season is packed full of can't-miss films.",
-    "category": "economics",
-    "bias": "center",
-    "publishedAt": "2026-11-27T11:59:02Z",
-    "source": "NPR"
-  },
-  {
     "id": "MQ==",
     "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko",
     "title": "Poundland: 'I don't know what I'd do without it,' say shoppers as chain fights for survival",
@@ -20,67 +10,17 @@
     "source": "BBC News"
   },
   {
-    "id": "Mg==",
-    "url": "https://www.businessinsider.com/financial-analyst-quit-job-opened-bakery-nyc-with-no-experience-2026-11",
-    "title": "I quit my corporate job to open a cinnamon roll bakery. A year later, here's what surprised me most.",
-    "summary": "The day I signed the lease, I quit my corporate job and went all in.\nA year into running the bakery, I've learned that being your own boss isn't necessarily about working fewer hours.\nMy corporate job felt monotonousSpirals, located in New York City's East Village, specializes in cinnamon rolls.\nEli Nathan/SpiralsMy corporate job wasn't bad, but my role was monotonous.\nI'm working more hours nowArin Senior said she often works 100 hours a week now as a bakery owner.",
-    "category": "economics",
-    "bias": "center",
-    "publishedAt": "2026-11-26T08:59:01Z",
-    "source": "Business Insider"
-  },
-  {
     "id": "Mw==",
-    "url": "https://www.businessinsider.com/gen-z-newsletter-passing-the-torch-wall-street-2026-11",
-    "title": "Wall Street wants to understand Gen Z. These high schoolers are giving it a crash course.",
-    "summary": "High school senior Jasper Gould had a better idea.\n\"A lot of the things we're saying are really valuable to investors, so let's make a business,\" Gould said.\nOn-the-ground journalismThere are certainly challenges to running a media business, including competing in an oversaturated media market and making money amid dwindling online ad rates.\nThere's also the fact that they're still in high school.\nAlthough neither founder has graduated from high school yet, they've already envisioned how their brand will continue leveling up.",
+    "url": "https://www.huffpost.com/entry/secondhand-shopping-recession_l_6af74697e4b0df08b5c85a45",
+    "title": "Is Secondhand Shopping A Recession Indicator? Experts Weigh In",
+    "summary": "Getty If holiday shopping feels more expensive than ever, that\u2019s not in your head.\nTips For \u2018Thriftmas\u2019 And Shopping Secondhand For Holiday GiftsBefore you buy a used holiday gift, know your audience.\nIn contrast, Woroch has found that younger generations embrace thrifting and secondhand shopping.\nAdvertisementWoroch, meanwhile, has been buying secondhand holiday gifts for several years.\n\u201cThe time is more significant than the actual gift,\u201d Kaywood said.",
     "category": "economics",
-    "bias": "lean left",
-    "publishedAt": "2026-11-26T10:01:01Z",
-    "source": "Business Insider"
+    "bias": "left",
+    "publishedAt": "2026-11-28T17:16:02Z",
+    "source": "HuffPost"
   },
   {
     "id": "NA==",
-    "url": "https://www.aljazeera.com/video/money-works/2026/11/26/with-the-rise-of-ai-are-we-close-to-having-universal-basic-income",
-    "title": "With the rise of AI, are we close to having universal basic income",
-    "summary": "AI\u2019s rapid advance has led to calls for a solution to prevent poverty and wealth inequality.\nBut is the solution giving people universal basic income just for existing?\nAl Jazeera\u2019s Yasmeen ElTahan explains.",
-    "category": "economics",
-    "bias": "center",
-    "publishedAt": "2026-11-26T12:12:45Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NQ==",
-    "url": "https://www.aljazeera.com/economy/2026/11/26/is-ubi-the-solution-to-mass-unemployment-in-an-ai-economy",
-    "title": "Is UBI the solution to mass unemployment in an AI economy?",
-    "summary": "Share Is UBI the solution to mass unemployment in an AI economy?\non social mediaAs rapid advances in artificial intelligence (AI) raise fears of mass job losses, calls for the rollout of universal basic income (UBI) are gaining traction.\nIn his view, a basic income could make job losses easier to accept as people are more likely to tolerate AI replacing their work if they are being paid.\nIn a scenario where AI leads to mass layoffs, people will have less money to spend.\nFrom this perspective, UBI would function less as a form of charity than as a way to keep consumer spending going.",
-    "category": "economics",
-    "bias": "lean left",
-    "publishedAt": "2026-11-26T13:04:51Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "OA==",
-    "url": "https://www.snopes.com/collections/retail-shopping-collection/",
-    "title": "15 shopping-related rumors just in time for Black Friday",
-    "summary": "Holiday music has started to ring throughout the aisles of retail stores, not to mention shops adorned with festive decorations and growing crowds of eager holiday shoppers.\nIt's November, which means Black Friday sales are on the horizon, retail workers are prepared to have their patience tested and shoppers are doing their best to budget as purse strings get tightened due to rising expenses.\nIt's more important than ever to have the full scope of knowledge in order to make the best shopping decisions possible.\nIn preparation for the busy retail season, we've dug into the Snopes archives to uncover some past investigations related to shopping-related rumors.",
-    "category": "economics",
-    "bias": "lean right",
-    "publishedAt": "2026-11-26T14:00:00Z",
-    "source": "Snopes.com"
-  },
-  {
-    "id": "OQ==",
-    "url": "https://www.aljazeera.com/economy/2026/11/26/south-koreas-central-bank-hikes-interest-rates-raises-gdp-growth-forecast",
-    "title": "South Korea\u2019s central bank hikes interest rates amid AI chip boom",
-    "summary": "Bank of Korea raises key rate by 0.25 percent amid booming exports of semiconductors.\nSouth Korea\u2019s central bank has hiked interest rates as red-hot chip demand drives one of the Asian economy\u2019s fastest expansions in more than a decade.\nThe Bank of Korea (BOK) on Thursday raised its key rate by 0.25 percent to 3.25 percent, citing strong domestic growth and above-target inflation.\nSouth Korea\u2019s exports rose 94 percent year-on-year in October to reach $115.3bn, following an all-time monthly record of $120.9bn in September.\nAfter a tech-led sell-off the previous day, South Korea\u2019s stock market rose on Thursday alongside a rebound in equities across the region.",
-    "category": "economics",
-    "bias": "lean right",
-    "publishedAt": "2026-11-26T05:49:40Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "MTE=",
     "url": "https://www.aljazeera.com/news/2026/11/27/borrowing-to-make-ends-meet-the-rising-cost-of-living-in-europe",
     "title": "\u2018Borrowing to make ends meet\u2019: The rising cost of living in Europe",
     "summary": "Share \u2018Borrowing to make ends meet\u2019: The rising cost of living in Europe on social mediaAs winter closes in, millions of people across Europe are bracing for another season of rising bills, tighter budgets and hard choices at home.\nWhere are prices rising fastest?\n\u201cJust as before, I\u2019m still borrowing money just to make ends meet,\u201d he said.\nHis experience is shared across much of Europe, where prices are rising again after two years of relative calm.\nEnergy prices have risen far faster than any other category and are pushing up the cost of transport, heating and food.",
@@ -90,17 +30,47 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "MTY=",
-    "url": "https://finance.yahoo.com/economy/policy/articles/bank-england-sees-growing-financial-153906001.html",
-    "title": "Bank of England sees growing financial risks as AI borrowing surges",
-    "summary": "Complex borrowing structures to \u200bfinance the expansion of AI and data centres remained a worry too, the BoE said.\nEnsuring that Britain's financial system would remain resilient if investor sentiment soured towards AI \u2060was a top priority for the BoE, Deputy Governor Katharine Braddick told a press conference.\nGovernor Andrew Bailey declined to be drawn on whether turmoil at the top of chipmaker Nvidia reflected broader weaknesses in US corporate governance that could trigger financial risks.\nCYBER RISKS \u200cREMAIN AT TOP OF BOE'S CONCERNSThe BoE also flagged risks from frontier AI models and \u2013 in the longer term \u2013 quantum computers capable of breaking existing widely used encryption techniques.\n\"The immediate financial stability priority is an orderly transition to quantum-resistant cryptography,\" it said.",
+    "id": "NQ==",
+    "url": "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal",
+    "title": "Trump\u2019s tariffs have become America\u2019s new normal",
+    "summary": "Markets hardly blinked at the announcement of a new series of proposed tariff schedules from United States President Donald Trump\u2019s administration on November 25.\nThat is because Trump\u2019s tariffs have become normalised \u2013 in two senses of the word.\nHowever, the cumulative effect of Trump\u2019s tariffs is still stunning.\nTariffs are hugely unpopular: In NBC News\u2019s exit poll, 66 percent of voters said Trump\u2019s tariff policies had hurt the national economy.\nSenate Minority Leader Chuck Schumer has already introduced an \u201cEnd Trump\u2019s Tariff Tax Act\u201d.",
+    "category": "economics",
+    "bias": "lean left",
+    "publishedAt": "2026-11-28T06:57:19Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "MTE=",
+    "url": "https://www.livenowfox.com/news/black-friday-shoppers-ring-up-early-christmas-present-retailers-despite-economic-worries",
+    "title": "Black Friday shoppers ring up early Christmas present for retailers despite economic worries",
+    "summary": "ArticleThe Brief Early Black Friday online spending reached $13.1 billion\u2014beating forecasts and rising 11% from last year.\nAfter consuming their Thanksgiving dinners, shoppers hit stores and store websites looking for the perfect deal and giving an early indication of a strong holiday shopping season, analysts say.\nBy the numbers:Early Black Friday numbers show that online shoppers spent about $13.1 billion, according to Adobe Analytics.\nIts forecast has U.S. shoppers spending $1.01 trillion.\nWhat's next:Adobe expects U.S. online spending on Cyber Monday to jump 6.2% to $15.1 billion this year.",
     "category": "economics",
     "bias": "left",
-    "publishedAt": "2026-11-26T16:34:36Z",
+    "publishedAt": "2026-11-29T01:51:01Z",
+    "source": "Livenowfox.com"
+  },
+  {
+    "id": "MTM=",
+    "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure",
+    "title": "Former minister arrested in Paraguay\u2019s latest Ueno Bank failure fallout",
+    "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay\u2019s collapsed Ueno Bank.\nThe public prosecutor\u2019s office alleged that while he was minister in July last year, he approved the transfer of tens of millions of dollars in pension fund money to Ueno Bank.\nHe left office in August, after which he signed a multi-million-dollar consulting contract with the business group that controlled Ueno Bank.\nThe Ueno Bank crisisThe crisis erupted on November 3, when Paraguay\u2019s central bank took control of Ueno after declaring it insolvent.\nIt left people struggling to access their savings, wages and pension payments, and raised questions about the government\u2019s handling of public money.",
+    "category": "economics",
+    "bias": "lean left",
+    "publishedAt": "2026-11-28T19:17:10Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "MTQ=",
+    "url": "https://finance.yahoo.com/economy/policy/articles/shoppers-helped-pay-trump-tariffs-083100398.html",
+    "title": "Shoppers helped pay Trump\u2019s tariffs. Now Target, Best Buy, and Kohl\u2019s are booking $387 million in refunds",
+    "summary": "Together, the three retailers recognized $387 million in tariff refund benefits in their latest quarters.\nThe department store chain has received approximately $190 million in tariff refunds this fiscal year.\nNet income more than doubled to $353 million from $140 million, according to the company's earnings release.\nThis quarter, the company recorded $41 million in tariff refund benefits, which helped lift profitability.\nTarget has recognized approximately $1.3 billion in tariff refund benefits in the first nine months of its fiscal year, including $301 million in the third quarter alone.",
+    "category": "economics",
+    "bias": "lean right",
+    "publishedAt": "2026-11-27T08:31:00Z",
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "Mjk=",
+    "id": "MjQ=",
     "url": "https://www.theverge.com/gadgets/1040292/best-black-friday-headphone-earbud-deals-2026",
     "title": "Our favorite headphones and earbuds are cheaper than ever for Black Friday",
     "summary": "If you haven\u2019t already caved and bought a fresh set of wireless earbuds, over-ear headphones, or bone conduction headphones this year, Black Friday is rewarding you with a colossal amount of deals, including discounts on the best models available.\nApple, Beats, Soundcore, Sony, Nothing, and other major brands are offering some of the best prices we\u2019ve seen on many of their products, whether you\u2019re on a tight sub-$100 budget or willing to spend more (but still want a great deal).\nWe\u2019re seeing some surprisingly great sale prices, especially on noise-canceling earbuds like the AirPods Pro 3 and Soundcore Liberty 5 Pro.",
@@ -110,7 +80,27 @@
     "source": "The Verge"
   },
   {
-    "id": "MzY=",
+    "id": "MjY=",
+    "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsungs-galaxy-s26-ultra-is-now-under-usd-1000-without-a-trade-in",
+    "title": "The Galaxy S26 Ultra just got a massive $450 discount with no trade-in required",
+    "summary": "Click for next articleSamsung recently raised the price of the Galaxy S26 Ultra, making an already expensive smartphone even more expensive, with a starting price of nearly $1,400.\nSave 32% ($450) Samsung Galaxy S26 Ultra: was $1,399.99 now $949.99 at Amazon The Samsung Galaxy S26 Ultra offers a premium AMOLED screen with Privacy Display technology, a versatile flagship camera setup, built-in S Pen, Galaxy AI features, and 60W wired charging.\nOne of the biggest reasons to get the Galaxy S26 Ultra over other flagship smartphones is its display.\nAnd even though Samsung hasn't made particularly big changes to battery capacity over the past few generations (the Galaxy S26 Ultra still ships with the same 5,000 mAh cell as the previous Ultra flagships), it has finally improved wired charging speeds with the Galaxy S26 Ultra.\nBut with the Galaxy S26 Ultra now available for just $950 without requiring a trade-in, it's much easier to recommend Samsung's best flagship over the competition.",
+    "category": "economics",
+    "bias": "lean right",
+    "publishedAt": "2026-11-27T15:09:54Z",
+    "source": "Android Central"
+  },
+  {
+    "id": "Mjc=",
+    "url": "https://www.cnet.com/tech/mobile/apple-wins-smartphone-sales-slump/",
+    "title": "Apple Stays Winning as Smartphone Sales Continue to Slump",
+    "summary": "RAM prices are continuing to put the squeeze on smartphone sales, and even people who typically buy less expensive phones appear to be holding off on upgrading.\nAccording to a new report from Counterpoint Research, smartphone sales in the third quarter of 2026 fell by 9% compared to the same period in 2025.\nThe report attributed the drop to rising memory costs, which are hurting sales at the low end of the Android phone market.\nThe slowdown in phone sales has been happening all year.\nBlack Friday, Cyber Monday and the Christmas gift-giving season typically mean strong phone sales for companies like Apple and Samsung.",
+    "category": "economics",
+    "bias": "left",
+    "publishedAt": "2026-11-27T23:07:02Z",
+    "source": "CNET"
+  },
+  {
+    "id": "Mzc=",
     "url": "https://www.businessinsider.com/guides/deals/black-friday-bed-cooling-deals-2026-11-27",
     "title": "Black Friday Bed Cooling System Deals",
     "summary": "Below are the best deals on bed cooling systems this Black Friday.\nAdd to Preferred SourcesCheck out our full guide to the best Black Friday deals across home, tech, and style.\nWhy we recommend it: The BedJet 3 climate comfort sleep system blows temperature-controlled air across the mattress, ideally with its cloud sheet.\nOrion Sleep System $1,795 $2,395 Save 25% Orion's water-based cooling sleep system is designed to be a sleek and effective assistant in your bedroom setup, providing cooling and rich sleep data tracking.\nView at OrionWhy we recommend it: The Orion Sleep System pairs dual-zone water cooling with sleep metrics and AI adjustments for less than Eight Sleep.",
@@ -120,7 +110,7 @@
     "source": "Business Insider"
   },
   {
-    "id": "NzQ=",
+    "id": "NzI=",
     "url": "https://m.economictimes.com/markets/stocks/news/high-flying-nifty-stocks-vs-beaten-down-gold-which-category-should-investors-bet-on-now/articleshow/136208530.cms",
     "title": "High flying Nifty stocks vs beaten down gold: Which category should investors bet on now?",
     "summary": "SynopsisNifty stocks are showing impressive gains while gold struggles at a 14-month low.\nHigh interest rates and a resilient US dollar are weighing heavily on gold's performance.\nMeanwhile, Indian equities are drawing renewed attention from foreign institutional investors.\nGoldman Sachs has raised its outlook for Indian stocks, projecting a steady recovery through 2027.\nHowever, the outlook for gold remains bleak due to ongoing macroeconomic challenges and evolving investment trends.",
@@ -128,5 +118,15 @@
     "bias": "left",
     "publishedAt": "2026-11-27T04:02:59Z",
     "source": "Economictimes.com"
+  },
+  {
+    "id": "ODA=",
+    "url": "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o",
+    "title": "Reform UK pledges to scrap hospital parking fees in England",
+    "summary": "Reform UK is promising to scrap parking fees at NHS hospitals in England for all patients, visitors, and staff if it wins power at the next election.\nThe party said rising parking charges in recent years were unfair, with some hospitals charging up to \u00a320 a day for parking spots.\nIt says it would compensate hospital trusts for the \u00a3300m they currently get from fees each year by raising more from foreign visitors using the NHS.\nThe health department said it expected charges to be reasonable, with fees used to maintain facilities or put towards funding health services.\nLeader Nigel Farage's previous support for an insurance-based healthcare model has harmed the party's standing on the health service, insiders admit.",
+    "category": "economics",
+    "bias": "lean right",
+    "publishedAt": "2026-11-27T06:00:41Z",
+    "source": "BBC News"
   }
 ]

@@ -1,36 +1,16 @@
 [
   {
-    "id": "MTA=",
-    "url": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o",
-    "title": "UK net migration at lowest level since 1997 as asylum claims also fall",
-    "summary": "The 77,000 figure is also the first time the UK has seen net migration in the tens of thousands since former PM David Cameron's controversial pledge 16 years ago to reach such a level.\nThe effect of those policies, plus emigration from the UK, has meant that while net migration had already begun to fall, it more than halved in the last 12 months alone.\nMahmood said the figures showed the government had \"restored control\".\n\"We have brought net migration to 77,000, down 92% from its peak under the Conservatives,\" she said.\nThat could push the net migration figures down even further next year, but the downwards blip is unlikely to last forever.\"",
-    "category": "immigration",
-    "bias": "left",
-    "publishedAt": "2026-11-26T13:03:29Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "NDY=",
-    "url": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-    "title": "UK Home Office waved through border system without a working fix for bad data",
-    "summary": "The regulator said the failings risked people being wrongly detained for additional checks at the UK border, potentially causing distress and other harm.\nREG ADBoth Helios and Warnings Index are watch-listing systems, designed to allow law enforcement officials \u2013 mainly but not exclusively Border Force \u2013 to check people's data against official records at the UK border.\nThis was not the case with Warnings Index, which had a dedicated team responsible for correcting data entries in real time.\nUnder Helios, staff were supposed to report inaccuracies to the organization responsible for the relevant source data, which would make the correction.\nREG ADBut the Home Office also said that including personal data in those helpdesk tickets would itself constitute a data breach.",
+    "id": "OQ==",
+    "url": "https://www.businessinsider.com/move-china-after-tech-layoff-2026-11",
+    "title": "I left New York after getting laid off from my tech job and moved to China at 29. I no longer want my old life back.",
+    "summary": "This as-told-to essay is based on a conversation with Belicia Ting-Lim Tan, a 30-year-old content creator and growth strategist.\nAfter about two years, I went into tech, working at Indeed doing product strategy and operations.\nI was getting paid well, had lots of benefits, a ton of flexibility, and the company had a great culture.\nI received a pretty good severance package, but most of it went toward covering my New York expenses before I moved.\nSo, I started making content on Chinese social media, and that's how I got connected with other expats.",
     "category": "immigration",
     "bias": "center",
-    "publishedAt": "2026-11-26T09:30:00Z",
-    "source": "Theregister.com"
+    "publishedAt": "2026-11-28T14:07:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "NDc=",
-    "url": "https://www.cbc.ca/news/canada/canada-safe-third-country-agreement-constitutional-challenge-9.7434846",
-    "title": "ICE almost deported this Eritrean woman to a third country after Canada turned her away",
-    "summary": "Earlier that summer, the Eritrean woman had tried to claim asylum at the Canadian border where she was turned away, and she was about to be deported to a third country.\nCanadian border agents skepticalWhen she arrived at the Canadian border on June 27, 2025, Negassi says border agents immediately expressed skepticism that she was really born in Eritrea.\nI know you guys pretend to be Eritrean and you come to Canada and you ask asylum,'\" Negassi said.\nEven the DNA tests, approved by a company endorsed by the Canada Border Services Agency, weren't enough.\nNegassi says it took her months to recover from her time at an ICE detention centre in Texas last year.",
-    "category": "immigration",
-    "bias": "left",
-    "publishedAt": "2026-11-26T09:00:00Z",
-    "source": "CBC News"
-  },
-  {
-    "id": "NDg=",
     "url": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands",
     "title": "At least 14 found dead on migrant boat off Spain\u2019s Canary Islands",
     "summary": "Share At least 14 found dead on migrant boat off Spain\u2019s Canary Islands on social mediaAt least 14 migrants have been found dead on a boat carrying more than 100 people that was rescued near Spain\u2019s Canary Islands, according to Territorial Policy Minister Angel Victor Torres.\nOn Saturday, Torres said \u201clast night it was confirmed that 14 migrants died in the boat that arrived in El Hierro\u201d.\nThe Spanish government delegation in the Atlantic archipelago also confirmed 14 deaths to the AFP news agency.\nThe Canary Islands are a Spanish region in the Atlantic Ocean, off the coast of northwest Africa.\nRecord arrivalsArrivals in the Canary Islands have accelerated since October, with a record 2,100 people reaching the islands in a single day earlier this week, mostly on El Hierro, which has 11,400 residents.",
@@ -38,6 +18,26 @@
     "bias": "lean left",
     "publishedAt": "2026-11-27T23:57:03Z",
     "source": "Al Jazeera English"
+  },
+  {
+    "id": "NDg=",
+    "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours",
+    "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+    "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.\nShare Two people die as hundreds of migrants reach Greek islands in 48 hours on social mediaTwo people have died as about 1,000 migrants and refugees in boats were rescued and taken to the Greek islands of Crete and Gavdos, according to coastguard reports.\nThey showed that Greek authorities and the European border agency Frontex picked up hundreds of people in boats between the early hours of Friday and Saturday afternoon.\nThe coastguard also reported six rescue operations since Friday evening when 391 migrants and refugees were brought to safety.\nBut arrivals from North Africa have \u2060\u2060recently surged, opening a new southern route to \u2060\u2060Gavdos and Crete.",
+    "category": "immigration",
+    "bias": "center",
+    "publishedAt": "2026-11-28T21:34:07Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NDk=",
+    "url": "https://www.yahoo.com/news/politics/articles/aclu-seeks-court-order-blocking-222932203.html",
+    "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+    "summary": "WASHINGTON (AP) \u2014 The Trump administration is abusing the grand jury process in an effort to unmask social media users anonymously criticizing its immigration enforcement tactics, civil rights attorneys claim in a federal court filing Friday.\nAdvertisement AdvertisementAdvertisement AdvertisementACLU attorneys sued on behalf of four unnamed social media users, asking the district court in Washington to block subpoenas seeking account information for users of social media companies, including Meta, Bluesky and X, formerly known as Twitter.\n\"The government is weaponizing the grand jury process to retaliate against people for expressing their political views online,\" ACLU attorney Laura Moraff said in a statement.\nThe ACLU argues that the subpoenas to social media platforms are part of a broader pattern of intimidation.\nAdvertisement AdvertisementThe civil rights organization says the Trump administration has shifted to using grand jury subpoenas \u2014 a more secretive process \u2014 after encountering pushback to the administrative subpoenas from users and tech companies.",
+    "category": "immigration",
+    "bias": "center",
+    "publishedAt": "2026-11-27T22:29:32Z",
+    "source": "Yahoo Entertainment"
   },
   {
     "id": "NTA=",
@@ -60,27 +60,27 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NTc=",
-    "url": "https://www.breitbart.com/europe/2026/11/25/greece-114-illegal-migrants-voluntary-return-prison/",
-    "title": "Greek Minister: 114 Illegal Migrants Choose Flight Home over Prison",
-    "summary": "Greek Migration Minister Thanos Plevris announced Wednesday that 114 illegal migrants left the country on what he described as the largest charter return flight ever organized in Greece by the International Organization for Migration, after opting for voluntary departure over jail time.\nRejected applicants are told they can \u201cgo voluntarily back to your country of origin,\u201d Plevris told Breitbart News in August.\nEgyptians traveling through Libya accounted for 3,200 illegal arrivals in the first half of 2025 against 69 returns.\nThe migration minister said he wants Greece to match its returns to its arrivals.\nIOM-assisted voluntary returns rose 54 percent over the first ten months of 2026, the Greek minister wrote Wednesday.",
+    "id": "NTQ=",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/estonia-closing-land-borders-with-russia-to-keep-out-spies",
+    "title": "Estonia closing land borders with Russia to keep out spies",
+    "summary": "Estonia closing land borders with Russia to keep out spiesNewsFeed Estonia closing land borders with Russia to keep out spiesEstonia is set to close its land border crossings to Russia by December 1.\nFamilies living on either side of the border are preparing for a long separation.\nEstonia\u2019s government says that the closures are necessary to prevent Russian intelligence agents from carrying out attacks.",
     "category": "immigration",
-    "bias": "right",
-    "publishedAt": "2026-11-26T02:25:47Z",
+    "bias": "lean left",
+    "publishedAt": "2026-11-27T04:46:15Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NTU=",
+    "url": "https://www.breitbart.com/europe/2026/11/28/at-least-eight-migrants-die-off-spains-canary-islands/",
+    "title": "At Least Eight Migrants Die Off Spain\u2019s Canary Islands",
+    "summary": "(AFP) \u2014 Between eight and 10 migrants were found dead aboard a boat off Spain\u2019s Canary Islands, maritime rescuers told AFP on Friday, putting immigration back in the spotlight ahead of Sunday\u2019s general election.\nCritics point to the Canary Islands and to Ceuta, the Spanish territory in north Africa where tens of thousands of migrants crossed from Morocco in July.\nThe Atlantic route from west Africa to the Canary Islands is one of the world\u2019s deadliest migration crossings.\nIn the year to November 15, 24,364 people reached the Canary Islands, reversing a downward trend that had seen 14,690 migrants arrive in the same period of 2025, according to interior ministry figures.\nCanary Islands regional leader Fernando Clavijo reiterated his call on X for the deployment of Frontex, the EU border agency.",
+    "category": "immigration",
+    "bias": "center",
+    "publishedAt": "2026-11-28T11:51:23Z",
     "source": "Breitbart News"
   },
   {
-    "id": "NTg=",
-    "url": "https://www.repubblica.it/en/europe/news/2026/11/26/news/migrants_smuggling_costs_routes_italy_un_report-425749733/",
-    "title": "Why migrants pay so much more to reach Italy",
-    "summary": "Why migrants pay so much more to reach Italy Alessandra ZinitiA new report by the United Nations Office on Drugs and Crime provides an updated picture of migration flows by following the money: smugglers charge considerably more for the shorter and less dangerous route to Italian shores",
-    "category": "immigration",
-    "bias": "lean left",
-    "publishedAt": "2026-11-26T00:00:00Z",
-    "source": "La Repubblica"
-  },
-  {
-    "id": "NjA=",
+    "id": "NTk=",
     "url": "https://www.bbc.co.uk/news/articles/cmvg23ql63ypo",
     "title": "Chris Mason: Immigration stats are down but will that be the end of the issue?",
     "summary": "We have had years and years strewn with the litter of politicians promising to cut net migration to under 100,000 annually.\nIn the latter decades of the last century, net migration was broadly net zero.\nIn the Conservative manifesto that year, she promised \"controlled, sustainable migration, with net migration down to the tens of thousands.\"\nInstead, they soared by almost a million \u2013 a giant spike on the graph of recent net migration, branded by his critics as the \"Boriswave.\"\nBut just as previous political choices still have consequences now, a persistently low net migration number, depending on who is coming and going, could have consequences in the future.",
@@ -88,5 +88,35 @@
     "bias": "lean right",
     "publishedAt": "2026-11-27T06:12:19Z",
     "source": "BBC News"
+  },
+  {
+    "id": "NjA=",
+    "url": "https://www.channelnewsasia.com/world/greece-retrieves-two-dead-migrants-rescues-41-near-crete-6589706",
+    "title": "Greece retrieves two dead migrants, rescues 41 near Crete",
+    "summary": "The coast guard took four of the migrants spotted on a rocky stretch of land on Gavdos to the nearby island of Crete for medical treatment, it said in a statement.\nGreece, long a favoured gateway to Europe for migrants and refugees from the Middle East, Africa and Asia, was on the frontline of Europe's migration crisis in 2015-2016 when nearly 1 million people landed on its islands, mainly from Turkey.\nTotal migrant arrivals have since dropped as Athens has bolstered sea and border patrols.\nBut arrivals from Libya of migrants - mostly from Bangladesh and those fleeing violence in Sudan - have surged in recent years, opening a new southern route to the islands of Gavdos and Crete.\nThe flow of migrants has boosted support for nationalist and far-right parties across Europe and pushed many governments towards tougher migration policies centred on border controls, deterrence and returns.",
+    "category": "immigration",
+    "bias": "lean left",
+    "publishedAt": "2026-11-28T18:20:06Z",
+    "source": "CNA"
+  },
+  {
+    "id": "NjY=",
+    "url": "https://www.bbc.co.uk/news/articles/crkgvjy7q83wo",
+    "title": "Noida: 164 foreigners rescued from cyberfraud racket",
+    "summary": "Police in India say they have uncovered an international cyberfraud and human trafficking operation on the outskirts of capital city Delhi and rescued 92 Indonesian and 72 Malaysian nationals.\nPolice and Indian banks have been trying to contend with an alarming rise in cyber fraud operations in recent years.\nThe federal government said most cases involved fake investment and trading scams.\nIn July, Lucknow Police arrested 119 people after raiding a fake international call centre targeting US citizens.\nFollow BBC News India on Instagram, external, YouTube,, external Twitter, external and Facebook, external.",
+    "category": "immigration",
+    "bias": "lean right",
+    "publishedAt": "2026-11-27T10:01:07Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "Njg=",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_syria-mulls-citizenship-children-foreign-fighters-271126",
+    "title": "Syria debates citizenship rights for children of foreign fighters",
+    "summary": "NewsFeed Syria debates citizenship rights for children of foreign fightersSyria is considering changes to its nationality law that could grant citizenship to children of Syrian mothers and foreign fighters.\nThousands face legal limbo because of unregistered marriages, missing fathers and a lack of identity documents.",
+    "category": "immigration",
+    "bias": "lean left",
+    "publishedAt": "2026-11-27T16:47:35Z",
+    "source": "Al Jazeera English"
   }
 ]
