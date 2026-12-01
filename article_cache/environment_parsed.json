@@ -1,36 +1,6 @@
 [
   {
-    "id": "MA==",
-    "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-    "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-    "summary": "Sponsor Message\ud83c\udfa7 NPR's Alina Selyukh says surveys indicate people are cutting back on other spending to spend during the holiday season.\nAlthough most people are doing their holiday shopping online, more are choosing to shop in person.\nOthers are turning to AI for holiday shopping.\nMy next attempt with AI, though, might not be this holiday season.\nCheck out what NPR is watching, reading and listening to this weekend:\ud83c\udf7f Movies: The holiday season is packed full of can't-miss films.",
-    "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-11-27T11:59:02Z",
-    "source": "NPR"
-  },
-  {
-    "id": "Ng==",
-    "url": "https://www.jalopnik.com/2325447/boring-normal-cars-bad-fuel-economy/",
-    "title": "9 Boring Normal Cars With Surprisingly Bad Fuel Economy",
-    "summary": "Of course, it doesn't have to be like that \u2014 fun commuter cars for enthusiasts who live in the city do exist.\nYou chose a practical commuter thinking you'd save money on gas, only to encounter lower mpg figures than those of larger, more engaging cars.\nUsually, it comes down to wrong powertrain choices, but the 2000s in particular marked a dark age for fuel economy, with the average new-vehicle rating dipping to a low of 19.3 mpg in 2004.\nIn this piece, we're lining up nine of these deceptively thirsty commuters, comparing them with often larger, more powerful alternatives from their time to expose their surprisingly bad fuel economy.\nWe ranked these cars based on their EPA-estimated combined ratings, descending from the merely disappointing down to the truly abysmal.",
-    "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-11-28T13:45:00Z",
-    "source": "Jalopnik"
-  },
-  {
-    "id": "MzE=",
-    "url": "https://www.wired.com/story/scientists-use-grand-theft-auto-to-model-the-effects-of-climate-change/",
-    "title": "Scientists Use Grand Theft Auto to Model the Effects of Climate Change",
-    "summary": "In this detailed rendering, researchers saw an unusual opportunity: What if these video games could be used to model the effects of the climate crisis?\nDeveloped by Rockstar Games, GTA is one of the most valuable intellectual properties in the video game industry.\nThe authors of the study, published in Geoscience Communication, created a digital model based on the video game\u2019s three-dimensional terrain maps.\nThis allowed them to estimate which areas of Los Santos would be submerged if sea levels continue to rise.\nThe researchers calculated these possibilities based on two climate scenarios used in the projections of the United Nations Intergovernmental Panel on Climate Change (IPCC).",
-    "category": "environment",
-    "bias": "lean left",
-    "publishedAt": "2026-11-27T10:30:00Z",
-    "source": "Wired"
-  },
-  {
-    "id": "MzI=",
+    "id": "MzA=",
     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
     "summary": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.\n\"Oil prices, gas prices, natural gas prices, fertilisers, all of them increased substantially,\" Birol said.\n\"In my view, most importantly, I don't see any credible pathway for the energy system, global energy system goes back where it was before the war.\"\nOfgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go.\nThe April price cap will be based on what happens to gas prices over the next three months.",
@@ -40,7 +10,7 @@
     "source": "BBC News"
   },
   {
-    "id": "MzM=",
+    "id": "MzE=",
     "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
     "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
     "summary": "COP31 climate talks fail to reach an agreement on fossil fuel languageCOP31 climate talks end without a final agreement Listen \u00b7 3:31 3:31toggle caption i Khalil Hamra/AP U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning.\nSeveral countries and the E.U.\nwould not accept a final proposal without this.\nSponsor Message",
@@ -50,9 +20,19 @@
     "source": "NPR"
   },
   {
-    "id": "MzQ=",
+    "id": "MzI=",
+    "url": "https://www.nature.com/articles/d41586-026-03886-3",
+    "title": "Fisheries are smarter \u2014 but will they be sustainable?",
+    "summary": "The fisheries here use traditional tools: traps tied by long ropes to floats that enable fishers to locate them.\nAdvances in satellite Internet access, artificial intelligence, batteries and robotics could curb the losses and help fisheries to produce more food while reducing pressure on marine ecosystems.\nAs warming waters change where species live, such tools could also help fisheries managers and conservationists to keep pace.\nFisheries can also use robotics developed for consumer electronics, drones and electric vehicles, including cameras, sensors, motors and batteries.\nHelp small-scale fisheriesBy democratizing fisheries science and management, AI could help small-scale fisheries to become more productive, resilient and sustainable.",
+    "category": "environment",
+    "bias": "lean left",
+    "publishedAt": "2026-11-30T00:00:00Z",
+    "source": "Nature.com"
+  },
+  {
+    "id": "MzM=",
     "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo",
-    "title": "UK weather: Met Office issues yellow warnings as November ends with heavy rain",
+    "title": "Met Office issues yellow warnings as November ends with heavy rain",
     "summary": "Heavy rain will soak much of the UK as November comes to a close, with more than 100mm (3.9in) forecast to fall in the wettest locations.\nThe Met Office has issued yellow weather warnings for some western parts of the country into the new week, with flooding and travel delays likely.\nIt comes as many regions have not received enough rain throughout autumn to relieve the ongoing drought.\nThe season overall has been drier than average for the UK, following on from a very dry summer, when parts of southern England went almost two months without any measurable rainfall.",
     "category": "environment",
     "bias": "center",
@@ -60,27 +40,7 @@
     "source": "BBC News"
   },
   {
-    "id": "Mzg=",
-    "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo",
-    "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-    "summary": "A tanker carrying up to 7,000 tonnes of diesel which capsized off the holiday island of Ibiza on Thursday will be towed to the port of Cartagena, officials in Spain say.\nAll 17 of the Malta-registered Med Emre's crew members were rescued but the chief engineer later died in hospital.\nThere had been concerns of a major oil spillage in the western Mediterranean but an inspection showed that the ship's fuel tanks are intact.\nThe Med Emre capsized 25 nautical miles (46 km; 29 miles) from Ibiza's coastline and 57 nautical miles from Valencia.\nIn 2002, Spain experienced one of its worst environmental disasters when the Prestige oil tanker ran into trouble off Galicia's coastline, in the country's north-west.",
-    "category": "environment",
-    "bias": "lean left",
-    "publishedAt": "2026-11-27T20:34:45Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "Mzk=",
-    "url": "https://www.aljazeera.com/economy/2026/11/27/i-cannot-go-to-work-iranians-contend-with-pollution-as-well-as-us-war",
-    "title": "\u2018I cannot go to work\u2019: Iranians contend with pollution as well as US war",
-    "summary": "At the same time, air pollution increases the cost of seeing a doctor and buying the medication I need to manage my breathing problems.\nOther major Iranian cities, including Mashhad, Isfahan, Shiraz, Tabriz and Ahvaz, are also grappling with air pollution.\nEye and skin problems also tend to become more common as a result of air pollution.\nWe are also working to reduce gas flaring at refineries, which contributes both to air pollution and global warming.\u201dHowever, the efforts of Iran\u2019s environmental authorities have done little to reassure the public about the country\u2019s air pollution problem.\nBut Yazdani says there is little substantial research demonstrating that vitamins can reduce the health effects of air pollution.",
-    "category": "environment",
-    "bias": "lean left",
-    "publishedAt": "2026-11-27T10:15:44Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NDA=",
+    "id": "MzY=",
     "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
     "title": "Facing extinction, the world\u2019s largest sea turtle is making a surprising move",
     "summary": "The sandy beaches of Ecuador are emerging as a promising refuge for the world's largest sea turtle, a critically endangered species facing an uncertain future.\nResearchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season.\nThey are making their way alongside nature against all odds, representing hope for this species and other sea turtle species even as they reach tipping points.\"\nThe eastern Pacific leatherback is unique among sea turtles in its ability to thrive in both warm and cold environments.\nA Population Facing ExtinctionSince the 1980s, the eastern Pacific leatherback population has declined by more than 90%.",
@@ -90,17 +50,7 @@
     "source": "Science Daily"
   },
   {
-    "id": "NDE=",
-    "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo",
-    "title": "African cities Lagos and Alexandria sinking faster than expected, study finds",
-    "summary": "Some of Africa's largest cities are sinking faster than previously thought, new research shows.\nScientists used radar imagery from the European Space Agency's Sentinel-1 satellites to map how much the land beneath 20 African coastal cities had moved.\nThe study found that some cities - including Lagos in Nigeria and Alexandria in Egypt - were sinking much faster than previously estimated in 2021 by the UN's climate body, the Intergovernmental Panel on Climate Change (IPCC).\nWhile some causes of this sinking, or subsidence, are natural, many are the result of human activities, such as the extraction of groundwater from underneath the Earth's surface.\nSeven million people, one million buildings and $180bn (\u00a3137bn) of assets could be at flood risk by 2050, the paper estimated.",
-    "category": "environment",
-    "bias": "lean left",
-    "publishedAt": "2026-11-27T19:03:18Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "NDI=",
+    "id": "Mzc=",
     "url": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o",
     "title": "Climate change campaigner confronts company in documentary",
     "summary": "\"I'm a father, I don't want to leave a world that my daughter grows up in that's impoverished.\"\nI don't think they expected us to be how we were.\nOver time she has found like-minded people and said taking action \"really helps\" the climate anxiety she felt growing up.\nThere are 151 cities from 19 different countries attached to Future Council members and Skye hopes this \"continues to grow\".\nClimate Change and Me: Future Council is available now on iPlayer",
@@ -110,7 +60,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDM=",
+    "id": "Mzk=",
     "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o",
     "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
     "summary": "Days after the US military detonated nearly five tonnes of toxic explosives in Iowa, there were no indications of elevated lead levels in local drinking water, the Environmental Protection Agency (EPA) said.\nBut the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.\nThe agency said it had tested \"samples of finished treated drinking water and untreated water at the intake\".\n\"We will continue to provide updates in the coming days as new lab results for over 3,200 air, soil, dust and water samples (collected pre and post detonation) rapidly return and get validated,\" it posted on X.\nBefore the detonation, they sampled 35 drinking water sources across Iowa, Illinois and Missouri to \"set a baseline\", the EPA said.",
@@ -120,17 +70,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDU=",
-    "url": "https://rt-english.com/india/649388-cop31-breakdown-west-developing-nations/",
-    "title": "COP31 breakdown exposed a deepening Global South-West rift over climate transition",
-    "summary": "For India, COP31\u2019s breakdown reinforces a long-standing concern that global climate ambitions must accommodate the energy security and development priorities of emerging economies.\nFor import-dependent countries such as India, reducing fossil fuel consumption offers long-term benefits, but replacing existing energy infrastructure carries substantial costs.\nThese projections show how gradually global energy systems are likely to evolve under current and announced policies.\nIndia\u2019s approach consequently highlights a broader consideration for global climate negotiations, as common decarbonization objectives need not require identical national pathways or implementation timelines.\nIndia\u2019s approach underscores a broader point for global climate negotiations: shared decarbonization goals do not require identical national pathways or timelines.",
-    "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-11-27T05:43:26Z",
-    "source": "Rt-english.com"
-  },
-  {
-    "id": "NDY=",
+    "id": "NDE=",
     "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
     "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
     "summary": "EPA says initial tests show no toxic lead contamination in Iowa following detonationtoggle caption i U.S. Environmental Protection Agency/U.S.\nThe EPA says a team of 300 personnel and contractors spent the days immediately following Wednesday's blast collecting samples, in addition to monitoring for airborne lead for 30 consecutive hours.\nSponsor MessageLead is a toxic heavy metal that does not degrade or break down over time.\nMilitary explosives experts detonated 68 drums of aging lead azide at the Iowa Army Ammunition Plant in Middletown after it was found to be at risk of spontaneous explosion.\n\"The lead-up to the detonation should never have been so chaotic and unclear,\" he said after the detonation .",

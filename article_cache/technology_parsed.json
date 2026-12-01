@@ -1,16 +1,26 @@
 [
   {
-    "id": "MTU=",
-    "url": "https://www.london.edu/think/ai-bubble-about-to-burst",
-    "title": "New research suggests AI bubble bursting and to expect major market collapse",
-    "summary": "Speak to most AI investors and you will hear a level of anxiety about the current financial markets, despite record profits in recent years from the likes of Nvidia, Anthropic et al.\nA bubble occurs when prices rise above what fundamentals can justify, because investors expect to sell to someone else at a still higher price.\n\u201cBut we observe neither fundamentals nor investors' expectations, so bubbles have historically been identified only ex post.\nWe built our index using data from 1843, and we went all the way until 2013.\u201dThe index was then extended with Economist articles from 2014 to September 2026.\n\u201cThe Economist talks about bubbles all the time, even in very quiet periods, so the level alone tells you little,\u201d Grotteria says.",
+    "id": "Nw==",
+    "url": "https://www.businessinsider.com/jamie-dimon-jpmorgan-small-navy-seal-teams-2026-11",
+    "title": "Inside Jamie Dimon's 'Navy SEAL' approach to getting big things done",
+    "summary": "Canton's team, which advises clients on private financing, is one of many smaller, nimble teams at the nation's largest bank that exemplify CEO Jamie Dimon's favored group structure.\nSmall teams need total buy-in from their members, Dimon said in the letter, and can help break through bureaucracy.\nSome JPMorgan teams are bigger by design, though, like its 550-person innovation economy team that has two leaders.\nHis approach echoes some of Dimon's other leadership tenets, as the banking boss has previously said that the best leaders show humility and welcome criticism from junior staff.\n\"If we're not set up to be as successful as we need to be, we make changes quickly \u2014 that's the advantage of a small team,\" Tartaglia said.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-27T02:44:12Z",
-    "source": "London.edu"
+    "bias": "lean left",
+    "publishedAt": "2026-11-28T09:31:01Z",
+    "source": "Business Insider"
   },
   {
-    "id": "MTY=",
+    "id": "MTE=",
+    "url": "https://www.bgr.com/2326466/how-much-would-it-cost-buy-3d-printer-2016-vs-2026/",
+    "title": "How Much Would It Cost To Buy A 3D Printer In 2016 Vs. 2026?",
+    "summary": "Let's say you wanted to get into 3D printing today: There are several multi-color printers available for under $300 and prices can go as low as $200 if you're fine with smaller, single-color prints.\nAlthough 3D printing has technically existed since the 1980s, it was primarily used for industrial purposes and smaller, commercially available printers weren't readily available to hobbyists until closer to the 2010s.\nThanks to inflation, every dollar spent in 2016 is now worth about $1.40, meaning the equivalent to a $600 printer back then would actually cost closer to $846 today.\nSimilarly, a $600 printer purchased today would have cost approximately $425 in 2016 dollars.\nFor the above examples, that works out to about $500 for the modern Prusa, $1,200 for the new LulzBot, and $1,850 for the Formlabs \u2014 all cheaper than their 2016 prices.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-11-29T22:17:00Z",
+    "source": "BGR"
+  },
+  {
+    "id": "MTU=",
     "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
     "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
     "summary": "The Department for Work and Pensions (DWP) has confirmed the cyber incident affecting pension and benefit systems was an attack and not accidental.\nWork and Pensions Secretary Pat McFadden said there had been an \"unauthorised attempt to gain access to DWP systems\".\nOnline benefits and pensions services were still down on Saturday after the incident forced the government to take them offline.\nExperts from the National Cyber Security Centre and Government Cyber Co-ordination Centre are working to understand the cause of the attack.\n\"Cyber security is vital to our national security,\" she added.",
@@ -20,27 +30,17 @@
     "source": "BBC News"
   },
   {
+    "id": "MTY=",
+    "url": "https://www.businessinsider.com/math-ai-students-careers-caltech-ai-openai-chatgpt-anthropic-2026-11",
+    "title": "Meet the math students embracing AI",
+    "summary": "Business Insider spoke to three such students earlier this month at Caltech's mathathon, an event where participants used AI to solve math problems.\nAI was indeed ripping through the math field, and save for this small cohort of Caltech students, few people were proposing any concrete solutions.\nLike other students, McKoen said he wasn't a believer in AI until recently.\nHe said he knows other math professors who advise their students not to learn AI.\nStill, McKoen said he hasn't fully adapted to AI, noting that his specialty is highly exposed to being overtaken by AI.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-11-29T10:19:01Z",
+    "source": "Business Insider"
+  },
+  {
     "id": "MTc=",
-    "url": "https://www.businessinsider.com/mark-zuckerberg-plays-gta-6-muse-charm-tracks-thanksgiving-turkey-2026-11",
-    "title": "Mark Zuckerberg's Thanksgiving menu: 'GTA 6,' smoked meat, and Meta's AI gadget",
-    "summary": "Mark Zuckerberg found time for a very Mark Zuckerberg \"GTA 6\" side quest this Thanksgiving: promoting Meta's AI hardware.\n\"You're supposed to be making the turkey,\" Chan says.\nInstead of answering her directly, Zuckerberg asks his Muse Charm \u2014 a pocket-sized device for speaking with Muse, Meta's AI agent \u2014 for an update.\n\"Tried a new strategy and got Muse to smoke my turkey this year,\" Zuckerberg wrote in the Instagram post's caption.\nThe standalone gadget gives users voice access to Muse, which Meta says can carry out tasks across connected apps and websites.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-27T12:02:44Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTg=",
-    "url": "https://www.businessinsider.com/meet-10-robotics-companies-that-raised-most-money-2026-far-2026-11",
-    "title": "From Waymo to Jeff Bezos' Prometheus, meet the biggest fundraisers in robotics and physical AI",
-    "summary": "From robotaxis and military drones to humanoids that might someday fold your laundry, Silicon Valley is betting billions on a future filled with robots.\nSo far, robotics and physical AI companies have raised $97.3 billion dollars across more than 1,200 deals globally \u2014 more than double the $47.4 billion raised in all of 2025, according to Crunchbase.\nThe funding boom spans established businesses like Waymo and early bets on humanoids from companies like Neura Robotics.\nDefense companies, particularly drone makers such as Anduril, Shield AI, Helsing, and Saronic, account for some of the biggest rounds.\nHere are the 10 robotics and physical AI companies that have raised the most funding this year, according to data from Crunchbase.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-27T10:00:02Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTk=",
     "url": "https://www.cnet.com/tech/services-and-software/outage-prep-guide-for-emergencies/",
     "title": "Tired of Sudden Outages? Your Go-To Prep Guide for Everyday Disruptions",
     "summary": "\u201cEmergency preparedness is NOT just about earthquakes, floods, hurricanes, severe storms or wildfires,\u201d said Chris Reynolds, an emergency management professor and expert from American Military University.\nIf internet service is out for a long time, however, it could cause major problems.\nKeep supplies, like water, flashlights and batteries, food and a first aid kit, in your home, as suggested by Ready.gov.\nOther utility outages like water, sewage or gasUtilities have become increasingly popular targets for hackers.\n\u201cFinally, and most importantly, decide in advance how family members will reconnect if separated during a crisis or emergency,\u201d Reynolds said.",
@@ -50,7 +50,7 @@
     "source": "CNET"
   },
   {
-    "id": "MjA=",
+    "id": "MTg=",
     "url": "https://finance.yahoo.com/technology/ai/articles/trump-says-sec-plans-mandate-203825733.html",
     "title": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term",
     "summary": "(Bloomberg) -- Donald Trump said the Securities and Exchange Commission is planning to make it mandatory to use the term \"super intelligence\" as the president renews his efforts to rebrand artificial-intelligence technology.\nMost Read from Bloomberg\"Our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory,\" Trump said in a social media post that criticized a Fox News host for using the AI term.\nThe SEC could take different approaches in trying to get publicly traded companies to comply with the president's preferred terminology.\nBut to create a binding legal requirement, the SEC would likely have to go through a rulemaking process, which would require it to conduct cost-benefit analysis for companies having to switch to using \"super intelligence.\"\nThe White House and the SEC did not immediately provide details about what changes the agency plans to make.",
@@ -60,34 +60,64 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "MjE=",
-    "url": "https://www.foxnews.com/tech/ai-bionic-eye-breakthrough-restore-sight",
-    "title": "AI bionic eye breakthrough could help restore sight",
-    "summary": "Scientists are developing an AI bionic eye approach that learns how an individual's brain responds to electrical stimulation.\nAlthough the technology remains experimental, it could eventually help people who have lost their sight regain some degree of vision.\nHow an AI bionic eye worksWhen you look at something, your eyes send signals to your brain, which processes what you're seeing.\nCould an AI bionic eye restore actual vision?\nAI could help close that gap by learning how each person's brain responds and identifying better ways to deliver electrical signals.",
+    "id": "MTk=",
+    "url": "https://www.businessinsider.com/google-gemini-vibe-code-cafe-london-experience-dog-face-coffee-2026-11",
+    "title": "Google printed my dog\u2019s face on coffee to convince me to vibe code \u2014 and it almost worked",
+    "summary": "I got my coffee this week from Google's pop-up \"Vibe Caf\u00e9,\" one of the company's efforts to get people to vibe code, in London's Shoreditch neighborhood on my way to work.\nAdd to Preferred SourcesLike me, many people who walked in don't have much experience with vibe coding, the Google employee said.\nHe said he'd asked just for a camera design, but the art generator, which the Google employee said was itself vibe-coded, added the squirrel.\nMantis doesn't plan to start vibe coding, but said he'd experiment with the technology on a \"lazy day.\"\nAlice TecotzkyEse Bobori, 44, used Google's tools to build his audiobook startup, partly through vibe coding.",
     "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-11-27T18:45:13Z",
-    "source": "Fox News"
+    "bias": "center",
+    "publishedAt": "2026-11-29T10:01:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjA=",
+    "url": "https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html",
+    "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
+    "summary": "\"Nvidia does not get a do-over\" with Huang returning to the helm, said Simon Leopold, a managing director at Raymond James.\nIt's a pivotal moment for Huang's comeback tour after his misconduct led to an 11-day ouster.\nHuang and Nvidia General Counsel Tim Teter are poised for three sessions before key House and Senate committees in the coming days, starting Tuesday.\nThe Singapore-based business was blacklisted last week over concerns that it facilitates the illegal transfer of Nvidia chips to China.\nDuring the Washington showdown, Nvidia's Huang will have to navigate the type of questioning that he's seldom faced \u2014 with the consequences going far beyond the committee rooms of Congress.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-29T18:00:00Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "MjE=",
+    "url": "https://www.businessinsider.com/ukraine-naval-drone-maker-predicts-navies-swell-cheap-ai-vessels-2026-11",
+    "title": "A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels",
+    "summary": "The maker of a Ukrainian drone that has been hammering Russia at sea predicts that pretty navies worldwide are going to swell with cheap, AI-powered vessels, making them an element of modern naval warfare.\nPartner nations are already looking at \"integrated coordinated operations\" involving crewed vessels and naval drones, he said.\nMany partners are investing in uncrewed naval capabilities that can take over some roles in dangerous waters that once required human crews, at far lower cost than some traditional naval assets.\nIt has also employed naval drones in patrols, reconnaissance, rescue, and strike operations.\nOther navies across Europe are also operating or testing uncrewed vessels, from mine-hunting to surveillance drones, though most are still a long way from AI-powered fleets.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-11-29T12:13:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "MjI=",
-    "url": "https://neuralnetworksanddeeplearning.com/",
-    "title": "Neural Networks and Deep Learning",
-    "summary": "Neural Networks and Deep LearningI wrote this book between 2011 and 2015.\nAt the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity.\nAI systems will enable technologies which are far more destructive than matches.\nThe ethical justification for working on frontier AIMany people inside the frontier AI labs genuinely believe AI systems may pose a catastrophic threat.\nAnother is the pattern at all the frontier labs of making and later breaking crucial promises.",
+    "url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/",
+    "title": "Hackaday Links: November 29, 2026",
+    "summary": "But there was no way to know the extent of the damage to the asteroid itself.\nOf course, said object needs to have considerable heft \u2014 in this experiment it was an elevator\u2019s 1.8 metric ton (4,000-pound) counterweight.\nThe sensor picks up the vibrations in the mouth and, with a bit of calibration, can make out the words being spoken.\nOne can imagine a number of different applications for this technique, particularly in the field of assistive technology.\nSee something interesting that you think would be a good fit for our weekly Links column?",
     "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-11-27T19:31:01Z",
-    "source": "Neuralnetworksanddeeplearning.com"
+    "bias": "lean right",
+    "publishedAt": "2026-11-30T00:00:36Z",
+    "source": "Hackaday"
   },
   {
     "id": "MjM=",
-    "url": "https://www.nature.com/articles/d41586-026-03849-8",
-    "title": "Why the incoming US Congress should ban the development of self-improving AI",
-    "summary": "An immediate priority should be to ban AI systems that can improve themselves without human authorization or oversight.\nVoters fear that granting such autonomy to the technology would risk surrendering human control over AI altogether.\nMost of the major AI companies are already using the technology to automate parts of AI development.\nIf AI systems increasingly participate in building their successors, such failures could intensify.\nThe law should instead prevent AI systems from independently taking consequential steps in AI development, such as launching a training run for a new frontier model or deploying it internally for AI research.",
+    "url": "https://tech.slashdot.org/story/26/11/28/024225/will-ai-bots-ever-catch-on-for-online-shopping",
+    "title": "Will AI Bots Ever Catch on for Online Shopping?",
+    "summary": "\"Bond reflected that good Americans were fine people and that most of them seemed to come from Texas.\"\n- Ian Fleming, \"Casino Royale\"",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-27T00:00:00Z",
-    "source": "Nature.com"
+    "bias": "left",
+    "publishedAt": "2026-11-28T04:45:00Z",
+    "source": "Slashdot.org"
+  },
+  {
+    "id": "MjQ=",
+    "url": "https://www.businessinsider.com/400k-tech-job-exciting-ai-overlooked-electrical-engineer-hardware-2026-11",
+    "title": "My $400k tech job just got more exciting because of AI",
+    "summary": "Business Insider is looking to speak to AI engineers, machine learning engineers, AI solutions architects, and others who think they have one of the most exciting jobs of the AI revolution.\nBefore we hand the product over to software engineers, we often use a primitive type of software to check for hardware-related glitches.\nSometimes I think electrical engineers aren't getting enough credit.\nHowever, AI is doing a lot of the coding in software engineering these days.\nFor many software engineers I know, their job has become less hands-on and more about reviewing the code.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-29T10:31:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "MjU=",
@@ -100,77 +130,77 @@
     "source": "Business Insider"
   },
   {
-    "id": "Mjg=",
-    "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-    "title": "Schneier on Security",
-    "summary": "It\u2019s an expanded version of the one I posted as \u201cWe Get the Infrastructure We Pay For.\u201dIt\u2019s been a bad week for our computerized infrastructure.\nOur computerized infrastructure is both vulnerable and fragile.\nThe technologies we rely on are built and maintained within our economic system\u2014and that\u2019s where the core problems lie.\nSecurity, safety, resilience, redundancy and recoverability are all essential parts of reliable technology, but they are all costs.\nUpgrading our computerized systems, increasing their reliability, removing single points of failure, and making them more resilient are all technical problems.",
+    "id": "MjY=",
+    "url": "https://tech.slashdot.org/story/26/11/28/073256/artists-are-quitting-facebook-and-instagram-over-fears-ai-will-steal-their-work",
+    "title": "Artists Are Quitting Facebook and Instagram Over Fears AI Will Steal Their Work",
+    "summary": "\"Bond reflected that good Americans were fine people and that most of them seemed to come from Texas.\"\n- Ian Fleming, \"Casino Royale\"",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-11-27T12:02:49Z",
-    "source": "Schneier.com"
+    "publishedAt": "2026-11-28T16:00:00Z",
+    "source": "Slashdot.org"
+  },
+  {
+    "id": "Mjc=",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+    "title": "College Board says hackers likely used AI to access student accounts",
+    "summary": "College Board says hackers likely used AI to access student accountstoggle caption i Justin Tallis/AFP via Getty ImagesThe College Board, the nonprofit that runs the SAT and Advanced Placement exams, says hackers got into systems that students use to open accounts and apply for financial aid.\nIt has taken a key aid form offline during the last weeks of college application season.\n\"College Board has identified unauthorized activity affecting certain user accounts and College Board products,\" the organization said in a statement Friday.\nThis access allowed the hackers to access some basic account information \u2014 names and email addresses \u2014 for what the organization said was just a \"subset\" of users.\nA spokesperson for College Board told NPR that the \"incident has the markings of being facilitated by ARTEX,\" an open-source AI tool.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-11-29T16:32:50Z",
+    "source": "NPR"
+  },
+  {
+    "id": "Mjg=",
+    "url": "https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips",
+    "title": "Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips",
+    "summary": "\"Bond reflected that good Americans were fine people and that most of them seemed to come from Texas.\"\n- Ian Fleming, \"Casino Royale\"",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-11-28T00:25:00Z",
+    "source": "Slashdot.org"
   },
   {
     "id": "Mjk=",
-    "url": "https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501",
-    "title": "UK government rejects national consultation on AI datacenters",
-    "summary": "The UK government has rejected calls for a UK-wide public consultation on the environmental impacts of AI datacenters, despite a petition attracting more than 39,000 signatures.\nREG ADIn its response, published on November 23, the government ruled out the requested UK-wide environmental consultation, saying individual projects' impacts should be addressed through the planning process.\nIt pointed instead to a separate consultation on its draft datacenter planning policy, open until January 8, 2027.\nThey also provide the infrastructure needed to develop and use AI,\" the Department for Business, Innovation, Science and Trade (BIST) says.\n\"Building more capacity in the UK will support economic growth and innovation, while strengthening national resilience and ensuring the UK is well placed to realize the opportunities presented by AI.\"",
+    "url": "https://tech.slashdot.org/story/26/11/28/2121225/ai-enthusiast-replaces-linux-with-a-fast-24kb-assembly-os-that-boots-in-74-milliseconds",
+    "title": "AI Enthusiast Replaces Linux With a Fast 24KB Assembly OS That Boots In 74 Milliseconds",
+    "summary": "\"Bond reflected that good Americans were fine people and that most of them seemed to come from Texas.\"\n- Ian Fleming, \"Casino Royale\"",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-27T12:38:00Z",
-    "source": "Theregister.com"
-  },
-  {
-    "id": "MzA=",
-    "url": "https://www.businessinsider.com/kids-ipod-music-player-offline-device-globluum-2026-11",
-    "title": "My Quest to Find a Modern-Day iPod for My Kids",
-    "summary": "Something I've heard over and over, both in real conversations with mom friends and in online parenting groups, is the desire to have some form of kid-friendly music player.\nI've found the solution: it's this $70 music player from Globluum.\nThe Globluum music player for kids can offline sync Spotify, Amazon Music, and Apple Music, but has no apps or internet access.\nThere are some great screen-free audio devices \u2014 the Toniebox or the Yoto player, but these are generally designed for preschoolers and young kids.\nKatie Notopoulos / Business InsiderThat's how I ended up with the Globluum MP3 player for kids.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-27T10:15:01Z",
-    "source": "Business Insider"
+    "bias": "left",
+    "publishedAt": "2026-11-28T23:30:00Z",
+    "source": "Slashdot.org"
   },
   {
     "id": "MzU=",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-    "title": "Scientists turn one of the world\u2019s hardest-to-recycle plastics into high-performance lubricating oil",
-    "summary": "Researchers at Virginia Tech have developed a new chemical process that transforms one of the world's most difficult plastics to recycle into a high-performance lubricant material.\nTurning Plastic Waste Into High-Performance LubricantsMeanwhile, global demand for lubricants continues to grow, and producing these materials can come with significant environmental costs.\n\"Number one, we have proved that it is feasible to use plastic waste to make high-performance lubricants.\n\"We want to help improve the recycling and upcycling of PVC,\" Liu said.\nThe research establishes that discarded PVC can serve as a starting material for producing high-performance lubricants.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "title": "[Bug]: agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 \u00b7 Issue #1890 \u00b7 google-antigravity/antigravity-cli",
+    "summary": "Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-11-27T09:52:24Z",
-    "source": "Science Daily"
+    "publishedAt": "2026-11-29T10:46:31Z",
+    "source": "Github.com"
   },
   {
-    "id": "NDQ=",
-    "url": "https://www.bgr.com/2326120/things-you-should-never-use-to-clean-solar-panels/",
-    "title": "4 Things You Should Never Do When Cleaning Your Solar Panels",
-    "summary": "Cleaning solar panels isn't too cumbersome if you know what you are doing and understand a few easy do's and don'ts.\nFor example, when using water, avoid hard tap water, which has more minerals than distilled water, which lacks minerals.\nMineral deposits can affect how your solar panel works, forcing you to clean it again with a less abrasive method to remove them.\nBefore you clean solar panels manually, always turn them off first.\nOtherwise, the panels can still shock or short-circuit if you leave them on while cleaning.",
+    "id": "Mzg=",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "title": "If you want failover to work, use it often \u2022 Benjamin Cane",
+    "summary": "Yes, having both environments process traffic avoids most of the scenarios I mentioned in passive environments.\nTheir normal failover takes them down to two, but sometimes they unexpectedly need to run on just one.\nMake Failover Part of Normal Operations #These challenges become easier to identify and address when you incorporate failover into normal operations.\nYou just exercised a planned failover.\nA planned traffic shift and an unexpected failure aren\u2019t the same thing.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-27T16:17:00Z",
-    "source": "BGR"
+    "bias": "center",
+    "publishedAt": "2026-11-29T17:02:54Z",
+    "source": "Bencane.com"
   },
   {
-    "id": "NTc=",
-    "url": "https://marvindanig.com/blog/nations-must-die/",
-    "title": "Nations must die: AI, abundance, and a future beyond borders \u2014 Marvin Danig",
-    "summary": "The Router Called NationA nation is an old answer to a hard problem: how do millions of people share land, food, work, risk, and responsibility?\nFields still need water.\nShared systems need rules people can challenge and operators they can remove.\nIf a company can shut off a town\u2019s water, a national government may be the only institution strong enough to stop it.\nIf your community has fought over who owns its water, power, or land, I\u2019d like to hear what happened.",
+    "id": "NDI=",
+    "url": "https://slickdeals.net/f/20431257-energy-esw-c8-240w-powered-subwoofer-99-free-s-h",
+    "title": "Energy ESW-C8 240W Powered Subwoofer",
+    "summary": "Deal History includes data from multiple reputable stores, such as Best Buy, Target, and Walmart.\nThe lowest price among stores for a given day is selected as the \"Sale Price\".\nSale Price does not include sale prices at Amazon unless a deal was posted by a community member.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-28T11:05:35Z",
-    "source": "Marvindanig.com"
+    "bias": "lean left",
+    "publishedAt": "2026-11-29T17:53:43Z",
+    "source": "Slickdeals.net"
   },
   {
-    "id": "NTg=",
-    "url": "https://www.project-syndicate.org/commentary/fixing-broken-food-system-requires-social-not-technological-innovation-by-andrea-borghini-et-al-2026-11",
-    "title": "Reimagining Food Innovation",
-    "summary": "Food innovation is as much about sociocultural processes and cultivating human relationships as it is about scientific breakthroughs and environmental sustainability.\nRefugee Food, a French festival that connects diners with refugee chefs, shows how food can bridge societal and cultural divides.\nIn 2024, an estimated 673 million people faced hunger, while roughly 2.3 billion experienced moderate or severe food insecurity.\nFood offers opportunities to promote human flourishing and social cohesion because eating is a continuous need that encourages informality and allows for spontaneity and creativity.\nThat is why social innovations are superior to high-tech fixes for our broken food systems.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-27T16:13:16Z",
-    "source": "Project Syndicate"
-  },
-  {
-    "id": "NjU=",
+    "id": "NDM=",
     "url": "https://www.aljazeera.com/news/2026/11/28/how-israel-is-fast-tracking-data-centres-in-bid-to-become-ai-superpower",
     "title": "How Israel is fast-tracking data centres in bid to become \u2018AI superpower\u2019",
     "summary": "Israel is looking to data centres to boost its data processing, military strength and global clout.\nIsrael currently counts 67 data centres, according to research group Data Center Map, and Netanyahu\u2019s government has been removing regulatory bottlenecks to facilitate new projects.\n\u201cOn pure market-efficiency grounds, domestic AI data centres are often hard to justify,\u201d Esposito told Al Jazeera.\n\u201cWe must do this because we are a small and threatened country.\u201dErez Askal, the head of Israel\u2019s National AI Directorate, echoed this sentiment.\nEurope\u2019s conundrumAs Israel fast-tracks data centres, Europe is lagging behind due to severe power grid bottlenecks, slow permitting processes and public backlash against data centres.",
