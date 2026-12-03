@@ -1,5 +1,35 @@
 [
   {
+    "id": "NA==",
+    "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+    "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+    "summary": "On Tuesday, Nvidia CEO Jensen Huang is expected to face questions at a closed-door deposition on Capitol Hill about the recent scandal that has engulfed his company and upended the global economy.\nThe transcribed deposition before the House Foreign Affairs Committee and the House China Select Committee will mark the first time House investigators will question him directly about the scandal.\nThe deposition of Huang is also expected to include questions about Nvidia\u2019s interactions with the Commerce Department while its Bureau of Industry and Security ran an investigation into Megaspeed, the sources say.\nThat marked an abrupt change from the original plan to also include the House Intelligence Committee\u2019s Republican chairman, Rick Crawford, and the top Democrat, Jim Himes, as well as their committee staff.\nOne person familiar with the intelligence committee\u2019s thinking added it will attempt to schedule a classified deposition with Huang at a later date, since the Tuesday deposition will take place in an unclassified setting.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-01T10:30:00Z",
+    "source": "Wired"
+  },
+  {
+    "id": "Nw==",
+    "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "title": "Read Jensen Huang\u2019s opening remarks to Congress: \u2018I made serious mistakes\u2019",
+    "summary": "We invest in the next generation of American companies, helping entrepreneurs turn bold ideas into new businesses and industries.\nWe must protect America\u2019s national security, sustaining its technology leadership, and expanding U.S. global influence.\nWhen countries and companies build on American infrastructure, they create opportunities for American AI models to reach new users and American companies to serve new markets.\nWe welcome the opportunity to work constructively with Congress and the Administration to develop the policies that best ensure America\u2019s security and success.\nAmerica\u2019s national security comes first, and it is my firm belief that we comply with all U.S. national security and export control laws.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-01T15:21:28Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MTA=",
+    "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+    "title": "Fujifilm\u2019s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+    "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels.\nThe Fujifilm X-T6 is expected to be available in late December with an all-black finish or a version with a silver top plate.\nThe body alone will be $2,099.95, but the X-T6 can also be bundled with a Fujinon XF 16 to 50mm lens for $2,499.95.\nThe X-T6 will be available later this month in two color options: all black or black and silver.\nImage data from the sensor is processed by a deep-learning mode to estimate the distance between the foreground, subject, and background in real time.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-01T22:24:26Z",
+    "source": "The Verge"
+  },
+  {
     "id": "MTI=",
     "url": "https://finance.yahoo.com/markets/stocks/article/anthropics-stunning-stock-rebound-is-continuing-105302372.html",
     "title": "Anthropic's stunning stock rebound is continuing",
@@ -21,36 +51,26 @@
   },
   {
     "id": "MTU=",
-    "url": "https://www.bgr.com/2326466/how-much-would-it-cost-buy-3d-printer-2016-vs-2026/",
-    "title": "How Much Would It Cost To Buy A 3D Printer In 2016 Vs. 2026?",
-    "summary": "Let's say you wanted to get into 3D printing today: There are several multi-color printers available for under $300 and prices can go as low as $200 if you're fine with smaller, single-color prints.\nAlthough 3D printing has technically existed since the 1980s, it was primarily used for industrial purposes and smaller, commercially available printers weren't readily available to hobbyists until closer to the 2010s.\nThanks to inflation, every dollar spent in 2016 is now worth about $1.40, meaning the equivalent to a $600 printer back then would actually cost closer to $846 today.\nSimilarly, a $600 printer purchased today would have cost approximately $425 in 2016 dollars.\nFor the above examples, that works out to about $500 for the modern Prusa, $1,200 for the new LulzBot, and $1,850 for the Formlabs \u2014 all cheaper than their 2016 prices.",
+    "url": "https://www.businessinsider.com/nvidia-ian-buck-trump-ai-rebrand-superintelligence-2026-12",
+    "title": "Nvidia's Ian Buck Picks up Trump's AI Rebrand to Superintelligence",
+    "summary": "Nvidia is following President Donald Trump's AI rebrand.\nAt the chip giant's GTC conference in Washington, DC, on Tuesday, veteran computing executive Ian Buck repeatedly invoked the term \"superintelligence\" during his remarks.\nSuperintelligence is Trump's preferred term for AI \u2014 and Buck used variations of it roughly five times during his remarks.\n\"The investment we've seen so far is a drop in the bucket of the opportunity that AI, superintelligence, computing is going to do for this country and do for the world,\" Buck said.\nIn Silicon Valley circles, the term superintelligence typically refers to AI that has surpassed human ability.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-11-29T22:17:00Z",
-    "source": "BGR"
+    "bias": "center",
+    "publishedAt": "2026-12-01T21:26:40Z",
+    "source": "Business Insider"
   },
   {
-    "id": "MTg=",
+    "id": "MTc=",
     "url": "https://it.slashdot.org/story/26/11/30/0757227/how-north-korea-built-the-worlds-best-army-of-hackers",
     "title": "How North Korea Built the World's Best Army of Hackers",
-    "summary": "\"Pay no attention to the man behind the curtain.\"\n-- The Wizard Of Oz",
+    "summary": "If you analyse anything, you destroy it.\n-- Arthur Miller",
     "category": "technology",
     "bias": "left",
     "publishedAt": "2026-11-30T08:45:00Z",
     "source": "Slashdot.org"
   },
   {
-    "id": "MTk=",
-    "url": "https://finance.yahoo.com/economy/article/michael-dell-wants-parents-to-claim-their-childrens-trump-account-money--90-havent-135037098.html",
-    "title": "Michael Dell wants parents to claim their children's Trump account money \u2014 90% haven't",
-    "summary": "Billionaire Dell (DELL) founder Michael Dell would like to see young Americans take some of his money via Trump Accounts.\n\"Over 90% of the 25 million investment accounts Susan and I funded remain unclaimed.\nPresident Trump smiles with Michael Dell after Susan Dell spoke in the Oval Office on Oct. 7, 2026, in Washington.\n(AP Photo/Julia Demaree Nikhinson) \u00b7 AP Photo/Julia Demaree NikhinsonMichael and his wife, Susan Dell, committed a historic $6.25 billion charitable gift to supercharge the federal Trump Accounts program.\nElon Musk recently joined Dell in making a big contribution to the Trump Accounts.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-30T14:27:29Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "MjA=",
+    "id": "MTg=",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
     "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
     "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \u201cCryptography Incident Review Group,\u201d followed by a link to a bare-bones website.\nAll weekend, AI commentators had speculated that Anthropic had found an important vulnerability in RSA-2048, one of the core encryption algorithms anchoring modern cybersecurity.\nA set of theoretical papers from Anthropic about the situation was published Monday evening is consistent with that.\nThe to-be-published paper\u2019s rumored title \u2014 which overlapped somewhat with the title of one of the four papers Anthropic released \u2014 instead dealt with other aspects of cryptography-related quantum algorithms.\nUpdate: This article has been updated to include information about Anthropic\u2019s papers after their publication.",
@@ -60,7 +80,7 @@
     "source": "The Verge"
   },
   {
-    "id": "MjE=",
+    "id": "MTk=",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
     "title": "The College Board says SAT test taker data was breached with help from AI",
     "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR.\nIn a blog post, the College Board says the attacker may have used \u201csophisticated AI tools\u201d to access systems used to create accounts and apply for financial aid.\nAs reported by Reuters, many cybersecurity firms saw a 30 to 100 percent increase in incidents in October due to AI.\nWhile it investigates the breach, the College Board has paused the ability to create new accounts and temporarily disabled accounts affected by the breach.\nIt also suspended its CSS Profile (College Scholarship Service), which students use to apply for financial aid.",
@@ -70,7 +90,47 @@
     "source": "The Verge"
   },
   {
+    "id": "MjA=",
+    "url": "https://www.businessinsider.com/ai-startups-phoenix-gross-profit-benchmark-2026-12",
+    "title": "Forget unicorns. The AI era needs a new kind of startup: The Phoenix",
+    "summary": "Then came the \"centaur,\" a startup generating at least $100 million in annual revenue.\nNow, Rishi Jaluria, a leading software analyst at RBC Capital Markets, thinks the AI boom requires a different kind of animal: The Phoenix.\nPut another way, an AI startup generating $100 million in revenue might keep just $25 million after paying the direct costs of delivering its service.\nUnder his Phoenix standard, an AI company operating at 25% gross margins would need $400 million in annual revenue to qualify.\nAbout 40% were AI companies.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-01T10:00:05Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjE=",
+    "url": "https://www.businessinsider.com/mint-security-raises-funding-secure-ai-agents-2026-12",
+    "title": "This startup raised $35 million to secure AI agents in their 'Wild West' era",
+    "summary": "As more companies put AI agents to work, this startup wants to keep them in check.\nMint Security has raised $35 million to give customers visibility into the AI agents operating across their workforce and control over what they do, the company told Business Insider.\nMint's platform uses its own AI to analyze agents' actions, flag risky activity for customers to review, and block problematic actions in real time.\n\"The use of agents right now is a bit of a Wild West,\" Sagy said.\nIt will compete with other AI-agent security startups including WhiteMatter, Zenity, Noma, and Onyx Security, and larger security firms including CrowdStrike, Palo Alto Networks, and Microsoft.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-01T13:08:25Z",
+    "source": "Business Insider"
+  },
+  {
     "id": "MjI=",
+    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date",
+    "summary": "Amazon today released what it claims is one of the world\u2019s most capable open-weight AI models to date, good enough to rival Chinese competitors\u2014and provide a powerful stateside alternative to OpenAI\u2019s and Anthropic\u2019s closed models.\nAmazon released several benchmark scores that showed Ergo to be either the top or second-best open-weight model after China-based Moonshot AI\u2019s Kimi.\nLike other open models, Ergo lags behind the best closed models from Anthropic and OpenAI.\nBut Amazon claims its own private benchmarks put Ergo at the open-weight frontier when it comes to doing useful agentic coding work.\nWhile the most powerful frontier AI models are still largely proprietary\u2014think OpenAI\u2019s GPT and Anthropic\u2019s Claude\u2014open-weight alternatives are gaining traction.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-01T17:35:16Z",
+    "source": "Wired"
+  },
+  {
+    "id": "MjM=",
+    "url": "https://www.businessinsider.com/cybersecurity-expert-shares-tips-for-protecting-your-digital-life-2026-12",
+    "title": "Tips for protecting your digital life, according to a 'very paranoid' cybersecurity expert",
+    "summary": "That's the key piece of advice cybersecurity expert and former New York Times reporter Nicole Perlroth has for people looking to protect their digital information.\nFor starters, Perlroth recommended occasionally printing bank statements and keeping copies of critical documents, including passports and driver's licenses, in an easily accessible place.\n\"I am very paranoid, and I have covered enough breaches of password management systems to be very paranoid about them.\nPerlroth's advice comes as recent high-profile outages and cyberattacks have underscored the risks of living in an increasingly digital world.\nIn a November 29 X post, Perlroth urged people to treat the moment as the \"digital equivalent of an earthquake drill.\"",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-01T09:51:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjQ=",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
     "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
     "summary": "Is a senior editor following news across tech, culture, policy, and entertainment.\nPosts from this author will be added to your daily email digest and your homepage feed.\nNvidia CEO Jensen Huang has announced plans for the company to \u201cenhance\u201d the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.\nNvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS).\nUS intelligence reportedly suspected Alice Huang of being a Chinese spy, in addition to a confirmed criminal investigation into her company for allegedly diverting export-banned Nvidia GPUs to China.",
@@ -80,7 +140,7 @@
     "source": "The Verge"
   },
   {
-    "id": "MjM=",
+    "id": "MjU=",
     "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
     "title": "Who will clean up when AI data centers become obsolete?",
     "summary": "Who will clean up when AI data centers become obsolete?\ntoggle caption i Anna Moneymaker/Getty ImagesHartford, Conn., Mayor Arunan Arulampalam thinks he has caught a glimpse of what could one day await communities with giant AI data centers.\nDan Diorio, a representative of the industry group Data Center Coalition, says companies \u2014 not taxpayers \u2014 should ultimately pay for dismantling structures at the end of a data center's life.\nDiorio says data centers are here to stay and rejects the idea that they lack a long time horizon.\nThey need to prepare before any slowdown in the industry makes data centers obsolete.",
@@ -90,7 +150,17 @@
     "source": "NPR"
   },
   {
-    "id": "MjQ=",
+    "id": "MjY=",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+    "summary": "High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency.\nWith the release of new research, however, Anthropic says the standard underpinning the internet as we know it is safe for now.\nThe cryptography field has been reorienting itself around post-quantum cryptography for years.\n(\u201cDoes anybody know what that is?\u201d Trump said of post-quantum cryptography when signing.\nThat adds to our confidence.\u201dRegardless of this particular case of Anthropic\u2019s research, Kobeissi said the hubbub around it is a symptom of a much broader underlying issue in the scientific community.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-01T21:07:43Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "Mjc=",
     "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
     "title": "Amazon launches AI office apps to challenge Microsoft and Google",
     "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.\nAmazon says Quick Docs will be available in preview for customers starting in December, with previews for Quick Sheets and Quick Slides following in January 2027.\nWe\u2019ve asked Amazon if the new office apps will be restricted to AWS customers when they\u2019re released outside of preview, and will update if we hear back.\nAWS marketing chief Julia White told Bloomberg that the new Quick tools were built with help from AI coding agents, which significantly reduced their development time.\nThis isn\u2019t the first time that Amazon has launched its own office app solutions, having ended support for WorkDocs \u2014 its previous Microsoft Word alternative \u2014 in April last year.",
@@ -100,7 +170,17 @@
     "source": "The Verge"
   },
   {
-    "id": "MjU=",
+    "id": "Mjg=",
+    "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
+    "summary": "Is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more.\nGoogle plans to turn Search into a \u201cpersonal knowledge agent\u201d that knows your interests and can take action on your behalf, according to a report from Business Insider.\nIn an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \u201cfundamentally shift the perception of Google Search as something that now can help you with your more personal questions about life.\u201dAs reported by Business Insider, the document says Google aims to make Search better at \u201clearning, advice, and action\u201d by combining its search engine with the capabilities of a chatbot and AI agent.\nThe company also plans to take into account a user\u2019s favorite sites, subscriptions, third-party apps, interests, and projects.\n\u201cWe cannot build the most personal knowledge agent without knowing you extremely well,\u201d the document says.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-01T20:46:41Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "Mjk=",
     "url": "https://www.cnet.com/tech/ai-labs-anthropic-encryption-cryptography-rumors/",
     "title": "AI Labs Probably Haven\u2019t Cracked Bank Encryption Yet, Despite Rumors",
     "summary": "According to a Wired report, Claude AI creator Anthropic\u2019s latest findings likely don\u2019t affect the encryption methods commonly used today.\nPrevious reports indicated that multiple undisclosed labs had solved important decades-old math problems that are currently used in bank and government agency cryptography.\nIf current encryption algorithms were cracked now, banks and government agencies would have to race to update their security standards.\nAlbrecht said that the new findings don\u2019t threaten the encryption protocols used in your messaging apps, bank accounts or cryptocurrency wallets right now.\nFabian Sommer/Picture Alliance/Getty ImagesUpdating your bank account securityThe big bank encryption protocols might be safe for the time being, but no one would fault you for being freaked out by recent news.",
@@ -110,7 +190,7 @@
     "source": "CNET"
   },
   {
-    "id": "MjY=",
+    "id": "MzA=",
     "url": "https://www.businessinsider.com/alike-startup-funding-ai-coding-agents-work-together-a16z-2026-11",
     "title": "This startup says AI agents are tripping over each other. It raised $5.5 million from A16z to help them work together.",
     "summary": "AI coding tools can help individual developers move faster.\nBut when an entire engineering team is using agents, work can sometimes become chaotic.\nIt then syncs traces of agents' work, including what they decided, why they made a choice, and how they implemented it, into a shared environment.\nAlike wants AI agents to work in a similar way: by leaving useful signals in a shared system that shape what happens next.\nAs businesses have adopted AI agents for coding, security, or admin work, other startups like WhiteMatter and Coordigent have also identified an opportunity to provide tools to ensure these agents work in harmony.",
@@ -120,7 +200,17 @@
     "source": "Business Insider"
   },
   {
-    "id": "Mjc=",
+    "id": "MzE=",
+    "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \u201csubstantial increase in games and related content\u201d.\nIn its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure the June 2027 Next Fest edition goes smoothly.\nSteam\u2019s weeklong Next Fest events are a popular showcase for indie developers which provide hundreds of playable demos for upcoming game releases.\nThe February cancelation announcement follows indie game developers reporting that they were missing their planned launch dates due to delays with Steam\u2019s current review process.\nThat over-saturation makes it harder for both sincere indie developers to surface their demos, and for gamers to find titles that are actually worth playing.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-01T11:48:41Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MzI=",
     "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o",
     "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
     "summary": "The Liberal Democrats have urged the government to restrict the sale of smart glasses \"before it becomes too late\", arguing that devices pose a threat to privacy and the safety of women and children.\nThe party argues camera-equipped smart glasses should only be sold to blind or partially sighted people.\nA Home Office spokesperson said: \"The government is clear that the benefits of smart glasses must be weighed against the harm that can be caused.\nAll smart glasses sold in the UK would have to be tamper-proof, meaning recording lights and shutter sounds could not be switched off or removed.\nThe party also wants to end data law exemptions which it says allow companies to train their AI on footage collected by smart glasses.\"",
@@ -130,17 +220,17 @@
     "source": "BBC News"
   },
   {
-    "id": "Mjg=",
-    "url": "https://www.businessinsider.com/math-ai-students-careers-caltech-ai-openai-chatgpt-anthropic-2026-11",
-    "title": "Meet the math students embracing AI",
-    "summary": "Business Insider spoke to three such students earlier this month at Caltech's mathathon, an event where participants used AI to solve math problems.\nAI was indeed ripping through the math field, and save for this small cohort of Caltech students, few people were proposing any concrete solutions.\nLike other students, McKoen said he wasn't a believer in AI until recently.\nHe said he knows other math professors who advise their students not to learn AI.\nStill, McKoen said he hasn't fully adapted to AI, noting that his specialty is highly exposed to being overtaken by AI.",
+    "id": "MzM=",
+    "url": "https://www.bgr.com/2331250/military-inventions-became-everyday-technology/",
+    "title": "5 Military Inventions That Became Everyday Technology",
+    "summary": "The Internet has been around longer than you probably realize, as it was initially developed in the 1960s by the U.S. Department of Defense's Advanced Research Projects Agency (ARPA).\nARPANET made it possible to transfer messages between distant computers, then the size of entire rooms, starting with two at UCLA and Stanford Research Institute in 1969.\nThis was accomplished through the development of packet switching, which works by breaking down data into smaller pieces (or \"packets\") then reassembling itself upon reaching its destination.\nIt also means that an issue with one node won't bring the entire network down.\nIt was important for the development of the Transmission Control Protocol (TCP) and Internet Protocol (IP), which you may recognize as the TCP/IP that we still use in computing today.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-29T10:19:01Z",
-    "source": "Business Insider"
+    "bias": "center",
+    "publishedAt": "2026-12-01T18:17:00Z",
+    "source": "BGR"
   },
   {
-    "id": "Mjk=",
+    "id": "MzQ=",
     "url": "https://www.androidcentral.com/apps-software/ai/lausd-blocks-google-ai-overviews-for-students-over-privacy-and-accuracy-concerns",
     "title": "LAUSD blocks Google AI Overviews for students over privacy and accuracy concerns",
     "summary": "Click for next articleTL;DR Los Angeles Unified School District (LAUSD) has blocked Google's AI Overviews on most student devices using a third-party content filter.\nGoogle previously maintained that schools couldn't disable AI Overviews without giving up Google Search.\nThe Los Angeles Unified School District (LAUSD) has found a way to remove Google's AI Overviews from student devices without giving up Google Search.\nThe workaround revolves around AI Overviews, the AI-generated summaries from Google that appear above regular search results.\nThe broader restrictions from LAUSD began with a moratorium on student AI for this school year.",
@@ -150,87 +240,7 @@
     "source": "Android Central"
   },
   {
-    "id": "MzA=",
-    "url": "https://it.slashdot.org/story/26/12/01/024228/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards",
-    "title": "Anthropic's AI Finds Crack In Quantum-Proof Encryption Standards",
-    "summary": "\"Pay no attention to the man behind the curtain.\"\n-- The Wizard Of Oz",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-01T03:30:00Z",
-    "source": "Slashdot.org"
-  },
-  {
-    "id": "MzE=",
-    "url": "https://www.businessinsider.com/google-gemini-vibe-code-cafe-london-experience-dog-face-coffee-2026-11",
-    "title": "Google printed my dog\u2019s face on coffee to convince me to vibe code \u2014 and it almost worked",
-    "summary": "I got my coffee this week from Google's pop-up \"Vibe Caf\u00e9,\" one of the company's efforts to get people to vibe code, in London's Shoreditch neighborhood on my way to work.\nAdd to Preferred SourcesLike me, many people who walked in don't have much experience with vibe coding, the Google employee said.\nHe said he'd asked just for a camera design, but the art generator, which the Google employee said was itself vibe-coded, added the squirrel.\nMantis doesn't plan to start vibe coding, but said he'd experiment with the technology on a \"lazy day.\"\nAlice TecotzkyEse Bobori, 44, used Google's tools to build his audiobook startup, partly through vibe coding.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-29T10:01:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzI=",
-    "url": "https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html",
-    "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
-    "summary": "\"Nvidia does not get a do-over\" with Huang returning to the helm, said Simon Leopold, a managing director at Raymond James.\nIt's a pivotal moment for Huang's comeback tour after his misconduct led to an 11-day ouster.\nHuang and Nvidia General Counsel Tim Teter are poised for three sessions before key House and Senate committees in the coming days, starting Tuesday.\nThe Singapore-based business was blacklisted last week over concerns that it facilitates the illegal transfer of Nvidia chips to China.\nDuring the Washington showdown, Nvidia's Huang will have to navigate the type of questioning that he's seldom faced \u2014 with the consequences going far beyond the committee rooms of Congress.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-29T18:00:00Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "MzM=",
-    "url": "https://www.bbc.co.uk/news/articles/cw80839p1135o",
-    "title": "Newspaper headlines: 'Spelling tests axed in schools' and 'World at tipping point for AI'",
-    "summary": "The i Paper leads with the prime minister's warning to MPs about artificial intelligence, external.\nThe Financial Times says AI is \"fast becoming the most likely trigger\", external for the next major financial crisis.\n\"Spelling tests axed\" is the headline in the Daily Telegraph - as part of changes the paper says will see standards \"dumbed down\", external.\nAnalysis in the Times accuses ministers of making schools \"less demanding\", external.\nHave you always wanted a chance to own a piece of history?",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-01T00:45:50Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "MzQ=",
-    "url": "https://www.businessinsider.com/ukraine-naval-drone-maker-predicts-navies-swell-cheap-ai-vessels-2026-11",
-    "title": "A key Ukrainian naval drone maker expects navies worldwide to swell with cheap, AI-powered vessels",
-    "summary": "The maker of a Ukrainian drone that has been hammering Russia at sea predicts that pretty navies worldwide are going to swell with cheap, AI-powered vessels, making them an element of modern naval warfare.\nPartner nations are already looking at \"integrated coordinated operations\" involving crewed vessels and naval drones, he said.\nMany partners are investing in uncrewed naval capabilities that can take over some roles in dangerous waters that once required human crews, at far lower cost than some traditional naval assets.\nIt has also employed naval drones in patrols, reconnaissance, rescue, and strike operations.\nOther navies across Europe are also operating or testing uncrewed vessels, from mine-hunting to surveillance drones, though most are still a long way from AI-powered fleets.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-29T12:13:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzU=",
-    "url": "https://www.businessinsider.com/ai-data-center-backlash-boosts-nvidia-gpu-prices-existing-sites-2026-11",
-    "title": "AI Data Center Backlash Boosts Nvidia GPU Prices and Existing Sites",
-    "summary": "The backlash against AI data centers has produced an unexpected group of winners: companies that own and operate AI data centers.\nThat makes existing data centers and the Nvidia chips inside them more valuable.\nIn the November 3 midterm elections, voters considered 41 local measures involving data centers, according to Janus Henderson.\nDifferent prices for different needsStill, these hourly rental prices tell only part of the story.\nIt could also benefit investors and lenders who have poured billions of dollars into financing these facilities, Janus Henderson wrote.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-30T10:00:03Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzY=",
-    "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-    "title": "Schneier on Security",
-    "summary": "How do we ensure AI strengthens human agency and democracy rather than undermining them?\nIt can support human agency.\nIt can also diminish human agency.\nIn my book \"Rewiring Democracy,\" my co-author and I discuss many ways AI can support human agency in democracy.\nI could write an equally detailed description of how AI could diminish democracy and support authoritarianism.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-30T12:03:55Z",
-    "source": "Schneier.com"
-  },
-  {
-    "id": "NDc=",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-    "title": "[Bug]: agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 \u00b7 Issue #1890 \u00b7 google-antigravity/antigravity-cli",
-    "summary": "Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-11-29T10:46:31Z",
-    "source": "Github.com"
-  },
-  {
-    "id": "NDk=",
+    "id": "NDM=",
     "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
     "title": "How Tech Lost Its Dream Job Status",
     "summary": "The story you\u2019ve been told about why fun tech jobs disappeared is wrong.\nHaving worked in tech for over 20 years, I\u2019ve learned to recognize these patterns.\nTo understand where the opportunities went, we need to look at what made tech feel so promising in the first place.\nA company can cut your role to fund a new AI project, even if AI can\u2019t actually do your job.\nFollow the venture capitalTo find the next \u201cfun\u201d job, look at where investors are pouring billions of dollars.",
@@ -240,37 +250,7 @@
     "source": "Substack.com"
   },
   {
-    "id": "NTE=",
-    "url": "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-    "title": "Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier",
-    "summary": "An anonymous reader quotes a report from TechCrunch:In the essay, Amodei proposes giving government agencies the authority to block \"the training or deployment of models that reach certain capability thresholds without corresponding improvements in safety and security,\" alongside mandatory risk assessments, \"rigorous, mandatory testing by government agencies and/or third-party organizations,\" and embedded evaluators with employee-like access to AI companies.He also advocates imposing a \"speed limit\" on RSI, requiring a 60- to 90-day waiting period during which \"a frontier AI model with significantly greater capabilities cannot be used to enhance the capabilities of future frontier AI models.\"",
-    "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-11-30T16:20:00Z",
-    "source": "Slashdot.org"
-  },
-  {
-    "id": "NTM=",
-    "url": "https://hackaday.com/2026/11/30/prius-air-conditioner-compressor-drives-cable-winch/",
-    "title": "Prius Air Conditioner Compressor Drives Cable Winch",
-    "summary": "[Jeremy] used the electric compressor from one\u2019s air conditioning system to instead drive a winch on his electric Jeep conversion.\nThat doesn\u2019t solve the main problem with this winch, though, because it was originally set up to use a 12V motor.\nThis isn\u2019t an issue on a standard vehicle with a large 12V battery, but his Jeep conversion has a small 12V battery that wouldn\u2019t drive the winch very well.\nNoticing that he has a large 400V battery also, he set about converting the winch to use that instead.\nThe gearbox in the winch has around a 300:1 gear reduction so the compressor motor had more than enough torque to pull the Jeep around even with the brakes applied.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-30T21:00:09Z",
-    "source": "Hackaday"
-  },
-  {
     "id": "NTQ=",
-    "url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/",
-    "title": "How To Safely Add A Charge Port To Your Human",
-    "summary": "Over the decades, the number of electronic devices that are being implanted in human bodies has rapidly increased.\nIn a recent research article by researchers including [Hyung Joon Shim] in Science Advances, a new type of bioelectronic outlet is demonstrated.\nIn this paper, the researchers describe their implantable bioelectronic outlet (IBO), which allows for low-voltage signal transmission up to 16 Mb/s and battery charging at 2.5 Watt.\nDuring rodent-based tests of such IBOs, no issues were detected over the course of a year, with seemingly good biocompatibility.\nFor the conductive material, PEDOT:PSS was chosen as a common biocompatible conductive material, with multiple conductive layers separated by a polymer insulator, compatible with microneedle arrays.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-11-29T21:00:04Z",
-    "source": "Hackaday"
-  },
-  {
-    "id": "NjA=",
     "url": "https://www.cnet.com/tech/computing/2026-kindle-cyber-monday-sale/",
     "title": "The 2026 Kindle Is on Sale for the First Time Ever, but This Deal Ends With Cyber Monday",
     "summary": "Save $30: Amazon\u2019s Kindle devices tend to reign supreme when it comes to e-readers.\nAmazon/CNET original price: $150 Amazon Kindle (2026): $120 Get it now $120 at Amazon Expert Take The latest Amazon Kindle is smaller, lighter and faster than ever, with a battery life of up to six weeks.\nYou get fast loading speeds, weeks of battery life, storage for thousands of books and a glare-free display, all in a compact package.\nIt\u2019s not quite featherweight, but it\u2019s about half the weight of a 300-page paperback book.\u201dAlternatives You May LikeFor die-hard readers, it\u2019s hard to beat the Kindle Paperwhite, though even Carnoy admits the 2026 Kindle has swayed him.\nStill, the Kindle Paperwhite is a great option, offering higher contrast than any other Kindle device.",
@@ -280,23 +260,33 @@
     "source": "CNET"
   },
   {
-    "id": "NzM=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "summary": "Nvidia\u2019s on-again, off-again CEO is scheduled to testify before both houses of Congress this week.\nNvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.\nOn Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session.\nOn Thursday, Huang will then have to face the Senate Banking Committee in a public hearing.\nHouse Democrats and Senate Minority Leader Chuck Schumer have made it clear that they\u2019re not inclined to let Jensen Huang off the hook.",
+    "id": "NjQ=",
+    "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+    "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
+    "summary": "Nvidia\u2019s newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos.\nHuang described Nvidia as \u201can American success story\u201dIn a prepared statement for the committees, Huang described Nvidia as \u201can American success story,\u201d and emphasized his personal background pursuing the American dream.\nThe top Democrat on the committee, Rep. Jim Himes, warned the move could \u201cdelay getting to the truth,\u201d CNN reported.\nBeyond questioning the Nvidia executives, lawmakers are expected to later call Trump administration officials, like Commerce Secretary Howard Lutnick, to testify.\nFor Huang and Lutnick, Amo said, \u201cThere\u2019s the easy way, where if we ask, they show up.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-29T21:43:48Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-01T22:53:54Z",
     "source": "The Verge"
   },
   {
-    "id": "NzY=",
-    "url": "https://www.yahoo.com/news/articles/iran-used-starlink-attacks-us-232701117.html",
-    "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-    "summary": "SAN FRANCISCO, Nov 29 (Reuters) - SpaceX on Sunday rejected a Washington Post report that Iran used Starlink satellite internet services in attacks on US forces after the United States and Israel launched \u200cstrikes against Iran, claiming the story was \"patently false.\"\n\"To be clear, we have no evidence either internally \u200cor from the Pentagon that Starlink was used by Iranian forces.\nA classified report to Defense Secretary Pete Hegseth described the Iranian military's use of Starlink, according to the Post.\nMusk reposted the statement from SpaceX and \u200csaid in a separate X post, \"Washington Post should get a fiction award.\"\nStarlink is not licensed to operate in Iran but Musk has previously \u200csaid the service is active there.",
+    "id": "NzA=",
+    "url": "https://www.businessinsider.com/congress-reacts-jensen-huang-closed-door-testimony-2026-12",
+    "title": "Congress reacts with bipartisan fury over Jensen Huang's closed-door testimony on the Hill",
+    "summary": "Jensen Huang's marathon closed-door testimony before Congress has fueled a wave of outrage over his return to the company and questions about the White House's role in getting him there.\nOn Tuesday, Huang told lawmakers that he did not believe Alice Huang was a Chinese intelligence asset.\nHis answers left prominent lawmakers from both parties questioning Nvidia's compliance practices and the decision to bring him back.\nLast week, the company's board said it received input from senior levels of the US government before unanimously reinstating Huang.\nHuang faces further congressional questioning on Thursday.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-11-29T18:54:49Z",
-    "source": "Yahoo Entertainment"
+    "bias": "center",
+    "publishedAt": "2026-12-02T07:10:10Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "NzI=",
+    "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+    "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+    "summary": "As many as 125,000 documents from Canada\u2019s global affairs department have been breached in an apparent series of cyberattacks, according to officials.\n\u201cGlobal Affairs Canada directly contacted all affected individuals and organizations to notify them of the data breach,\u201d Anand wrote.\nThe security breach was first revealed on Monday.\nOther sites targeted included a recruitment platform for Canada\u2019s national defence, according to officials.\n\u201cWe put out our new national security strategy a couple weeks ago.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-02T02:29:22Z",
+    "source": "Al Jazeera English"
   }
 ]
