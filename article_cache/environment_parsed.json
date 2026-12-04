@@ -1,6 +1,26 @@
 [
   {
-    "id": "MzU=",
+    "id": "MzI=",
+    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
+    "summary": "Two groups have filed a human rights complaint with the United Nations over OpenAI\u2019s emissions, alleging that the company\u2019s rapid development of AI will contribute to climate change.\n\u201cOpenAI is failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change,\u201d the complaint reads.\nOpenAI has traditionally not built its own data centers, instead leasing capacity in facilities built by other companies.\nSome of the companies that run its data centers, including Vantage and Microsoft, do report their emissions.\nMicrosoft\u2019s emissions rose 25 percent in 2025, thanks in part to its data centers.",
+    "category": "environment",
+    "bias": "lean left",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Wired"
+  },
+  {
+    "id": "MzM=",
+    "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782",
+    "title": "How bipartisan permitting bill could reshape the energy landscape, including data centers",
+    "summary": "Energy transmission lines are connected to Nine Mile Point Clean Energy Center nuclear power plant and the James A. FitzPatrick Nuclear Power Plant in Scriba, N.Y., Sept. 8, 2025.\nMore transmission capacity and faster federal permitting could create more opportunities for clean energy projects to meet rapidly growing electricity demand, especially from new data centers.\nSeveral clean energy groups announced their support of the legislation, saying it could help expand clean energy's reach across the energy sector.\n\"For far too long, uncertain, outdated, and overly bureaucratic regulatory processes have prevented clean energy projects from getting their electrons on the grid.\"\nWhile streamlined permitting could help accelerate clean energy development, it could also make it easier to build new fossil fuel infrastructure.",
+    "category": "environment",
+    "bias": "left",
+    "publishedAt": "2026-12-02T18:48:29Z",
+    "source": "Abcnews.com"
+  },
+  {
+    "id": "MzQ=",
     "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
     "title": "Los Angeles Faces an \u2018Extreme Amount of Water\u2019 From a Massive Storm",
     "summary": "Southern California faces \u201clife-threatening flash flooding\u201d on Monday and Tuesday as a powerful storm hits the region.\nThe record-breaking El Ni\u00f1o is juicing up the storm, which could pose a particularly serious threat to regions of the Los Angeles area ravaged by intense wildfires nearly two years ago.\nIn a Monday morning update, NOAA warned of an \u201cextreme amount of water\u201d coming over the course of a day on Tuesday.\nEl Ni\u00f1o tends to shift global weather patterns and increases the odds of wetter-than-normal conditions in Southern California during the winter rainy season.\nNOAA is projecting that the storm will arrive with record or near-record low pressure\u2014a measure of the storm\u2019s strength\u2014for this time of year.",
@@ -10,7 +30,7 @@
     "source": "Wired"
   },
   {
-    "id": "MzY=",
+    "id": "MzU=",
     "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
     "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
     "summary": "More than two inches of rain fell in Death Valley National Park\u2014what it usually receives in a year.\nIn addition to triggering widespread flash flooding in and around Los Angeles, the intense storm has extended over 200 miles inland to Death Valley.\nDeath Valley sits to the east of the Sierra Nevada range, which wrings incoming moisture out of clouds.\nAs a result, Death Valley normally sees average annual rainfall of less than two inches, according to the National Park Service.\nClimate change and El Ni\u00f1o have also heated up waters off the California coast, which will only further crank up the stormy weather.",
@@ -20,27 +40,47 @@
     "source": "Wired"
   },
   {
-    "id": "Mzk=",
-    "url": "https://www.futurity.org/bees-biodegradability-challenge-plastic-3355262/",
-    "title": "Could bees help reduce plastic pollution?",
-    "summary": "University Virginia TechA solitary bee\u2019s underground nest may hold an unexpected clue for designing plastics that are both durable and less persistent in the environment.\nThey hope the bee\u2019s nest lining can reveal how to make plastics that perform like polyethylene during use but degrade under normal environmental conditions within months.\n\u201cI work in plastics, she works in bees, and the intersection is this one bee that she happened to know that made plastic,\u201d Coote says.\nAfter moving to the University of Minnesota as a postdoc, Coote kept thinking about the bees and their polyester nest lining.\nThe last really substantive work on characterizing what this nest material even is was published in 1980.",
+    "id": "MzY=",
+    "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
+    "title": "NI environment: Farmers face 'acute implications' if new regulations aren't approved",
+    "summary": "Thousands of farmers could face \"really acute implications\" if new regulations aimed at reducing water pollution are not approved, the agriculture minister has said.\nAndrew Muir's warning comes after members of the stakeholder group that reviewed the Nutrients Action Programme (NAP) wrote to Northern Ireland Executive members, urging them to back the document.\nThe stakeholder group said delay in approving the regulations in the current mandate \"would leave our agri-food industry legally exposed and threaten the future of key farming sectors\".\nMuir added that if the new regulations are not approved, it could cause \"really acute implications for around 2,500 farmers\" and leave them \"legally exposed\".\nHe added that \"time is short\", and the first and deputy first ministers needed to take action \"by Monday\".",
     "category": "environment",
     "bias": "lean left",
-    "publishedAt": "2026-11-30T18:41:18Z",
-    "source": "Futurity: Research News"
+    "publishedAt": "2026-12-03T06:19:53Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "Mzc=",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+    "title": "We\u2019re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+    "summary": "Today, we\u2019re announcing a $17 billion investment to develop a new data center campus in Columbia County, Georgia.\nThe investment will deliver direct economic benefits, including thousands of construction jobs and 450 long-term operational roles.\nAlongside the campus, we're investing in the community in Georgia, where we\u2019ve had offices and data centers for nearly 20 years.\nWe're expanding our energy impact funding in Georgia to $15 million to support pre-weatherization repairs, energy efficiency upgrades, and other programs that help Georgians lower their electricity bills.\nThese initiatives reflect our dedication to investing in new clean capacity, strengthening the grid, and funding long-term programs that support energy affordability for Georgia households.",
+    "category": "environment",
+    "bias": "right",
+    "publishedAt": "2026-12-02T16:00:00Z",
+    "source": "Blog.google"
+  },
+  {
+    "id": "Mzg=",
+    "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+    "summary": "The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.\nScientists blame El Ni\u00f1o as well as climate change\"It is shocking to be crossing this threshold, if only for one month.\nOn Monday, one part of the Russian coastline in Siberia was 17.7 degrees Celsius (31.9 degrees Fahrenheit) above normal, she said.\nThe first time the globe averaged 1 degree Celsius (1.8 degrees Fahrenheit) for a month was in 1990.\nIt took 26 years for the first 1.5 degree month and then only 10 years for the first 2 degrees month, Copernicus records show.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-03T06:55:46Z",
+    "source": "NPR"
   },
   {
     "id": "NDA=",
-    "url": "https://www.cbc.ca/news/politics/carney-government-climate-plan-9.7442324",
-    "title": "Environment minister outlines 'building blocks' of climate plan",
-    "summary": "Environment and Climate Change Minister Julie Dabrusin on Monday outlined in broad strokes the Carney government's approach to dealing with climate change, but stopped short of saying when Canadians will see a detailed plan.\nUnderneath the crumbling support, the minister said, were governments that became adept at setting climate targets but not implementing policies to achieve them.\nThe minister outlined what she called four \"building blocks\" that will be the foundation of the Carney government's approach.\nThose building blocks \u2014 build, switch, transform and innovate \u2014 were first featured in November's budget.\nAfter the event, reporters pushed the minister on when the Carney government will release its detailed climate plan.",
+    "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+    "title": "Nepal confirms thousands more deaths from August floods",
+    "summary": "Nepal has confirmed thousands more people died in the devastating floods in August than previously declared.\nDisaster authority chief Dharam Raj Uprety said on Wednesday that nearly 4,000 people initially said to be missing were now confirmed dead, AFP reported, lifting the country's overall death toll for the disaster to 5,366.\n\"In total, 3,915 missing people have been declared dead with endorsement of the government,\" Uprety said.\nThe Deputy Mayor of Bidur municipality, Prabha Bogati, told the BBC it would now be easier for families to access state services and support.\nIn her municipality alone, the government estimates more than 3,000 buildings had been damaged or destroyed.",
     "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-11-30T21:37:02Z",
-    "source": "CBC News"
+    "bias": "lean left",
+    "publishedAt": "2026-12-03T06:21:46Z",
+    "source": "BBC News"
   },
   {
-    "id": "NDE=",
+    "id": "NDM=",
     "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo",
     "title": "Cambridge's chalk streams to be restored in new research project",
     "summary": "More than \u00a3150,000 is being spent on a research project to help restore chalk streams running through Cambridge.\nThe city council is funding work to design new ways of managing chalk streams \u2013 a rare type of freshwater habitat which comes from underground chalk reservoirs.\nProject lead Rob Martyr, from the council, said catchment science, water quality monitoring, and ecological evidence would be used \"to understand the pressures affecting our chalk streams and develop solutions that deliver lasting improvements\".\nAccording to The Wildlife Trusts, external, there are 200 chalk rivers known globally, with about 85% of those located in the UK.\nMany in Cambridge, including Hobson's Brook and Cherry Hinton Brook, are being degraded by a range of factors including water extraction, pollution, the erosion of riverbanks, and invasive species.",
@@ -50,17 +90,27 @@
     "source": "BBC News"
   },
   {
-    "id": "NDI=",
-    "url": "https://www.yahoo.com/news/weather-news/article/a-potentially-historic-el-nino-could-bring-a-warm-december-how-will-it-shape-winter-110214178.html",
-    "title": "A potentially historic El Ni\u00f1o could bring a warm December. How will it shape winter?",
-    "summary": "Forecasters attribute the unseasonable warmth in part to El Ni\u00f1o and a lack of prolonged Arctic air outbreaks.\nThe National Oceanic and Atmospheric Administration estimates that there is roughly a 60% chance this El Ni\u00f1o will become the strongest recorded since 1950.\nAdvertisement AdvertisementHere's what to know about El Ni\u00f1o and what it could mean for the months ahead.\nEl Ni\u00f1o continues to strengthen, with a strong-to-very strong El Ni\u00f1o likely through January-March 2027 (remaining greater than a 79% chance).\nAdvertisement AdvertisementA very strong El Ni\u00f1o is colloquially referred to as a \"super El Ni\u00f1o,\" though there is no official definition.",
+    "id": "NDQ=",
+    "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
+    "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
+    "summary": "This year's El Ni\u00f1o phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.\nIn recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Ni\u00f1o - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.\nOn top of long-term warming due to human activities, the extra heat from El Ni\u00f1o is boosting global air temperatures to new records too.\nIn November, average temperatures were more than 2C above pre-industrial levels of the late 1800s, according to provisional data - the first time a month has exceeded that threshold.",
     "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-11-30T11:03:44Z",
-    "source": "Yahoo Entertainment"
+    "bias": "lean left",
+    "publishedAt": "2026-12-03T07:01:13Z",
+    "source": "BBC News"
   },
   {
-    "id": "NDQ=",
+    "id": "NDU=",
+    "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo",
+    "title": "Climate change: How local people are helping monitor the effects of rising sea levels",
+    "summary": "The Cushendun coast has shaped 19-year-old Xavier Logan's life.\nHe paddleboards and swims in the sea, and loves the wildlife around his village.\n\"You can see almost the grass retreating - it's just the storms, and you can see just the coast change over the years.\nAs sea levels rise due to climate change, Northern Ireland's coasts are increasingly vulnerable.\nThe \u20ac9.6m (\u00a38m) Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect them, creating an army of coastal community monitors.",
+    "category": "environment",
+    "bias": "lean left",
+    "publishedAt": "2026-12-03T00:01:49Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "NDY=",
     "url": "https://www.yahoo.com/news/weather-news/article/winter-weather-forecast-how-this-years-super-el-nino--and-a-possible-polar-vortex--could-make-for-weird-christmas-conditions-162938930.html",
     "title": "Winter weather forecast: How this year\u2019s \u2018super El Ni\u00f1o\u2019 \u2014 and a possible polar vortex \u2014 could make for weird Christmas conditions",
     "summary": "El Ni\u00f1o typically brings wetter, stormier winter conditions to the southern U.S. and milder, drier winter weather to the north.\nWatch the polar vortexThe U.S. might also face an unusual polar vortex this winter.\nBut Daniel Cayan, a climate scientist at the Scripps Institution of Oceanography, recently described the polar vortex as the biggest wild card for the December forecast.\nA disruption to the polar vortex could scramble the current outlook, for example.\nAs for the National Weather Service's Climate Prediction Center, its current weeks three and four outlook ends on Christmas Day.",
@@ -70,7 +120,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NDU=",
+    "id": "NDc=",
     "url": "https://www.nature.com/articles/s41593-026-02553-0",
     "title": "Environment and brain health",
     "summary": "The Earth\u2013Brain\u2013Health Commission brought together experts in neuroscience, psychology, public health and environmental science to discuss the relationship between environmental factors and brain health, producing a report published in Nature Mental Health.\nThe report provides a summary of current knowledge about how \u2018exposures\u2019 to factors such as extreme weather, noise and air pollution, urbanicity (for example, reduced green spaces) and technological environments influence cognitive, emotional and social function as well as risk for various brain disorders.\nThe authors conclude from these data that \u201cmental health and environmental systems are dynamically interdependent and jointly modifiable,\u201d and go on to provide several policy recommendations, including improving data collection, sharing and integration and embedding mental health considerations into decision-making related to development and sustainability.\nOriginal reference: Nat.\nMental Health https://doi.org/10.1038/s44220-026-00737-y (2026)",
@@ -80,7 +130,7 @@
     "source": "Nature.com"
   },
   {
-    "id": "NDY=",
+    "id": "NDk=",
     "url": "https://time.com/article/2026/12/01/pfas-forever-chemicals-linked-to-higher-rates-of-aggressive-breast-cancer/",
     "title": "\u2018Forever Chemicals\u2019 Are Linked to Higher Rates of Aggressive Breast Cancer",
     "summary": "Meaningfully reducing the potential hazards of chemicals such as PFAS will require the involvement of governments and corporations, researchers say, but individual consumers can also take steps to protect themselves.\n\u201cYou actually have some control over some of the major sources of chemicals like PFAS, including the products you choose to cook with or that you use in your bath and in your home,\u201d Terry says.\nThe first thing people should do to protect themselves from PFAS is to find out if there are forever chemicals in the water they drink, recommends the EPA.\n\u201cIf you get your water from a public drinking water system, reach out to your local water utility to learn about how they may be addressing PFAS as well as ask them to test the water for PFAS or to share information with you if they have already tested the water,\u201d the agency says, adding that people concerned about PFAS levels in their drinking water could consider getting a filter.",
@@ -90,37 +140,37 @@
     "source": "Time"
   },
   {
-    "id": "NDc=",
-    "url": "https://www.jezebel.com/southern-california-storms-rain-historic-flooding-volume-los-angeles-evacuations-climate-change-burn-scars",
-    "title": "California Is About to See Two Months of Rain in a Single Day",
-    "summary": "In a typical month of December, the city of Los Angeles tends to average about 2.5 inches of rainfall, in the warm but relatively dry Mediterranean, semi-arid climate it enjoys.\nForecasts have predicted that Los Angeles could easily see the equivalent to two winter months of precipitation within the next 24 hours, or maybe even more.\nWhat kind of footage will we soon be seeing as floodwaters rush through the streets of Los Angeles?\nFLASH FLOOD WARNING (considerable damage threat) for Los Angeles & Ventura Counties, CA until 10:00 AM PST.\nSo-called burn scar areas are particularly susceptible to flood damage because fire has already destroyed local, native vegetation that would soak up rain and slow the rate of water accumulation.",
+    "id": "NTA=",
+    "url": "https://www.yahoo.com/news/us/articles/independent-sampling-detects-no-toxic-171527346.html",
+    "title": "Lead azide detonation in Iowa shows no toxic plume, says independent research team",
+    "summary": "The academic researchers found that lead levels in air, water and on surfaces didn't increase after the U.S. Army blew up its stockpile of lead azide, which is used to make explosives.\nThey erected earthen barriers and used foam and water to control the spread of the lead azide.\nThe detonation of 68 barrels of lead azide was initially planned for several days earlier, but the Army changed the date multiple times following public concern.\nLead azide is a highly sensitive compound containing lead and nitrogen that historically has been used in detonators to set off other explosives.\nOfficials have said the nation's stockpile of lead azide was transferred to the Iowa ammunition plant in 2009.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-02T17:15:27Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "NTE=",
+    "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o",
+    "title": "Tree and hedgerow planting drive to begin at Sibton Park in Kent",
+    "summary": "An environment charity is launching a programme which will see more than 6,000 trees planted and a kilometre (0.62 miles) of new hedgerows created near a Kent chalk stream.\nAcross 20 planting days the South East Rivers Trust (SERT) and volunteers will also be planting 20 disease-resistant elm trees and 40 fruit trees to establish a new community orchard.\nThe planting will take place at Sibton Park, which sits at the headwaters of the Nailbourne, a chalk stream that experiences both flooding and drought.\nFurther funding has come from the Trees Outside Woodland grant programme, with support from Kent County Council's Kent Plan Tree initiative.\nFollow BBC Kent on Facebook, external, on X, external, and on Instagram, external and listen to BBC Radio Kent on Sounds.",
+    "category": "environment",
+    "bias": "lean left",
+    "publishedAt": "2026-12-03T06:05:09Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "NTI=",
+    "url": "https://abcnews.com/US/el-nino-reaches-record-strength-continue-bring-impacts/story?id=138617268",
+    "title": "El Nino reaches record strength, will continue to bring impacts well into 2027: Report",
+    "summary": "12/1/2026 Los Angeles, CA., USA (Photo by Ted Soqui/SIPA USA)(Sipa via AP Images)The current El Nino has already left its mark.\nVerts\"The strongest El Nino on record is turning an already overheated world into a planetary pressure cooker,\" UN Secretary-General Ant\u00f3nio Guterres said in a statement.\nThe very strong El Nino has already helped push global land and ocean temperatures to new record highs in recent months, with more records likely to fall in 2027.\nShort-term El Nino temperature spikes occur on top of the long-term global warming trend, which is primarily driven by human-caused greenhouse gas emissions.\n\"El Nino impacts will be felt well into 2027.",
     "category": "environment",
     "bias": "left",
-    "publishedAt": "2026-12-01T09:48:04Z",
-    "source": "Jezebel"
+    "publishedAt": "2026-12-03T07:01:00Z",
+    "source": "Abcnews.com"
   },
   {
-    "id": "NDg=",
-    "url": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/",
-    "title": "Air Quality Monitor Runs For Months On Batteries",
-    "summary": "Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don\u2019t create any detectable visual change.\nIf you\u2019re interested in monitoring such things, consider building something like this air quality meter from [German Eldarov].\nThe heart of the build is an ESP32-C6 microcontroller, which proves useful for its high clock speed and WiFi connectivity.\nIt\u2019s a remarkably complete project that should do a grand job of monitoring air quality, with the bonus of useful smart home integration features.\nWe\u2019ve featured other air quality projects before, too.",
-    "category": "environment",
-    "bias": "lean right",
-    "publishedAt": "2026-12-01T12:00:00Z",
-    "source": "Hackaday"
-  },
-  {
-    "id": "NDk=",
-    "url": "https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/",
-    "title": "Earth just shattered a worrying temperature record\u2014mere days after setting it",
-    "summary": "Last Friday, the day after Thanksgiving, global temperatures hit 2.29 degrees C (4.12 degrees F) above the preindustrial baseline, just 0.01 degree C below last Saturday\u2019s estimate.\nIn the days before that, the planet saw temperatures exceed two degrees C above historical levels every day for more than a week\u2014a record of its own.\nTemperatures have hit or exceeded two degrees C above historical levels before, including earlier this year, as well as in 2023 and 2024.\nAnd with a historic El Ni\u00f1o strengthening in the Pacific, it\u2019s possible that even more days with temperatures exceeding two degrees C above the preindustrial average are on the horizon, experts say.\nGlobal temperature anomalies are on track to stay \u201cfairly close\u201d to or just below a rise of two degrees C through early December, according to Zachary Labe, a scientist at the nonprofit Climate Central.",
-    "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-11-30T19:00:00Z",
-    "source": "Scientific American"
-  },
-  {
-    "id": "NTk=",
+    "id": "Njc=",
     "url": "https://www.yahoo.com/news/weather-news/articles/storm-starts-pounding-southern-california-141113203.html",
     "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
     "summary": "Advertisement AdvertisementAdvertisement AdvertisementIn and around Los Angeles, crews used helicopters, boats and ladders to reach people trapped by raging waters.\nCrews hoisted two people to safety after a tractor-trailer toppled off a freeway bridge into fast-moving waters on the edge of Los Angeles.\nLos Angeles Fire Chief Jaime Moore warned that even as the storm dissipates, risks remain from saturated soil.\nAfter soaking greater Los Angeles, the storm moved south toward San Diego, where forecasters warned flooding was possible until early Wednesday.\nAdvertisement AdvertisementThe Los Angeles Zoo and Los Angeles Museum were among the closed attractions.",
