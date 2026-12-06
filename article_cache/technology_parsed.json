@@ -1,6 +1,6 @@
 [
   {
-    "id": "Mg==",
+    "id": "Nw==",
     "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
     "title": "Realizing AI\u2019s Promise for All Americans",
     "summary": "6 recommendations Bring Age-Appropriate AI Learning into K\u201312 Education Integrate AI literacy, computer science, and career and technical education into standards and graduation requirements.\nPair them with hands-on use, teacher preparation, equitable access, and federal incentives that accelerate state implementation.\nCreate Seamless, Stackable Pathways Across Postsecondary Education Expand common course numbering, block transfer, 2+2 agreements, and recognition of qualifying career and technical education, dual-enrollment, and technical coursework.\nLaunch a Civilian Technology Service Academy as a National Pipeline for Digital Civil Service Finance demand-driven technical training in exchange for federal service through Junior and Senior Corps pathways.\nRebalance Corporate Tax Treatment Between Capital and Labor Start now with a human capital investment credit for worker training.",
@@ -10,7 +10,7 @@
     "source": "Scsp.ai"
   },
   {
-    "id": "Mw==",
+    "id": "OA==",
     "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
     "title": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
     "summary": "Bitcoin is crashing, down nearly $1.5 trillion from its record high last year.\nThe latest leg down came hours after a late-night warning from Washington and Big Tech about the future of encryption.\nA powerful enough quantum computer, which is still an experimental machine, could one day run it backward.\nAnthropic said the results \"do not have practical, real-world consequences for today's security systems,\" and bitcoin rose Tuesday.\nYes, it's a big deal,\" Cloudflare CEO Matthew Prince posted on X.Bitstamp, Yahoo FinancePrince isn't a neutral voice.",
@@ -20,7 +20,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NA==",
+    "id": "MTA=",
     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
     "title": "Introducing Personal Finance in Claude",
     "summary": "With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words.\nAccess is read-only, and Personal Finance can\u2019t move, manage, or invest your money.\nLike the rest of Claude, Personal Finance has no ads or sponsored recommendations, and it doesn\u2019t offer credit cards, loans, or savings accounts of its own, so your money questions get a straight answer.\nPersonal Finance starts rolling out in beta this week, on the Pro, Max, and Ultra plans in the US.\nWhen you chat with Claude in the Personal Finance hub, those conversations aren't used to train our models.",
@@ -30,67 +30,77 @@
     "source": "Claude.com"
   },
   {
-    "id": "Ng==",
-    "url": "https://www.cnet.com/tech/mobile/smartphone-companies-double-digit-drops-ramageddon/",
-    "title": "Smartphone Companies Staring Down Double-Digit Drops Due to RAM Constraints",
-    "summary": "That 2027 figure is the first time in 14 years that annual smartphone sales are forecast to fall below 1 billion units worldwide to 953 million.\nMore from CNET2027, will see smartphone shipments drop below 1 billion units for the first time since 2012.\nIn comparison, 2025 saw sales of 533 million phones in the same price range.\nThe iPhone market continues to be more resilient than the Android market, with an expected drop of 2.8% in 2027, to 247 million phones.\nAndroid overall is looking at a 15.8% drop in 2027, to 660 million units.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-02T23:29:50Z",
-    "source": "CNET"
-  },
-  {
-    "id": "Nw==",
-    "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html",
-    "title": "Nvidia CEO live updates: Jensen Huang arrives at GTC amid new subpoena news",
-    "summary": "Nvidia CEO Jensen Huang had an affair with Alice Huang, leading to his brief ouster as CEO.\nIn addition to the DOJ investigation, Nvidia has launched its own independent investigation into Jensen Huang and his relationship with Alice Huang.\nDuring closed-door testimony on Tuesday, Jensen Huang admitted to the affair with Alice Huang, but said in his opening remarks that he did not believe she was a spy.\nNvidia CEO Jensen Huang makes a surprise appearance at GTC Yahoo Finance's Dan Howley catches Nvidia CEO Jensen Huang at the company's GTC event in Washington, DC.\nNvidia ends spotlight sessions without mentioning CEO Jensen Huang Nvidia closed out its spotlight sessions highlighting its biggest announcements at the show without a single mention of CEO Jensen Huang.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-02T15:13:41Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "OA==",
-    "url": "https://news.slashdot.org/story/26/12/02/0722222/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips",
-    "title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
-    "summary": "\"An ounce of prevention is worth a ton of code.\"\n-- an anonymous programmer",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-02T17:00:00Z",
-    "source": "Slashdot.org"
-  },
-  {
     "id": "MTE=",
-    "url": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html",
-    "title": "Why fears over quantum computing are tanking crypto token prices",
-    "summary": "The National Security Agency said Wednesday that organizations need to accelerate their shift to \"post-quantum cryptography,\" or next-generation digital security.\nThat's why the government wants companies to start replacing those security locks now to protect from attacks by both conventional computers and quantum computers.\nHow quantum computers workConventional computers, from your iPhone to the servers that train AI models, run on bits.\nQuantum computers use qubits, which work differently.\nWhen linked together, qubits allow quantum computers to tackle calculations in ways that conventional machines cannot.",
+    "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+    "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+    "summary": "The Nvidia (NVDA) CEO said \"I do not recall\" 138 times and \"I don't know\" 122 times in nearly 12 hours of closed-door questioning.\nThat tally comes from the House Foreign Affairs Committee and the House Select Committee on China, which released the transcript Friday evening.\nEarly on, Rep. Brian Mast (R-Fla.), who chairs the Foreign Affairs Committee, asked whether the buck stops with him as CEO.\nLawmakers pressed Huang about Alice Huang, a former executive at Megaspeed, a Singapore company that rents out computing power built on Nvidia chips.\nPressed on how much revenue Megaspeed brought Nvidia, Huang said, \"Roughly a few billion dollars is my recollection, my guess.\"",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-03T20:16:02Z",
+    "bias": "left",
+    "publishedAt": "2026-12-05T00:56:19Z",
     "source": "Yahoo Entertainment"
   },
   {
     "id": "MTI=",
-    "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-    "summary": "\u201cUsually when people mention the incident, they just focus on \u2018Oh wow, agents can now hack,\u2019\u201d Loubna Ben Allal says.\nWith cloud services like Claude and ChatGPT, you can \u201cnever be confident about their availability,\u201d Ben Allal says.\n\u201cWith local AI, you just don't have to ask that question.\u201dP(Doom) and Gloom Is AI safe?\n\u201cLocal AI\u201d is the industry\u2019s term for models that run on personal machines.\nUntil the Hugging Face attack, local AI was mostly a niche for computing nerds, personal productivity freaks, and organizations with confidential data to protect.",
+    "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
+    "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk",
+    "summary": "He appears to view its steady growth as part of his political legacy - as important as any White House ballroom, national territorial acquisition, renamed body of water or triumphal arch.\nHe has repeatedly said AI is essential to the long-term expansion of the US economy, that Nvidia is essential to the US AI industry and that Huang is essential to Nvidia.\nThey point to Nvidia's $1m (\u00a3769,500) contribution to Trump's 2025 inaugural fund and $25m (\u00a319.2m) donation to the president's White House ballroom construction.\nTrump and the White House have denied any conflict of interest.\nAnd if Trump is wrong about AI, Nvidia and Huang, he may come to realise that a presidential legacy is more than just the final figures on a stock market ticker.",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-12-02T11:00:00Z",
-    "source": "Wired"
-  },
-  {
-    "id": "MTM=",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "title": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
-    "summary": "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \u201cunlabeled realistic AI content\u201d ineligible to appear in recommendations.\nThe new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video or realistic-sounding audio generated using AI tools.\n\u201cWe\u2019re focusing on realistic AI content because this is where there\u2019s the greatest risk of confusion.\nImage: MetaCreators are required to self-label their AI content to ensure it can appear in recommendations, and will be notified that their reach has been restricted if Instagram detects undisclosed AI content that requires a label.\nIf a creator repeatedly shares unlabeled content, their profile along with all of their content on the platform may also be blocked from appearing in recommendations.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-02T15:55:09Z",
-    "source": "The Verge"
+    "publishedAt": "2026-12-04T20:03:12Z",
+    "source": "BBC News"
   },
   {
     "id": "MTQ=",
+    "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
+    "title": "Is the US economy too dependent on AI?",
+    "summary": "Jensen Huang\u2019s return to Nvidia sent shares soaring and exposed how much US growth now relies on the AI investment boom.\nJensen Huang resigned as CEO amid reports of an affair with a woman allegedly linked to Chinese intelligence.\nNvidia\u2019s shares plunged, and other stocks fell.\nNvidia shares and the wider market rallied.\nThe company helps finance some of its customers, and AI spending is helping drive US economic growth.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-03T08:33:47Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "MTY=",
+    "url": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
+    "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
+    "summary": "Apple has lost a bid for an early appeal in a lawsuit brought by U.S. banks and credit unions over Apple Pay fees.\nBanks and credit unions can continue suing Apple as a group, but the court has not decided whether Apple broke antitrust law.\nAccording to the complaint, card issuers pay Apple 0.15% of each credit card purchase made through \u200cApple Pay\u200c and half a cent for each debit card transaction.\nThe group includes U.S. institutions that issued cards supporting \u200cApple Pay\u200c and paid Apple transaction fees.\nFrom iOS 18.1, eligible developers in the U.S. and other markets can offer tap-to-pay services through their own iPhone apps, separate from \u200cApple Pay\u200c.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-04T15:09:24Z",
+    "source": "MacRumors"
+  },
+  {
+    "id": "MTc=",
+    "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
+    "title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
+    "summary": "WhatsApp users in the European Economic Area (EEA) can now participate in group conversations with people using a different messaging app for the first time.\nBalsio (formerly BirdyChat) today became the first service to offer group messaging interoperability with WhatsApp under the EU's Digital Markets Act.\nMeta began rolling out third-party chat support in November 2025 as part of its DMA compliance, but it said group messaging would only become available once its partners were ready to support it.\nFor the feature to work on iOS and Android, both Balsio users and their contacts on WhatsApp need to have third-party chats turned on, and there's a 20-person limit for mixed groups.\n\"The rollout of group chats interoperability constitutes a significant milestone for messaging interoperability under the DMA,\" said Michael K\u00f6nig, the European Commission's head of unit for DMA enforcement.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-04T10:00:11Z",
+    "source": "MacRumors"
+  },
+  {
+    "id": "MTk=",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.\nAccording to the notice released by DoorDash, hackers accessed its systems using \u201cautomated AI tools,\u201d and users who have had their information exposed have been directly contacted.\nDoorDash said it \u201cresponded immediately\u201d to contain and patch the affected systems after the attack was identified.\nIt\u2019s also using AI to further its security efforts:\u201cAI is changing how attacks happen and how companies defend against them.\nWe were already using AI to find and fix vulnerabilities, and we\u2019re expanding that work and applying lessons from this incident to help make our systems more secure.\u201d",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-04T13:57:34Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MjA=",
+    "url": "https://www.businessinsider.com/bill-gates-ai-bioterrorism-attack-letter-congress-2026-12",
+    "title": "Bill Gates says buckle up, AI could enable a \u2018large-scale bioterrorism attack\u2019",
+    "summary": "\"With the rise of AI attack agents like ARTEX, which can autonomously probe computer systems for vulnerabilities, there will be a huge increase in sophisticated cyberattacks,\" Gates said.\n\"Other AI tools could enable a large-scale bioterrorism attack.\"\nTech companies, lawmakers, and critics have all expressed concerns over how AI could impact cybersecurity and privacy.\nDespite tech companies and critics raising red flags, AI-fueled cyberattacks have continued to plague companies, banks, and other institutions.\nOne day later, DoorDash said hackers used AI tools to breach its systems, acquiring access to names, phone numbers, and delivery addresses.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-04T16:53:52Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjE=",
     "url": "https://www.businessinsider.com/former-big-tech-worker-now-limit-child-tech-use-2026-12",
     "title": "I moved to San Francisco to be part of the tech revolution. Now I'm trying to protect my daughter from it.",
     "summary": "In 2014, I packed up my life in New York and moved to San Francisco.\nIt was clear to me that the future was in tech and I wanted to be at the center of it.\nWe're also standing up to tech at schoolThe fight for a more analog family life got real when my daughter entered elementary school.\nAt her age, we're only beginning to grapple with how we'll handle the increasing use of tech in school.\nYes, it can be scary to argue against harmful tech, especially in groups where half the parents work for Big Tech or AI startups.",
@@ -100,7 +110,17 @@
     "source": "Business Insider"
   },
   {
-    "id": "MTU=",
+    "id": "MjI=",
+    "url": "https://www.businessinsider.com/encryption-cybersecurity-warning-nsa-ai-privacy-bi-today-newsletter-2026-12",
+    "title": "Are all our passwords cooked?",
+    "summary": "Well, encryption really boils down to a bunch of math problems.\nThis isn't a new problem, and AI isn't the only risk.\nOk, we're really going down the rabbit hole.\nJust think of it as even harder math problems that are tougher to crack.\nSome crypto executives, like Coinbase CEO Brian Armstrong , acknowledged the need to be prepared for these threats down the road.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-04T11:26:04Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjM=",
     "url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949",
     "title": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns",
     "summary": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concernsThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nOn the same day, the NSA issued a separate press release advising \"National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).\"",
@@ -110,17 +130,37 @@
     "source": "Abcnews.com"
   },
   {
-    "id": "MTY=",
-    "url": "https://www.businessinsider.com/us-ai-training-firms-face-scrutiny-for-deals-china-2026-12",
-    "title": "US AI Training Firms Face Scrutiny for Deals With Chinese Companies",
-    "summary": "Members of Congress in both parties are sounding the alarm on US startups' sales of crucial AI training data to Chinese companies.\nThere are no regulations against selling training data to Chinese companies \u2014 unlike for chips, which are subject to many controls.\nIn August, Forbes reported that some US startups that specialize in improving AI models were selling to Chinese companies, naming Mercor, Surge AI, Turing, and AfterQuery.\nAI training companies respondSurge AI says it is committed to advancing US leadership in AI.\nA divide in the AI training communityThe broader community of businesses that help train AI models is divided over whether to sell to Chinese companies.",
+    "id": "MjQ=",
+    "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
+    "title": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+    "summary": "For every complex problem, there is a solution that is simple, neat, and wrong.\n-- H. L. Mencken",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-04T16:00:00Z",
+    "source": "Slashdot.org"
+  },
+  {
+    "id": "MjU=",
+    "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+    "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+    "summary": "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding artificial intelligence (AI) development after meeting King Charles III.\nThe Dumfries House Principles were drawn up with the participation of big tech companies, alongside government and academic figures.\nIt is named after a meeting between the King and leading AI figures at a summit he convened at Dumfries House in Ayrshire in September.\nThe framework includes principles around prudence, fairness and human dignity, while also acknowledging AI was \"an essential engine of human progress\".\nHe added that even AI companies had been warning of existential risks of their own products, while \"governments have been saying, 'Oh, good, can we give you a tax break?",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-02T17:54:07Z",
+    "publishedAt": "2026-12-04T12:39:42Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "MjY=",
+    "url": "https://www.businessinsider.com/bill-gates-warns-ai-replace-human-cognition-2026-12",
+    "title": "Bill Gates warns AI is unlike past tech because it\u2019s 'a replacement for human cognition'",
+    "summary": "Anyone telling you AI is like any past technology is just trying to fool you, Bill Gates has warned.\n\"Any analogy to, you know, PCs or the internet \u2014 yeah, totally, utterly \u2014 that is there to mislead you.\"\nThey found that short-term efficiency gains from using AI in patient treatment planning could conceal \"intuition rust\": the gradual dulling of expert judgment.\nThe findings echo the pattern in Business Insider's reporting on AI deskilling: workers can become faster and feel more capable using AI while losing the repetitions that build independent expertise.\nAdd to Preferred SourcesIn an open letter to Congress, published on Friday, Gates warned that AI's ability to think like humans will demand a policy response before the disruption deepens.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-04T13:17:50Z",
     "source": "Business Insider"
   },
   {
-    "id": "MTc=",
+    "id": "Mjc=",
     "url": "https://tech.yahoo.com/ai/article/tech-giants-are-freaking-out-over-urgently-needed-data-security-upgrades-to-curb-ai-powered-threats-heres-why-you-shouldnt-yet-194814728.html",
     "title": "Tech giants are freaking out over urgently needed data security upgrades to curb AI-powered threats. Here\u2019s why you shouldn\u2019t, yet.",
     "summary": "What's happeningMost sensitive data on the internet \u2014 banking records, health information, private messages, etc.\nAdvertisement AdvertisementCurrent encryption technology is highly effective, to the point where even the most advanced computer systems typically can't crack it.\nNo one has said that we've reached what experts often call Q-Day, the threshold where quantum systems overcome current encryption technology.\nBut the federal government and the world's biggest tech companies are warning that Q-Day may be rapidly approaching.\nExperts have repeatedly emphasized that banking, health and other sensitive data is still secure for the time being.",
@@ -130,7 +170,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "MTg=",
+    "id": "Mjg=",
     "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
     "title": "Ford Fathom EV to Feature Ramp-to-Ramp Hands-Free Highway Driving",
     "summary": "Ford says its Large Driving Model learns from massive amounts of anonymized driving data, much as large language models learn from enormous amounts of text to construct sentences.\nThat driving data includes more than 1 billion hands-free highway miles logged by Ford and Lincoln customers using the current-generation BlueCruise hands-free system across North America and 18 European countries.\nFord, Latitude AIIn the future, the pool will be supplemented by data from Fathom drivers and, eventually, from Ford\u2019s entire fleet.\nFord\u2019s in-house data centerBuilding a car that gets smarter over time, Ford says, requires data centers and massive computing power.\nThe next-generation hands-free highway assist will debut in the upcoming Ford Fathom electric pickup, scheduled to unveil in \u201cearly 2027,\u201d with first customer deliveries expected shortly thereafter.",
@@ -140,27 +180,47 @@
     "source": "CNET"
   },
   {
-    "id": "MTk=",
-    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-    "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they\u2019re appearing in AI Search features.\nOne of the changes is a unified \u201cFavorites\u201d feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search AI Overviews.\nFavorites builds on the Preferred Sources feature Google launched last year, which lets you choose the outlets you want to see featured the most in Search\u2019s Top Stories.\nExisting Preferred Sources and followed publishers will automatically be switched over, and websites marked as Favorites will be highlighted with a blue tick badge in AI Mode and AI Overviews.\nGoogle says 50 percent of websites that get daily impressions in Search AI features \u201csee a higher click-through rate from those features\u201d compared to Search overall.",
+    "id": "Mjk=",
+    "url": "https://www.businessinsider.com/skydance-unifies-engineers-consumer-advertising-data-teams-read-the-memo-2026-12",
+    "title": "Skydance is consolidating engineering teams. Here are the execs who are in and out.",
+    "summary": "Skydance is putting the engineers for its consumer, advertising, and data groups under one roof as the Paramount-Warner Bros.\nHugh Williams, Skydance's EVP of Consumer and Monetization Engineering and Chief Engineer, broke down these changes in a memo on Wednesday afternoon, which was viewed by Business Insider.\nThese changes are part of CEO David Ellison's plan to make Skydance, comprised of two century-old Hollywood powers, more like Netflix and YouTube.\n\"We will accelerate agentic software development, elevate engineering talent, and drive efficiency across our engineering teams,\" Williams told employees.\n(Business Insider has been rounding up new org charts for Skydance, including the setups for the advertising, product and tech, and marketing teams.)",
     "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-12-02T12:27:57Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjA=",
-    "url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12",
-    "title": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
-    "summary": "A startup whose robots can fold napkins and towels could soon be worth $3 billion.\nDyna Robotics is in talks to raise $300 million at a $3 billion valuation, according to a person familiar with the deal.\nThe deal reflects investors' growing enthusiasm for robotics and \"physical AI\" \u2014 AI systems that can act in the real world.\nMa said on a recent podcast that its robots also fold towels for hotel chain Best Western.\nDyna expects to have hundreds of robots deployed by the first half of 2027, it said in an August blog post.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-02T20:08:41Z",
+    "bias": "left",
+    "publishedAt": "2026-12-03T19:45:03Z",
     "source": "Business Insider"
   },
   {
-    "id": "MjE=",
+    "id": "MzA=",
+    "url": "https://www.businessinsider.com/jensen-huang-banking-committee-public-testimony-prepared-remarks-2026-12",
+    "title": "Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony.",
+    "summary": "\"For over 30 years, I focused NVIDIA on moving technology forward and growing the company,\" Huang said in the statement.\n\"I have been devoted to engineering and building a world-leading technology business and did not see clearly enough, until recently, NVIDIA's place in geopolitics.\"\nIn his statement to House lawmakers on Tuesday, Huang said Megaspeed \"did not divert chips to China, to the best of my knowledge.\"\nYou can read Huang's full statement below:Chairman Scott and Ranking Member Warren, thank you for the opportunity to appear today.\nI of course know that China, along with every other global power, wants access to the most sophisticated AI chips.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-03T05:41:38Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MzE=",
+    "url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
+    "title": "DoorDash says hackers used AI to access customers\u2019 delivery addresses",
+    "summary": "DoorDash says hackers used AI tools to gain access to user information, including delivery addresses and drop-off locations, in a security incident the company discovered in November.\nMost of the information affected was contact data, including email addresses, DoorDash said in a blog post.\nThe disclosure did not say how many people were affected, or how the AI tools were used in the attack.\nDoorDash said it shut down the unauthorized access, notified affected users, contacted law enforcement, and brought in an outside cybersecurity firm.\nThis week, the UK's Department for Work and Pensions said it believed an attack on its systems had been enabled by AI tools.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-04T12:55:39Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MzI=",
+    "url": "https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies",
+    "title": "Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies",
+    "summary": "For every complex problem, there is a solution that is simple, neat, and wrong.\n-- H. L. Mencken",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-04T22:00:00Z",
+    "source": "Slashdot.org"
+  },
+  {
+    "id": "MzM=",
     "url": "https://www.businessinsider.com/nvidia-chips-everyday-items-tech-list",
     "title": "What are Nvidia chips actually used for? 10 places you'll find them, from gaming consoles to cars",
     "summary": "Nvidia was founded by Huang, Chris Malachowsky, and Curtis Priem in 1993, with a focus on 3D graphics for the gaming and multimedia markets.\nIn 1999, the company introduced the GeForce 256, which it marketed as the world's first graphics processing unit, or GPU.\nNvidia has also developed hardware to accelerate AI training and run AI models, as well as networking technology that allows large groups of chips to work together.\nToday, Nvidia's chips are used in everything from video game consoles and personal computers to AI chatbots and modern cars.\nHere are 10 products, services, and technologies that use Nvidia chips, including some you may use every day.",
@@ -170,87 +230,17 @@
     "source": "Business Insider"
   },
   {
-    "id": "MjI=",
-    "url": "https://www.businessinsider.com/jensen-huang-nvidia-gtc-dc-scrutiny-2026-12",
-    "title": "Jensen Huang Resurfaces at Nvidia GTC Amid DC Scrutiny",
-    "summary": "Nvidia CEO Jensen Huang got back to business as usual one day after facing lawmakers on Capitol Hill with a surprise appearance at the chip giant's annual GTC conference in Washington, DC.\nSorry about that,\" Huang said, before diving into a conversation about AI safety.\nOn Wednesday, Huang joked about being \"a spectator this time\" as he was not listed on GTC's agenda.\nNvidia announced that Huang resigned as CEO on November 12 following a board investigation into whether he'd been the target of a foreign intelligence effort.\nAdd to Preferred SourcesYorkville Ives analyst Dan Ives said Huang's appearance was a sign of confidence to the public.",
+    "id": "MzQ=",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "title": "Third-party Computer connectors unavailable",
+    "summary": "We have contacted all customers with affected credentials.\nPipedream connectors remain disabled.",
     "category": "technology",
     "bias": "lean right",
-    "publishedAt": "2026-12-02T16:47:20Z",
-    "source": "Business Insider"
+    "publishedAt": "2026-12-05T05:43:42Z",
+    "source": "Perplexity.com"
   },
   {
-    "id": "MjM=",
-    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
-    "summary": "Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn sketches and custom assets right from the start.\nYour uploads are not used to train our models.\nDirect changes on the canvas, not just in chat: Pause your live game and circle, sketch, or pin comments directly on the screen to show exactly what you want adjusted, paired with conversational edits.\nRemix your work and let others too: Share a hosted link so others can play in a browser or remix a copy into their own idea, or export your full project as a ZIP file to take it further on your own.\nComing soon \u2014 Publish to Playground: In the coming months, you will be able to publish your games directly to Google\u2019s Playground.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-03T17:50:17Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjQ=",
-    "url": "https://www.entrepreneur.com/business-news/how-to-get-ai-to-recommend-your-company-why-10-independent-sources-beat-a-big-launch",
-    "title": "How to Get AI to Recommend Your Company \u2014 Why 10 Independent Sources Beat a Big Launch",
-    "summary": "To get AI to recommend your company, earn consistent coverage across independent editorial sites, category roundups and industry guides that corroborate one clear claim about what you do.\nAcross 11,131 answers from seven AI engines covering 172 AI startups, independent website breadth tracked AI naming far more closely than funding size across all tiers.\nIn legal AI, Spellbook came off a $40 million debt financing with 23 independent sites covering it and appeared in 39.9% of ChatGPT category answers.\nNorm Ai, after a $120 million Series C with just two outside sites in cited sources, appeared in 3.4%.\nCount independent sources behind one clear claimPair a flagship story defining your position with independent coverage repeating the same proof.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-02T15:45:00Z",
-    "source": "Entrepreneur"
-  },
-  {
-    "id": "MjU=",
-    "url": "https://it.slashdot.org/story/26/12/02/2313220/flock-to-cut-28-of-workforce-amid-ai-surveillance-state-backlash",
-    "title": "Flock To Cut 28% of Workforce Amid AI 'Surveillance State' Backlash",
-    "summary": "\"An ounce of prevention is worth a ton of code.\"\n-- an anonymous programmer",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-03T00:00:00Z",
-    "source": "Slashdot.org"
-  },
-  {
-    "id": "MjY=",
-    "url": "https://www.cnet.com/tech/hunter-douglas-ai-casual-commands-window-blinds/",
-    "title": "New AI Voice Assistant Understands Casual Smart Blind Commands",
-    "summary": "If you like the idea of giving voice commands to your shades but don\u2019t always remember the exact wording they recognize, this could help.\nVoice commands like this can also help people with limited mobility who can\u2019t easily reach every window.\nWhat if I already use a voice assistant to control my smart home?\nApple\u2019s HomePod Mini 2 is another option for compatible voice commands.\nGovee, for example, offers an AI assistant you can chat with to brainstorm color palette ideas for your lights, completely free of charge.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-03T16:00:01Z",
-    "source": "CNET"
-  },
-  {
-    "id": "Mjc=",
-    "url": "https://www.entrepreneur.com/building-a-business/she-went-to-harvard-to-become-an-astronaut-and-ended-up-building-a-13-million-ai-business-instead",
-    "title": "How She Went From Harvard to a $13.6 Million AI Startup",
-    "summary": "Listen to this postKey Takeaways Vanessa Liu, co-founder and board member of AI startup Sugarwork, originally intended to become an astronaut.\n\u201cMine stayed until I was 21,\u201d Vanessa Liu, co-founder and board member of AI startup Sugarwork, tells Entrepreneur in a new interview.\nShe sold Sugarwork to Decidr AI, an AI infrastructure platform, in December 2025.\n\u201cIt\u2019s time for the new owners to scale it.\u201dSugarwork helps companies determine where to apply AI, Liu says.\nAfter decades of advising, starting and growing companies, Liu has hard-won advice for entrepreneurs who want to grow their businesses.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-02T21:32:31Z",
-    "source": "Entrepreneur"
-  },
-  {
-    "id": "Mjg=",
-    "url": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
-    "title": "Apple Backs US Warning Over AI Threat to Encryption",
-    "summary": "Apple, Amazon, Anthropic, Google, Cloudflare, Microsoft, OpenAI, and Oracle have issued an extraordinary late-night joint statement urging organizations to adopt post-quantum encryption \"as soon as possible.\"\nThe joint call followed an announcement from the National Security Agency that unspecified discoveries by leading AI companies pose \"a significant threat to cryptographic systems protecting sensitive information.\"\nDo not underestimate it,\" and said it is urgent to move encrypted systems to post-quantum standards.\nApple already uses post-quantum cryptography across several parts of its platforms, including connections between iPhone and Apple Watch and its networking and VPN frameworks.\nApple also revealed in 2024 that it had added post-quantum cryptography to iMessage through its PQ3 protocol.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-03T10:30:21Z",
-    "source": "MacRumors"
-  },
-  {
-    "id": "NTA=",
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "summary": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymesQuantum computers could soon solve problems beyond the reach of classical supercomputers.\nHowever, there is a catch: even when using the best quantum algorithms, some important applications still require more resources than early quantum hardware will be able to support.\nIn a new paper, we used teams of Gemini 4 agents to improve well-known quantum algorithms, creating highly efficient quantum circuits.\nBecause we cannot test resource-intensive quantum circuits on classical computers or today's small quantum processors, we have to prove that they work mathematically.\nOur agent teams proved each result using Lean, a formal theorem prover.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-02T16:20:23Z",
-    "source": "Deepmind.google"
-  },
-  {
-    "id": "NzI=",
+    "id": "Njg=",
     "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
     "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
     "summary": "Compared to Nvidia CEO Jensen Huang\u2019s frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.\nThe proposed job, according to Foreign Affairs Ranking Member Gregory Meeks (D-NY), was for a government relations role in China.\n\u201cI find that incredible,\u201d Meeks told reporters after the 9-hour interview with Teter concluded.\nBoth Meeks and Foreign Affairs Committee Chair Brian Mast (R-FL) said that aspects of Teter\u2019s interview appeared to contradict Huang\u2019s account.\nHe followed a similarly lengthy questioning of Huang on Tuesday, who sat for 11 hours with the same group of lawmakers.",
@@ -260,17 +250,7 @@
     "source": "The Verge"
   },
   {
-    "id": "NzM=",
-    "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-    "title": "Congress Isn\u2019t Going to Be Done With Jensen Huang and Nvidia Anytime Soon",
-    "summary": "Following Nvidia CEO Jensen Huang\u2019s Tuesday deposition, Democrats are already planning to ramp up investigations into the company\u2019s dealings with Singaporean tech firm Megaspeed next year.\nDuring the closed-door questioning, Huang reportedly claimed ignorance about how many AI chips Nvidia had sold to Megaspeed, its biggest customer in Southeast Asia, whether Megaspeed had any subsidiaries, or why Nvidia ultimately ceased sales to Megaspeed.\nHuang conceded that he knew that some Nvidia chips were being diverted to China but did not address whether that was through Megaspeed.\nHouse investigators are already set to cross-reference Huang\u2019s testimony with Nvidia\u2019s general counsel, Tim Teter, who is set to testify on Wednesday.\nThe House foreign affairs committee is also poised to probe former Megaspeed executive Alice Huang, the suspected Chinese intelligence asset with whom Jensen Huang (no relation) had an affair, and whether she steered Jensen Huang into pursuing sales to entities to which she had ties.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-02T22:00:00Z",
-    "source": "Wired"
-  },
-  {
-    "id": "NzQ=",
+    "id": "NzA=",
     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
     "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
     "summary": "Nvidia CEO Jensen Huang testifies to Senate committeetoggle caption i Kent Nishimura/Getty ImagesNewly reinstated Nvidia CEO Jensen Huang told senators he \"did not see clearly enough, until recently, Nvidia's place in geopolitics\" in his opening statement at a high-stakes hearing on Thursday.\n\"If national security was jeopardized, wittingly or unwittingly, you can be part of the cleanup crew or the cover-up crew.\nThe choice is yours,\" Senate Banking Committee Chairman Tim Scott (R-SC) told Huang in his opening statement.\nAnd I know that export compliance is essential to protecting national security,\" Huang said.\nLawmakers say they also have questions for Trump administration officials about their decisions around export controls related to advanced AI chips.",
@@ -280,13 +260,13 @@
     "source": "NPR"
   },
   {
-    "id": "Nzk=",
-    "url": "http://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
-    "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee",
-    "summary": "Jensen Huang Could Not Recall Key Details About the Business He Built and Currently Runs: Mr. Huang has had 27 days to prepare for this transcribed interview.\nHe did not recall if he received training pursuant to his security clearance, a standard step in receiving one.\nMr. Huang stated he does not know Kang Wei, Alice Huang\u2019s alleged husband.\nNot Qualified to Make National Security Judgements for USA: Mr. Huang stated he was not aware that Chinese intelligence was interested in his technology.\nJensen Finally Admits AI Chip Diversion Exists: Mr. Huang stated that he had seen reports that chip smuggling had occurred, and that he did not deny it.",
+    "id": "NzI=",
+    "url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12",
+    "title": "Read Jensen Huang's full 11-hour closed-door testimony, where he said he didn't 'recall' over 130 times",
+    "summary": "Lawmakers on Friday evening released the full transcript of the Nvidia CEO's 11-hour grilling by members of two House committees.\nOn whether his legal team advised him that there might be Chinese spies in Silicon Valley: \"Not that I recall.\"\nAbout whether he knew the Chinese government wanted access to Nvidia's technology: \"Not that I recall.\"\nHe also said he did not believe Alice Huang was a spy and that he \"never received what is known as a defensive intelligence briefing about her from the US Government.\"\nHuang also said he cut off contact with Alice Huang around the middle of 2026 after his general counsel advised him to do so.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-02T23:05:41Z",
-    "source": "House.gov"
+    "bias": "center",
+    "publishedAt": "2026-12-05T00:49:13Z",
+    "source": "Business Insider"
   }
 ]

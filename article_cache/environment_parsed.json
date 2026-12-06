@@ -1,6 +1,6 @@
 [
   {
-    "id": "Mjk=",
+    "id": "MzU=",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
     "summary": "OpenAI is failing to prevent \u201chuman rights harms\u201d brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.\nThe complaint, filed by international organization ClientEarth and European think tank Leitmotiv, won\u2019t require OpenAI to appear in court.\nBut it could trigger a human rights investigation into OpenAI\u2019s business dealings, potentially becoming fodder for lawsuits in the future against the company and others developing energy-intensive AI models.\nA letter from the UN could also include recommendations to align the company\u2019s practices with UN Guiding Principles on Business and Human Rights, and bring some clarity on what legal obligations OpenAI might have under international law.\n\u201cThe complaint makes a strong factual case and cites important doctrines of international law,\u201d he writes.",
@@ -10,7 +10,7 @@
     "source": "The Verge"
   },
   {
-    "id": "MzA=",
+    "id": "MzY=",
     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
     "title": "New Human Rights Complaint Targets OpenAI\u2019s Emissions",
     "summary": "Two groups have filed a human rights complaint with the United Nations over OpenAI\u2019s emissions, alleging that the company\u2019s rapid development of AI will contribute to climate change.\n\u201cOpenAI is failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change,\u201d the complaint reads.\nOpenAI has traditionally not built its own data centers, instead leasing capacity in facilities built by other companies.\nSome of the companies that run its data centers, including Vantage and Microsoft, do report their emissions.\nMicrosoft\u2019s emissions rose 25 percent in 2025, thanks in part to its data centers.",
@@ -20,17 +20,7 @@
     "source": "Wired"
   },
   {
-    "id": "MzE=",
-    "url": "https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782",
-    "title": "How bipartisan permitting bill could reshape the energy landscape, including data centers",
-    "summary": "Energy transmission lines are connected to Nine Mile Point Clean Energy Center nuclear power plant and the James A. FitzPatrick Nuclear Power Plant in Scriba, N.Y., Sept. 8, 2025.\nMore transmission capacity and faster federal permitting could create more opportunities for clean energy projects to meet rapidly growing electricity demand, especially from new data centers.\nSeveral clean energy groups announced their support of the legislation, saying it could help expand clean energy's reach across the energy sector.\n\"For far too long, uncertain, outdated, and overly bureaucratic regulatory processes have prevented clean energy projects from getting their electrons on the grid.\"\nWhile streamlined permitting could help accelerate clean energy development, it could also make it easier to build new fossil fuel infrastructure.",
-    "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-12-02T18:48:29Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "MzI=",
+    "id": "Mzc=",
     "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
     "title": "The World Just Had Its Hottest Month on Record. That\u2019s Not Even the Bad News",
     "summary": "Earth\u2019s average temperature for November was 2 degrees Celsius above preindustrial levels for the first time on record, according to European climate agency data.\nA single month above 2 degrees Celsius, the limit set out in the 2015 Paris Agreement, doesn\u2019t mean that the world has failed at stopping climate change.\nThis year, for example, a Super El Ni\u00f1o has contributed to the run of high temperature records.\nEl Ni\u00f1o is characterized by abnormally hot waters in the tropical Pacific, which amps up temperatures around the globe.\nIt\u2019s been at record strength for this time of year, and November clocked 15 days above 2 degrees Celsius alone.",
@@ -40,17 +30,17 @@
     "source": "Wired"
   },
   {
-    "id": "MzM=",
-    "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
-    "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
-    "summary": "More than two inches of rain fell in Death Valley National Park\u2014what it usually receives in a year.\nIn addition to triggering widespread flash flooding in and around Los Angeles, the intense storm has extended over 200 miles inland to Death Valley.\nDeath Valley sits to the east of the Sierra Nevada range, which wrings incoming moisture out of clouds.\nAs a result, Death Valley normally sees average annual rainfall of less than two inches, according to the National Park Service.\nClimate change and El Ni\u00f1o have also heated up waters off the California coast, which will only further crank up the stormy weather.",
+    "id": "Mzg=",
+    "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo",
+    "title": "Delhi pollution: The air in India's capital is now so toxic, we limit our three-year-old's time outside",
+    "summary": "So they invented a supervillain called Pollution Man.\nPollution Man is a malevolent figure who lurks outside, making \"the air white and misty and his eyes scratchy\".\nEvery morning, three-year-old Aariv runs to the balcony door to see how much of Noida Pollution Man has eaten.\nHow hungry Pollution Man has been determines whether Aariv gets to go to the park.\nMillions in Delhi have little choice but to go about their lives in this air, which is typically at its worst between November and February.",
     "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-12-02T01:15:44Z",
-    "source": "Wired"
+    "bias": "center",
+    "publishedAt": "2026-12-05T00:11:33Z",
+    "source": "BBC News"
   },
   {
-    "id": "MzQ=",
+    "id": "Mzk=",
     "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
     "title": "NI environment: Farmers face 'acute implications' if new regulations aren't approved",
     "summary": "Thousands of farmers could face \"really acute implications\" if new regulations aimed at reducing water pollution are not approved, the agriculture minister has said.\nAndrew Muir's warning comes after members of the stakeholder group that reviewed the Nutrients Action Programme (NAP) wrote to Northern Ireland Executive members, urging them to back the document.\nThe stakeholder group said delay in approving the regulations in the current mandate \"would leave our agri-food industry legally exposed and threaten the future of key farming sectors\".\nMuir added that if the new regulations are not approved, it could cause \"really acute implications for around 2,500 farmers\" and leave them \"legally exposed\".\nHe added that \"time is short\", and the first and deputy first ministers needed to take action \"by Monday\".",
@@ -60,7 +50,7 @@
     "source": "BBC News"
   },
   {
-    "id": "MzU=",
+    "id": "NDA=",
     "url": "https://www.yahoo.com/news/politics/articles/trump-signs-63-pardons-commutations-204831466.html",
     "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
     "summary": "WASHINGTON (AP) \u2014 President Donald Trump on Thursday signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, the White House said.\nAdvertisement AdvertisementAdvertisement AdvertisementAmong those receiving pardons is Chris Young, who was convicted in 2014 on drug trafficking charges and given two life sentences.\nThe White House said nine individuals were pardoned for criminal violations of the Clean Air Act.\nAdvertisement AdvertisementFormer President Joe Biden granted about 80 pardons, while President Barack Obama granted 212 across both of his terms.\nGeorge W. Bush, the last Republican president before Trump, issued 189 pardons over his two terms.",
@@ -70,17 +60,17 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "MzY=",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-    "title": "We\u2019re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-    "summary": "Today, we\u2019re announcing a $17 billion investment to develop a new data center campus in Columbia County, Georgia.\nThe investment will deliver direct economic benefits, including thousands of construction jobs and 450 long-term operational roles.\nAlongside the campus, we're investing in the community in Georgia, where we\u2019ve had offices and data centers for nearly 20 years.\nWe're expanding our energy impact funding in Georgia to $15 million to support pre-weatherization repairs, energy efficiency upgrades, and other programs that help Georgians lower their electricity bills.\nThese initiatives reflect our dedication to investing in new clean capacity, strengthening the grid, and funding long-term programs that support energy affordability for Georgia households.",
+    "id": "NDE=",
+    "url": "https://www.vox.com/policy/513341/baaja-climate-solution-green-energy-democrat",
+    "title": "The climate case for BAAJA, according to a Biden official",
+    "summary": "On Thursday, President Donald Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA.\nThat is a huge problem for climate because in order to reduce emissions, we need to build a lot of clean energy.\nPermit fights in particular have really not in any meaningful sense held back US fossil fuel supply.\nThe thing that works is out-competing fossil fuel infrastructure with cheaper clean energy, which right now we cannot do because of permitting.\nIs it because people don\u2019t fully understand it or is it because people are cynical or is it because Donald Trump signed it or what?",
     "category": "environment",
-    "bias": "right",
-    "publishedAt": "2026-12-02T16:00:00Z",
-    "source": "Blog.google"
+    "bias": "left",
+    "publishedAt": "2026-12-04T22:53:07Z",
+    "source": "Vox"
   },
   {
-    "id": "Mzc=",
+    "id": "NDI=",
     "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
     "title": "'Crazy' November record heat hit levels not expected until the 2030s",
     "summary": "The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.\nScientists blame El Ni\u00f1o as well as climate change\"It is shocking to be crossing this threshold, if only for one month.\nOn Monday, one part of the Russian coastline in Siberia was 17.7 degrees Celsius (31.9 degrees Fahrenheit) above normal, she said.\nThe first time the globe averaged 1 degree Celsius (1.8 degrees Fahrenheit) for a month was in 1990.\nIt took 26 years for the first 1.5 degree month and then only 10 years for the first 2 degrees month, Copernicus records show.",
@@ -90,7 +80,7 @@
     "source": "NPR"
   },
   {
-    "id": "Mzk=",
+    "id": "NDM=",
     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
     "title": "Nepal confirms thousands more deaths from August floods",
     "summary": "Nepal has confirmed thousands more people died in the devastating floods in August than previously declared.\nDisaster authority chief Dharam Raj Uprety said on Wednesday that nearly 4,000 people initially said to be missing were now confirmed dead, AFP reported, lifting the country's overall death toll for the disaster to 5,366.\n\"In total, 3,915 missing people have been declared dead with endorsement of the government,\" Uprety said.\nThe Deputy Mayor of Bidur municipality, Prabha Bogati, told the BBC it would now be easier for families to access state services and support.\nIn her municipality alone, the government estimates more than 3,000 buildings had been damaged or destroyed.",
@@ -100,7 +90,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDA=",
+    "id": "NDQ=",
     "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
     "title": "Carney admits Canada will miss climate targets as major projects Bill C-39 passes in the House",
     "summary": "Prime Minister Mark Carney has said that Canada will not meet its 2030 climate targets, calling them \"well-intentioned\" but not suitable for current challenges.\nInstead, he said Canada will focus on working towards a \"sustainable economy\" by supporting an energy transition away from fossil fuels.\nCarney said on Thursday after the vote that Bill C-39 is \"the thing that's going to make the biggest difference to economic growth over the medium term\".\nHe added that Canada must revise its climate goals to deal with what has become an \"unstable\" world.\nThat included \"building clean energy at huge scale\", and Bill C-39 was needed to accomplish those projects rapidly.",
@@ -110,7 +100,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDE=",
+    "id": "NDU=",
     "url": "https://www.newyorker.com/science/elements/why-this-years-el-nino-is-so-terrifying",
     "title": "Why This Year\u2019s El Ni\u00f1o Is So Terrifying",
     "summary": "El Ni\u00f1o, the warm phase of the naturally occurring oceanic and atmospheric phenomenon referred to by scientists as El Ni\u00f1o-Southern Oscillation (ENSO), is forecast to last until at least March.\nEl Ni\u00f1o materializes every two to seven years, and it has companioned and often dogged humans for millennia.\nHe was an agency spokesperson on El Ni\u00f1o for many years, and a research scientist at its Climate Prediction Center.\nThey named the phenomenon El Ni\u00f1o, after the Christ child, because it typically occurred around Christmas.\nBut even among oceanographers and meteorologists, El Ni\u00f1o was a niche area of research.",
@@ -120,7 +110,7 @@
     "source": "The New Yorker"
   },
   {
-    "id": "NDI=",
+    "id": "NDY=",
     "url": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027",
     "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
     "summary": "The United Kingdom pushes the Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.\nThe delay comes as nearly 100 Labour MPs urge her to reject Rosebank while unions, industry and other Labour MPs are pressing her to approve it.\nSupporters argue the UK will use oil and gas for decades and that producing it at home beats importing it.\nThey also point out that most of its oil will be exported, so it will do little for UK energy security.\n\u201cApproving Rosebank just adds to existing global oil and gas supplies, and it increases overall global emissions.\u201dShe said claims that Rosebank fits within UK carbon budgets rely on its oil being burned overseas.",
@@ -130,7 +120,7 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NDQ=",
+    "id": "NDc=",
     "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o",
     "title": "How is El Ni\u00f1o impacting global weather?",
     "summary": "This year's El Ni\u00f1o climate phenomenon is now the strongest since records began, according to the UN's weather and climate body.\nIt will bring more floods, more drought and more extreme heat.\nThe naturally occurring warming of the tropical Pacific disrupts weather patterns and drives up temperatures around the world.\nThe BBC's climate editor Justin Rowlatt explains what affect that has on a planet already warmed by our burning of fossil fuels.\nRead more: Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
@@ -140,7 +130,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDU=",
+    "id": "NDg=",
     "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns",
     "title": "Trump signs permitting bill for development despite environment concerns",
     "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.\nUnited States President Donald Trump has signed into law a permitting reform bill to cut red tape around industrial development, but environmentalists argue it will eliminate important safeguards.\nHe also highlighted the name of the bill, which was called the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA).\nSome Democrats also expressed optimism that the new law could also help fast-track renewable energy development in the US.\nTrump himself pledged that the law would be \u201cunleashing trillions and trillions of dollars of economic growth rapidly\u201d.",
@@ -150,7 +140,7 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NDY=",
+    "id": "NDk=",
     "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o",
     "title": "Government 'not dragging our feet' over Rosebank, says Andy Burnham",
     "summary": "Rosebank is Britain's largest untapped oil field and would also produce some gas.\nIn 2023, the then Conservative UK government granted a licence for Rosebank and a legal challenge followed.\nSpeaking to broadcasters, Burnham said the government is \"doing everything necessary to make a decision as soon as possible\".\nHe added a \"big decision\" was recently taken to approve the Jackdaw gas field after years of uncertainty.\nBurnham said: \"Already there's gas flowing into millions of UK homes as a result of that decision so we're not dragging our feet.",
@@ -160,7 +150,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDc=",
+    "id": "NTA=",
     "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons",
     "title": "Canada\u2019s controversial bill to fast-track projects clears House of Commons",
     "summary": "The vote came hours after Carney unveiled a climate plan and conceded Canada would miss its 2030 emissions target.\nEnvironmental groups say Canada is going backwards in addressing climate change after the House of Commons passed a bill to fast-track major construction projects.\nWhat Carney\u2019s climate plan would doCarney\u2019s government maintains that faster approvals are key to building the clean-energy projects at the heart of its new climate plan, launched hours before the vote on Bill C-39.\nAdvertisementThe government says meeting its three goals could cut Canada\u2019s emissions by up to two-thirds by 2050.\nBefore becoming prime minister, Carney pushed for climate action as the Bank of England\u2019s governor and later as a United Nations climate envoy.",
@@ -170,7 +160,7 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NDg=",
+    "id": "NTE=",
     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
     "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
     "summary": "This year's El Ni\u00f1o phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.\nIn recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Ni\u00f1o - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.\nOn top of long-term warming due to human activities, the extra heat from El Ni\u00f1o is boosting global air temperatures to new records too.\nIn November, average temperatures were more than 2C above pre-industrial levels of the late 1800s, according to provisional data - the first time a month has exceeded that threshold.",
@@ -180,7 +170,7 @@
     "source": "BBC News"
   },
   {
-    "id": "NDk=",
+    "id": "NTI=",
     "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo",
     "title": "Climate change: How local people are helping monitor the effects of rising sea levels",
     "summary": "The Cushendun coast has shaped 19-year-old Xavier Logan's life.\nHe paddleboards and swims in the sea, and loves the wildlife around his village.\n\"You can see almost the grass retreating - it's just the storms, and you can see just the coast change over the years.\nAs sea levels rise due to climate change, Northern Ireland's coasts are increasingly vulnerable.\nThe \u20ac9.6m (\u00a38m) Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect them, creating an army of coastal community monitors.",
@@ -190,23 +180,13 @@
     "source": "BBC News"
   },
   {
-    "id": "NTI=",
+    "id": "NTQ=",
     "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo",
     "title": "Nepal floods: Survivor says she still can't go home 100 days later",
     "summary": "The woman pictured in a viral video signalling for help as floodwaters swept past her family's house in Nepal has told BBC Verify's Merlyn Thomas she still hasn't been able to return home 100 days on.\nLaxmi Pandey and her family were filmed huddled on their balcony in Baidur, on the banks of the Trishuli river, during the flood that swept through the Nepal-Tibet border in August.\nNepalese authorities said this week nearly 4,000 people who were initially said to be missing are now confirmed dead, lifting the death toll from the disaster to more than 5,300.\nProduced by Tom Joyner.\nDesign by Mesut Ers\u00f6z.",
     "category": "environment",
     "bias": "center",
     "publishedAt": "2026-12-04T06:01:06Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "Njc=",
-    "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
-    "title": "National Trust launches 'radically' new approach to tackle flooding",
-    "summary": "Conservationists have returned to the site of one of the UK's first river restoration projects as part of a new scheme to reduce flooding and boost wildlife.\nThe National Trust has begun restoring a 160-metre stretch of the River Cole at its 8,000-acre Buscot and Coleshill Estate on the Oxfordshire-Wiltshire border.\nIt is hoped the work, described by the organisation as a \"radically different\" approach to river management, will boost habitat for wildlife, such as water voles.\nAndy Gunn, project manager for the National Trust, said the project will create \"a healthier and more resilient landscape\" which \"helps communities and farmland better cope with both flooding and drought\".",
-    "category": "environment",
-    "bias": "lean left",
-    "publishedAt": "2026-12-02T08:29:02Z",
     "source": "BBC News"
   }
 ]
