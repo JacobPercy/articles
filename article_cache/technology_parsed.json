@@ -1,26 +1,16 @@
 [
   {
-    "id": "Nw==",
-    "url": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
-    "title": "Realizing AI\u2019s Promise for All Americans",
-    "summary": "6 recommendations Bring Age-Appropriate AI Learning into K\u201312 Education Integrate AI literacy, computer science, and career and technical education into standards and graduation requirements.\nPair them with hands-on use, teacher preparation, equitable access, and federal incentives that accelerate state implementation.\nCreate Seamless, Stackable Pathways Across Postsecondary Education Expand common course numbering, block transfer, 2+2 agreements, and recognition of qualifying career and technical education, dual-enrollment, and technical coursework.\nLaunch a Civilian Technology Service Academy as a National Pipeline for Digital Civil Service Finance demand-driven technical training in exchange for federal service through Junior and Senior Corps pathways.\nRebalance Corporate Tax Treatment Between Capital and Labor Start now with a human capital investment credit for worker training.",
+    "id": "NQ==",
+    "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+    "title": "Bitcoin keeps crashing after OpenAI denies Martin Shkreli's quantum rumor",
+    "summary": "The slide kept going after OpenAI denied the rumor that rattled crypto Friday.\n\"Can confirm we do not have this result,\" OpenAI scientist Dan Roberts posted that evening, and chief research officer Mark Chen wrote, \"@OpenAI hasn't proved P=BQP.\"\nEarly Saturday, Shkreli told a critic, \"i don't even know what these letters or 'complexity classes' mean.\nBitcoin price, US dollars, hourly \u00b7 Coinbase, Yahoo FinanceThe curve most investors can't checkGemini co-founder Cameron Winklevoss pushed back Friday night.\n\"The elliptic curve that everyone is talking about potentially being vulnerable/broken is NOT the elliptic curve used in Bitcoin,\" he wrote.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-03T08:58:41Z",
-    "source": "Scsp.ai"
-  },
-  {
-    "id": "OA==",
-    "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
-    "title": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
-    "summary": "Bitcoin is crashing, down nearly $1.5 trillion from its record high last year.\nThe latest leg down came hours after a late-night warning from Washington and Big Tech about the future of encryption.\nA powerful enough quantum computer, which is still an experimental machine, could one day run it backward.\nAnthropic said the results \"do not have practical, real-world consequences for today's security systems,\" and bitcoin rose Tuesday.\nYes, it's a big deal,\" Cloudflare CEO Matthew Prince posted on X.Bitstamp, Yahoo FinancePrince isn't a neutral voice.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-03T15:15:14Z",
+    "bias": "center",
+    "publishedAt": "2026-12-05T13:45:47Z",
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "MTA=",
+    "id": "Ng==",
     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
     "title": "Introducing Personal Finance in Claude",
     "summary": "With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words.\nAccess is read-only, and Personal Finance can\u2019t move, manage, or invest your money.\nLike the rest of Claude, Personal Finance has no ads or sponsored recommendations, and it doesn\u2019t offer credit cards, loans, or savings accounts of its own, so your money questions get a straight answer.\nPersonal Finance starts rolling out in beta this week, on the Pro, Max, and Ultra plans in the US.\nWhen you chat with Claude in the Personal Finance hub, those conversations aren't used to train our models.",
@@ -30,7 +20,7 @@
     "source": "Claude.com"
   },
   {
-    "id": "MTE=",
+    "id": "Nw==",
     "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
     "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
     "summary": "The Nvidia (NVDA) CEO said \"I do not recall\" 138 times and \"I don't know\" 122 times in nearly 12 hours of closed-door questioning.\nThat tally comes from the House Foreign Affairs Committee and the House Select Committee on China, which released the transcript Friday evening.\nEarly on, Rep. Brian Mast (R-Fla.), who chairs the Foreign Affairs Committee, asked whether the buck stops with him as CEO.\nLawmakers pressed Huang about Alice Huang, a former executive at Megaspeed, a Singapore company that rents out computing power built on Nvidia chips.\nPressed on how much revenue Megaspeed brought Nvidia, Huang said, \"Roughly a few billion dollars is my recollection, my guess.\"",
@@ -40,7 +30,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "MTI=",
+    "id": "OA==",
     "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo",
     "title": "Trump's total backing for Nvidia boss Jensen Huang comes with stark political risk",
     "summary": "He appears to view its steady growth as part of his political legacy - as important as any White House ballroom, national territorial acquisition, renamed body of water or triumphal arch.\nHe has repeatedly said AI is essential to the long-term expansion of the US economy, that Nvidia is essential to the US AI industry and that Huang is essential to Nvidia.\nThey point to Nvidia's $1m (\u00a3769,500) contribution to Trump's 2025 inaugural fund and $25m (\u00a319.2m) donation to the president's White House ballroom construction.\nTrump and the White House have denied any conflict of interest.\nAnd if Trump is wrong about AI, Nvidia and Huang, he may come to realise that a presidential legacy is more than just the final figures on a stock market ticker.",
@@ -50,17 +40,37 @@
     "source": "BBC News"
   },
   {
-    "id": "MTQ=",
-    "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/3/is-the-us-economy-too-dependent-on-ai",
-    "title": "Is the US economy too dependent on AI?",
-    "summary": "Jensen Huang\u2019s return to Nvidia sent shares soaring and exposed how much US growth now relies on the AI investment boom.\nJensen Huang resigned as CEO amid reports of an affair with a woman allegedly linked to Chinese intelligence.\nNvidia\u2019s shares plunged, and other stocks fell.\nNvidia shares and the wider market rallied.\nThe company helps finance some of its customers, and AI spending is helping drive US economic growth.",
+    "id": "OQ==",
+    "url": "https://www.windowscentral.com/hardware/laptops/wc-discuss-4gb-laptops-ai-crisis",
+    "title": "Windows Central readers: How do you feel about laptops with 4GB of RAM making a comeback?",
+    "summary": "Apple's MacBook Neo brought 8GB devices back into the spotlight in 2026, and Windows PC makers were quick to catch up.\nLaptops running Windows 11 on 8GB of RAM are one thing.\nI tested some scenarios on my own 8GB PC and came away impressed with how well the OS actually functions.\nPC brands make most of their money on low-cost devices.\nBut I'm keeping an open mind and look forward to what our Windows Central readers have to say.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-03T08:33:47Z",
-    "source": "Al Jazeera English"
+    "bias": "left",
+    "publishedAt": "2026-12-05T17:00:00Z",
+    "source": "Windows Central"
   },
   {
-    "id": "MTY=",
+    "id": "MTE=",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+    "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+    "summary": "Nvidia (NVDA) added nearly $1 trillion in market value the day Jensen Huang returned as CEO.\nHuang's return gave Nvidia its best day since May 2003, though some of that bounce came before the news broke.\nThe bet pays off only if Huang or Nvidia officially announces he's leaving.\nPresident Trump, who pushed for Huang's return, said Friday he hasn't seen anything that should force Huang out and that he'd like the hearings to end.\nMinutes before Nvidia announced Huang's return, Polymarket gave it about a 3% chance.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-05T13:52:01Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "MTI=",
+    "url": "https://www.businessinsider.com/microsoft-layoffs-big-tech-job-search-retirement-savings-hiring-economy-2026-11",
+    "title": "Laid Off 6 Times, Twice by Microsoft, He's Struggling to Find Work",
+    "summary": "He'd been laid off more than five times in his roughly three-decade career in tech communications, including twice by Microsoft.\nSeven months after his latest layoff, he's still searching for work, and said he'd used up nearly all his savings and retirement funds.\nFor job seekers like Fielding, the wave of tech layoffs come while hiring across the US has slowed to near Great Recession-era levels.\nDespite the repeated setbacks, Fielding said he's tried to view each layoff individually rather than as part of a larger pattern.\nThe financial and emotional toll of repeated layoffsFielding said his repeated layoffs have affected his finances.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-05T11:00:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MTQ=",
     "url": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
     "title": "Apple Loses Early Appeal Bid in Apple Pay Fees Lawsuit",
     "summary": "Apple has lost a bid for an early appeal in a lawsuit brought by U.S. banks and credit unions over Apple Pay fees.\nBanks and credit unions can continue suing Apple as a group, but the court has not decided whether Apple broke antitrust law.\nAccording to the complaint, card issuers pay Apple 0.15% of each credit card purchase made through \u200cApple Pay\u200c and half a cent for each debit card transaction.\nThe group includes U.S. institutions that issued cards supporting \u200cApple Pay\u200c and paid Apple transaction fees.\nFrom iOS 18.1, eligible developers in the U.S. and other markets can offer tap-to-pay services through their own iPhone apps, separate from \u200cApple Pay\u200c.",
@@ -70,7 +80,7 @@
     "source": "MacRumors"
   },
   {
-    "id": "MTc=",
+    "id": "MTU=",
     "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
     "title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
     "summary": "WhatsApp users in the European Economic Area (EEA) can now participate in group conversations with people using a different messaging app for the first time.\nBalsio (formerly BirdyChat) today became the first service to offer group messaging interoperability with WhatsApp under the EU's Digital Markets Act.\nMeta began rolling out third-party chat support in November 2025 as part of its DMA compliance, but it said group messaging would only become available once its partners were ready to support it.\nFor the feature to work on iOS and Android, both Balsio users and their contacts on WhatsApp need to have third-party chats turned on, and there's a 20-person limit for mixed groups.\n\"The rollout of group chats interoperability constitutes a significant milestone for messaging interoperability under the DMA,\" said Michael K\u00f6nig, the European Commission's head of unit for DMA enforcement.",
@@ -101,16 +111,6 @@
   },
   {
     "id": "MjE=",
-    "url": "https://www.businessinsider.com/former-big-tech-worker-now-limit-child-tech-use-2026-12",
-    "title": "I moved to San Francisco to be part of the tech revolution. Now I'm trying to protect my daughter from it.",
-    "summary": "In 2014, I packed up my life in New York and moved to San Francisco.\nIt was clear to me that the future was in tech and I wanted to be at the center of it.\nWe're also standing up to tech at schoolThe fight for a more analog family life got real when my daughter entered elementary school.\nAt her age, we're only beginning to grapple with how we'll handle the increasing use of tech in school.\nYes, it can be scary to argue against harmful tech, especially in groups where half the parents work for Big Tech or AI startups.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-03T23:21:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MjI=",
     "url": "https://www.businessinsider.com/encryption-cybersecurity-warning-nsa-ai-privacy-bi-today-newsletter-2026-12",
     "title": "Are all our passwords cooked?",
     "summary": "Well, encryption really boils down to a bunch of math problems.\nThis isn't a new problem, and AI isn't the only risk.\nOk, we're really going down the rabbit hole.\nJust think of it as even harder math problems that are tougher to crack.\nSome crypto executives, like Coinbase CEO Brian Armstrong , acknowledged the need to be prepared for these threats down the road.",
@@ -120,27 +120,17 @@
     "source": "Business Insider"
   },
   {
-    "id": "MjM=",
-    "url": "https://abcnews.com/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949",
-    "title": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns",
-    "summary": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concernsThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nThe US National Security Agency logo and binary code are seen in this illustration taken December 3, 2026.\nOn the same day, the NSA issued a separate press release advising \"National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).\"",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-03T16:07:18Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "MjQ=",
+    "id": "MjI=",
     "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
     "title": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-    "summary": "For every complex problem, there is a solution that is simple, neat, and wrong.\n-- H. L. Mencken",
+    "summary": "The closest to perfection a person ever comes is when he fills out a job application form.\n-- Stanley J. Randall",
     "category": "technology",
     "bias": "left",
     "publishedAt": "2026-12-04T16:00:00Z",
     "source": "Slashdot.org"
   },
   {
-    "id": "MjU=",
+    "id": "MjM=",
     "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
     "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
     "summary": "Big tech firms such as Nvidia, Google and Microsoft have agreed to 10 principles for guiding artificial intelligence (AI) development after meeting King Charles III.\nThe Dumfries House Principles were drawn up with the participation of big tech companies, alongside government and academic figures.\nIt is named after a meeting between the King and leading AI figures at a summit he convened at Dumfries House in Ayrshire in September.\nThe framework includes principles around prudence, fairness and human dignity, while also acknowledging AI was \"an essential engine of human progress\".\nHe added that even AI companies had been warning of existential risks of their own products, while \"governments have been saying, 'Oh, good, can we give you a tax break?",
@@ -150,7 +140,7 @@
     "source": "BBC News"
   },
   {
-    "id": "MjY=",
+    "id": "MjQ=",
     "url": "https://www.businessinsider.com/bill-gates-warns-ai-replace-human-cognition-2026-12",
     "title": "Bill Gates warns AI is unlike past tech because it\u2019s 'a replacement for human cognition'",
     "summary": "Anyone telling you AI is like any past technology is just trying to fool you, Bill Gates has warned.\n\"Any analogy to, you know, PCs or the internet \u2014 yeah, totally, utterly \u2014 that is there to mislead you.\"\nThey found that short-term efficiency gains from using AI in patient treatment planning could conceal \"intuition rust\": the gradual dulling of expert judgment.\nThe findings echo the pattern in Business Insider's reporting on AI deskilling: workers can become faster and feel more capable using AI while losing the repetitions that build independent expertise.\nAdd to Preferred SourcesIn an open letter to Congress, published on Friday, Gates warned that AI's ability to think like humans will demand a policy response before the disruption deepens.",
@@ -160,47 +150,7 @@
     "source": "Business Insider"
   },
   {
-    "id": "Mjc=",
-    "url": "https://tech.yahoo.com/ai/article/tech-giants-are-freaking-out-over-urgently-needed-data-security-upgrades-to-curb-ai-powered-threats-heres-why-you-shouldnt-yet-194814728.html",
-    "title": "Tech giants are freaking out over urgently needed data security upgrades to curb AI-powered threats. Here\u2019s why you shouldn\u2019t, yet.",
-    "summary": "What's happeningMost sensitive data on the internet \u2014 banking records, health information, private messages, etc.\nAdvertisement AdvertisementCurrent encryption technology is highly effective, to the point where even the most advanced computer systems typically can't crack it.\nNo one has said that we've reached what experts often call Q-Day, the threshold where quantum systems overcome current encryption technology.\nBut the federal government and the world's biggest tech companies are warning that Q-Day may be rapidly approaching.\nExperts have repeatedly emphasized that banking, health and other sensitive data is still secure for the time being.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-03T19:48:14Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "Mjg=",
-    "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
-    "title": "Ford Fathom EV to Feature Ramp-to-Ramp Hands-Free Highway Driving",
-    "summary": "Ford says its Large Driving Model learns from massive amounts of anonymized driving data, much as large language models learn from enormous amounts of text to construct sentences.\nThat driving data includes more than 1 billion hands-free highway miles logged by Ford and Lincoln customers using the current-generation BlueCruise hands-free system across North America and 18 European countries.\nFord, Latitude AIIn the future, the pool will be supplemented by data from Fathom drivers and, eventually, from Ford\u2019s entire fleet.\nFord\u2019s in-house data centerBuilding a car that gets smarter over time, Ford says, requires data centers and massive computing power.\nThe next-generation hands-free highway assist will debut in the upcoming Ford Fathom electric pickup, scheduled to unveil in \u201cearly 2027,\u201d with first customer deliveries expected shortly thereafter.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-03T14:00:16Z",
-    "source": "CNET"
-  },
-  {
-    "id": "Mjk=",
-    "url": "https://www.businessinsider.com/skydance-unifies-engineers-consumer-advertising-data-teams-read-the-memo-2026-12",
-    "title": "Skydance is consolidating engineering teams. Here are the execs who are in and out.",
-    "summary": "Skydance is putting the engineers for its consumer, advertising, and data groups under one roof as the Paramount-Warner Bros.\nHugh Williams, Skydance's EVP of Consumer and Monetization Engineering and Chief Engineer, broke down these changes in a memo on Wednesday afternoon, which was viewed by Business Insider.\nThese changes are part of CEO David Ellison's plan to make Skydance, comprised of two century-old Hollywood powers, more like Netflix and YouTube.\n\"We will accelerate agentic software development, elevate engineering talent, and drive efficiency across our engineering teams,\" Williams told employees.\n(Business Insider has been rounding up new org charts for Skydance, including the setups for the advertising, product and tech, and marketing teams.)",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-03T19:45:03Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzA=",
-    "url": "https://www.businessinsider.com/jensen-huang-banking-committee-public-testimony-prepared-remarks-2026-12",
-    "title": "Jensen Huang says he didn't 'see clearly' Nvidia's place in geopolitics. Read his statement before his public testimony.",
-    "summary": "\"For over 30 years, I focused NVIDIA on moving technology forward and growing the company,\" Huang said in the statement.\n\"I have been devoted to engineering and building a world-leading technology business and did not see clearly enough, until recently, NVIDIA's place in geopolitics.\"\nIn his statement to House lawmakers on Tuesday, Huang said Megaspeed \"did not divert chips to China, to the best of my knowledge.\"\nYou can read Huang's full statement below:Chairman Scott and Ranking Member Warren, thank you for the opportunity to appear today.\nI of course know that China, along with every other global power, wants access to the most sophisticated AI chips.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-03T05:41:38Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzE=",
+    "id": "MjY=",
     "url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
     "title": "DoorDash says hackers used AI to access customers\u2019 delivery addresses",
     "summary": "DoorDash says hackers used AI tools to gain access to user information, including delivery addresses and drop-off locations, in a security incident the company discovered in November.\nMost of the information affected was contact data, including email addresses, DoorDash said in a blog post.\nThe disclosure did not say how many people were affected, or how the AI tools were used in the attack.\nDoorDash said it shut down the unauthorized access, notified affected users, contacted law enforcement, and brought in an outside cybersecurity firm.\nThis week, the UK's Department for Work and Pensions said it believed an attack on its systems had been enabled by AI tools.",
@@ -210,27 +160,17 @@
     "source": "Business Insider"
   },
   {
-    "id": "MzI=",
+    "id": "Mjc=",
     "url": "https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies",
     "title": "Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies",
-    "summary": "For every complex problem, there is a solution that is simple, neat, and wrong.\n-- H. L. Mencken",
+    "summary": "The closest to perfection a person ever comes is when he fills out a job application form.\n-- Stanley J. Randall",
     "category": "technology",
     "bias": "left",
     "publishedAt": "2026-12-04T22:00:00Z",
     "source": "Slashdot.org"
   },
   {
-    "id": "MzM=",
-    "url": "https://www.businessinsider.com/nvidia-chips-everyday-items-tech-list",
-    "title": "What are Nvidia chips actually used for? 10 places you'll find them, from gaming consoles to cars",
-    "summary": "Nvidia was founded by Huang, Chris Malachowsky, and Curtis Priem in 1993, with a focus on 3D graphics for the gaming and multimedia markets.\nIn 1999, the company introduced the GeForce 256, which it marketed as the world's first graphics processing unit, or GPU.\nNvidia has also developed hardware to accelerate AI training and run AI models, as well as networking technology that allows large groups of chips to work together.\nToday, Nvidia's chips are used in everything from video game consoles and personal computers to AI chatbots and modern cars.\nHere are 10 products, services, and technologies that use Nvidia chips, including some you may use every day.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-03T17:08:29Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzQ=",
+    "id": "Mjg=",
     "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
     "title": "Third-party Computer connectors unavailable",
     "summary": "We have contacted all customers with affected credentials.\nPipedream connectors remain disabled.",
@@ -240,27 +180,117 @@
     "source": "Perplexity.com"
   },
   {
-    "id": "Njg=",
-    "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-    "title": "Nvidia\u2019s head lawyer just made Jensen Huang look even worse",
-    "summary": "Compared to Nvidia CEO Jensen Huang\u2019s frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.\nThe proposed job, according to Foreign Affairs Ranking Member Gregory Meeks (D-NY), was for a government relations role in China.\n\u201cI find that incredible,\u201d Meeks told reporters after the 9-hour interview with Teter concluded.\nBoth Meeks and Foreign Affairs Committee Chair Brian Mast (R-FL) said that aspects of Teter\u2019s interview appeared to contradict Huang\u2019s account.\nHe followed a similarly lengthy questioning of Huang on Tuesday, who sat for 11 hours with the same group of lawmakers.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-03T02:27:25Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "NzA=",
-    "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-    "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-    "summary": "Nvidia CEO Jensen Huang testifies to Senate committeetoggle caption i Kent Nishimura/Getty ImagesNewly reinstated Nvidia CEO Jensen Huang told senators he \"did not see clearly enough, until recently, Nvidia's place in geopolitics\" in his opening statement at a high-stakes hearing on Thursday.\n\"If national security was jeopardized, wittingly or unwittingly, you can be part of the cleanup crew or the cover-up crew.\nThe choice is yours,\" Senate Banking Committee Chairman Tim Scott (R-SC) told Huang in his opening statement.\nAnd I know that export compliance is essential to protecting national security,\" Huang said.\nLawmakers say they also have questions for Trump administration officials about their decisions around export controls related to advanced AI chips.",
+    "id": "Mjk=",
+    "url": "https://www.businessinsider.com/search-and-rescue-ai-prompt-planning-hikes-outdoor-safety-2026-12",
+    "title": "Search and Rescue Team Recommends This AI Prompt for Trip Planning",
+    "summary": "That's why Maria Masiar, a search manager and training officer with Lions Bay Search and Rescue in British Columbia, wrote a prompt to help hikers get better advice from AI.\nPrompting AI well is a safety skillMasiar summed up her team's guidance on using AI as \"research, but verify.\"\nHere's the prompt Lions Bay Search and Rescue recommends.\nThen help me assess the route using AdventureSmart's Three Ts and Trip Plan.\nAdventureSmart, a Canadian outdoor safety program referenced in the prompt, outlines the Three Ts as trip planning, training, and taking the essentials.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-03T10:00:00Z",
-    "source": "NPR"
+    "publishedAt": "2026-12-05T11:03:01Z",
+    "source": "Business Insider"
   },
   {
-    "id": "NzI=",
+    "id": "MzA=",
+    "url": "https://www.bbc.co.uk/news/articles/ck9d7v32p9q0o",
+    "title": "Wales mountain sheep wearing GPS herded with smartphones",
+    "summary": "Mountain sheep left to graze on common land could be managed remotely using GPS collars and virtual fences, a study has found.\nTraditionally, farmers have relied on hefting, which involves training sheep to remain in a particular area without physical fences.\nHywel Morgan, a 10th-generation farmer, whose farm is in Bannau Brycheiniog - also known as the Brecon Beacons - near Llandovery, has been testing GPS collars that create virtual fences for his flock of 120 sheep.\nHis sheep were fitted with GPS collars that linked to an app, with sheep responding to signals from the collars to guide their movements.\n\"I was initially sceptical about how sheep would take to this technology,\" said Morgan.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-04T15:05:28Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "MzE=",
+    "url": "https://www.cnet.com/tech/linkedin-pushes-back-on-ai-slop-reports/",
+    "title": "LinkedIn Pushes Back on Research Spotlighting AI and Slop on Its Platform",
+    "summary": "Pangram did not immediately return a request for further comment about their research on LinkedIn\u2019s AI content.\nLinkedIn has defined AI slop as low-value, repetitive content that may seem polished on the surface, but lacks perspective or substance.\nIn addition to giving users ways to flag AI posts, LinkedIn is also going after AI slop in post responses.\n\u201cWe are not slowing down on reducing AI slop,\u201d Hari Srinivasan, LinkedIn\u2019s chief product officer for the LinkedIn Ecosystem, wrote in a post about ways the platform is battling AI slop in comments.\nOne area LinkedIn is working to address, the spokesperson said, is ensuring less AI slop shows up in feeds from outside people\u2019s networks.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-04T16:54:48Z",
+    "source": "CNET"
+  },
+  {
+    "id": "MzM=",
+    "url": "https://slashdot.org/story/26/12/05/2227234/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say",
+    "title": "Blacklisted Chinese AI Firm Trained Models Using Company Reliant On Nvidia Chips, Researchers Say",
+    "summary": "The closest to perfection a person ever comes is when he fills out a job application form.\n-- Stanley J. Randall",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-06T03:34:00Z",
+    "source": "Slashdot.org"
+  },
+  {
+    "id": "MzQ=",
+    "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+    "title": "Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?",
+    "summary": "Meanwhile:NIST, which owns the civilian cryptography standards, has said very little.\nIt says NIST assessed the research Anthropic reported and remains confident in the security of its post-quantum standards.\nNIST owns the civilian post-quantum standards and many of the legacy standards that people are speculating may be broken.\nBut NSA's guidance remains the only detailed technical statement from the U.S. government, so in practice it was the only real statement.\nNIST's AES was designed by Belgian cryptographers, and the post-quantum standards NIST approved came from teams across Europe, with collaborators in the U.S. and Asia.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-05T10:19:11Z",
+    "source": "Soghoian.net"
+  },
+  {
+    "id": "Mzg=",
+    "url": "https://ccsi.columbia.edu/news/what-it-takes-to-make-critical-mineral-recovery-bankable-and-insurable/",
+    "title": "What It Takes to Make Critical Mineral Recovery Bankable and Insurable",
+    "summary": "For example, end-of-life steel from EU wind assets alone is projected to grow roughly ninefold by 2030.\nWhat we heard from our panelistsEllen MacArthur Foundation made the case for metal recovery as a matter of resilience, value retention and long-term supply security.\nThe Columbia Center on Sustainable Investment (CCSI) and the Carbon Trust presented Metals-as-a-Service (MaaS) as one way to close this gap.\nOver the past year, working with a Community of Practice, CCSI and the Carbon Trust modelled the economics behind it.\nBuckstop explained how its Residual Value Intelligence platform tracks and measures critical minerals in deployed clean energy assets, providing the foundational data layer to support MaaS and other metal recovery models.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-04T00:18:15Z",
+    "source": "Columbia.edu"
+  },
+  {
+    "id": "NDE=",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+    "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+    "summary": "A newly discovered rule of chemistry could help scientists develop more affordable and efficient hydrogen fuel cells.\nUnlike single-atom catalysts, which use isolated metal atoms, dual-atom catalysts (DACs) rely on two atoms working together.\nHowever, an extensive analysis of experimental data from the Digital Catalysis Platform (DigCat) revealed that dual-atom catalysts do not consistently follow this established rule.\nThese two peaks arise because different stages of the chemical reaction can become the main bottleneck controlling its overall speed.\n\"For a long time, researchers assumed that dual-atom catalysts followed the same activity rules as single-atom catalysts.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-04T23:09:11Z",
+    "source": "Science Daily"
+  },
+  {
+    "id": "NDQ=",
+    "url": "https://science.slashdot.org/story/26/12/05/2310255/space-mirror-startup-faces-criticism-before-next-years-launch-including-fears-it-could-end-astronomy",
+    "title": "Space Mirror Startup Faces Criticism Before Next Year's Launch, Including Fears It Could End Astronomy",
+    "summary": "The closest to perfection a person ever comes is when he fills out a job application form.\n-- Stanley J. Randall",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-05T23:13:00Z",
+    "source": "Slashdot.org"
+  },
+  {
+    "id": "NTk=",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "title": "Cyberattack: Canadian defence companies say they feel exposed",
+    "summary": "How the AI Cyberattack on the Government of Canada has left defence contractors vulnerableJudy Trinh reports on what digital infrastructure the attack targeted, who could be responsible, and Defence Minister David McGuinty\u2019s response.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-05T15:34:07Z",
+    "source": "Ctvnews.ca"
+  },
+  {
+    "id": "NjQ=",
+    "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
+    "title": "UK spy chief urges leaders to \u2018act now\u2019 to contain risks posed by AI",
+    "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.\nShare UK spy chief urges leaders to \u2018act now\u2019 to contain risks posed by AI on social mediaThe head of the UK\u2019s foreign intelligence agency has urged all decision-makers concerned about artificial intelligence (AI) to \u201cact now\u201d, warning that a period of \u201ccomplex cyber disruption\u201d should be expected.\nThe MI6 chief said that only a global effort could contain the dangers at stake.\nThe agencies warned that the development had \u201creal implications for the digital security systems \u2013 often referred to as \u2018cryptographic\u2019 systems \u2013 that secure our communications systems and other digital infrastructure\u201d.\nThese include human control over what AI does; transparency about potential risks; independent verification to manage the risks; and that AI must be a force for good.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-05T15:01:59Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NjU=",
+    "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greece temporarily took its tax portal down as it responds to a cyber-attack targeting the government's core digital system.\nThe site, used by Greek residents to manage tax payments, was taken offline for nearly three hours on Saturday afternoon to allow for an upgrade, a day after the nation's digital secretariat said its systems had been targeted.\nHybrid warfare is a loose term used to describe state actors using non-military methods to exert pressure and destabilise an adversary.\nEarlier this week, the Canadian government warned that some public-facing webpages may be taken offline after hackers accessed hundreds of thousands of documents on an export control system.\nIt came after the UK's Department for Work and Pensions took several sites offline following a cyber-attack.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-05T20:16:36Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "Njg=",
     "url": "https://www.businessinsider.com/jensen-huang-full-transcript-congress-testimony-2026-12",
     "title": "Read Jensen Huang's full 11-hour closed-door testimony, where he said he didn't 'recall' over 130 times",
     "summary": "Lawmakers on Friday evening released the full transcript of the Nvidia CEO's 11-hour grilling by members of two House committees.\nOn whether his legal team advised him that there might be Chinese spies in Silicon Valley: \"Not that I recall.\"\nAbout whether he knew the Chinese government wanted access to Nvidia's technology: \"Not that I recall.\"\nHe also said he did not believe Alice Huang was a spy and that he \"never received what is known as a defensive intelligence briefing about her from the US Government.\"\nHuang also said he cut off contact with Alice Huang around the middle of 2026 after his general counsel advised him to do so.",
