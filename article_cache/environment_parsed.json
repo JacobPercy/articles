@@ -1,6 +1,26 @@
 [
   {
-    "id": "MzE=",
+    "id": "MTY=",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+    "title": "These organizations are applying AI to climate and nature solutions",
+    "summary": "Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges.\nToday at Demo Day in Singapore, which is streaming live online, they\u2019re sharing the results.\nThrough our inaugural Google DeepMind Accelerator: AI for the Planet, these teams paired hands-on mentorship from Google DeepMind researchers with our latest models \u2014 including AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch, and Gemini.\nToday, all of these organizations already have solutions running live in field testing or production.\nHere\u2019s a closer look at how six of them are putting these tools to work \u2014 and the results they\u2019ve seen so far.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-10T02:00:00Z",
+    "source": "Blog.google"
+  },
+  {
+    "id": "MzI=",
+    "url": "https://www.cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study/",
+    "title": "Colossus 2 Data Center Air Pollution Is Detectable From Space, Says New Study",
+    "summary": "It\u2019s no secret that AI data centers require an immense amount of power, water and land, burning an equally significant amount of fossil fuels in the process.\nA new MIT study published on Tuesday in the Proceedings of the National Academy of Sciences found that AI data centers can produce so much air pollution that it\u2019s visible from space.\nThe hourly measurements were used to calculate two-week averages to adjust for wind direction and focus solely on emissions from the data center.\nDuring the first half of August, the data center reached its highest two-week average emission rate of 1,250 kilograms of nitrogen oxides per hour.\nThe future of data center air pollutionTo better understand how data center air pollution evolves over time, researchers plan to continue using TEMPO and additional satellites to monitor Colossus 2 and other large-scale data centers.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-09T14:17:15Z",
+    "source": "CNET"
+  },
+  {
+    "id": "MzM=",
     "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
     "title": "Former Apple executive named CEO of Laurene Powell Jobs\u2019s climate foundation",
     "summary": "The New York Times reports (via Daring Fireball) that Lisa Jackson, Apple\u2019s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street Foundation in April.\nLisa Jackson to lead Waverley Street FoundationEarlier this year, Lisa Jackson retired from Apple after nearly 13 years at the company, where she oversaw its environmental initiatives, government affairs, and social initiatives.\nThe foundation, which focuses on expanding access to clean energy and promoting sustainable agriculture, was initially funded with $3.5 billion by Powell Jobs.\nDespite having distributed roughly $1 billion since its founding, it still has about $3.4 billion in assets thanks to investment gains.\nSpeaking to the NYT, Laurene Powell Jobs said:\u201cFive out of the last seven years have been the hottest years on record [\u2026].",
@@ -10,7 +30,17 @@
     "source": "9to5Mac"
   },
   {
-    "id": "MzI=",
+    "id": "MzQ=",
+    "url": "https://www.bbc.co.uk/news/articles/ck30g2y4veeeo",
+    "title": "'End of an era' as Nottinghamshire cooling towers demolished",
+    "summary": "Four cooling towers at a power station in north Nottinghamshire have been demolished, as plans for a new fusion energy plant move forward.\nAt 12:00 GMT on Wednesday the towers were torn down, six decades after the site began generating electricity.\nEarlier this year the boiler house - which had been described as the \"single largest structure\" on the site - was demolished.\nConstruction of West Burton A began in 1961, where it became one of 14 power stations in \"Megawatt Valley\" near the River Trent.\nOver the course of its lifetime it used 194,700,000 tonnes of coal to keep the lights on across the UK, using a peak of 135,000 tonnes a week.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-09T14:41:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "MzU=",
     "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o",
     "title": "Climate change in football: Could clubs go out of business?",
     "summary": "Professional football clubs in England could go out of business if they fail to adapt to a changing climate, sports sustainability experts have warned.\n\"If you're the CEO of a football club ... it's inconceivable now that you couldn't include climate risk as part of your thought process,\" says Dom Goggins, chief executive of the British Association for Sustainable Sport (BASIS).\nIn professional sport it hurts the balance sheet.\"\nExperts say the challenge is not only reducing football's carbon footprint, but adapting to the consequences of climate change.\nKatie Cross, founder of the research-driven charity Pledgeball, wants football's regulator to work out which clubs are most exposed and what can be done to protect them.",
@@ -20,17 +50,7 @@
     "source": "BBC News"
   },
   {
-    "id": "MzQ=",
-    "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
-    "title": "Otters returning to Welsh rivers after 50 years",
-    "summary": "Why is the US concerned about the TV licence fee?\nVideo, 00:01:11Why is the US concerned about the TV licence fee?",
-    "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-12-07T10:51:08Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "MzU=",
+    "id": "Mzc=",
     "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
     "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
     "summary": "Bacteria linked to sewage discharges are still being found in the River Thames at elevated levels despite the construction of a huge \u00a34.6bn super sewer designed to achieve cleaner water.\nThe Thames Tideway tunnel was built to capture and store raw sewage from 34 outflows before they spill into the river in central London and claims to have reduced discharges by 86%.\n\"There are some spikes,\" acknowledged Matthew Parr, the chief executive of Thames Tideway, to BBC News.\n\"Whilst we prevented a lot of pollution going in the River Thames in this location, it's an open system and there is still much more to be done upstream.\"\nBut the company that built it, Thames Tideway, remains responsible for day-to-day maintenance.",
@@ -40,33 +60,33 @@
     "source": "BBC News"
   },
   {
-    "id": "Mzk=",
-    "url": "https://www.nature.com/articles/d41586-026-03731-7",
-    "title": "This climate scientist provided cool guidance amid record heat",
-    "summary": "Samantha Burgess is used to briefing government officials and journalists about climate extremes.\nIn her role, Burgess oversees work to translate raw climate and weather data into useful information.\nIn England, trains went off the rails as the tracks buckled in the heat and ambulance services saw record demand.\nShe joined ECMWF in 2020 to help turn the centre\u2019s immense volume of weather and climate data into something that everyone \u2014 not just climate scientists \u2014 can use.\nThe aim of her team\u2019s work is to \u201cenable people to understand the changing climate, and therefore their changing climate risk and what this risk means for the rest of their lives\u201d, says Burgess.",
+    "id": "NDA=",
+    "url": "https://www.nature.com/articles/s41586-026-11529-w",
+    "title": "Author Correction: Food systems transformation would reshape global agriculture",
+    "summary": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made.\nThe images or other third party material in this article are included in the article\u2019s Creative Commons licence, unless indicated otherwise in a credit line to the material.\nIf material is not included in the article\u2019s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder.\nTo view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.\nReprints and permissions",
     "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-12-07T00:00:00Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-10T00:00:00Z",
     "source": "Nature.com"
   },
   {
-    "id": "NDE=",
-    "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis",
-    "title": "Why France is betting billions on nuclear power amid Europe\u2019s energy crisis",
-    "summary": "On Tuesday, Macron unveiled the locations for eight new nuclear reactors as part of a decades-long effort to expand France\u2019s electricity generating capacity.\nWhile nuclear power accounts for roughly 70 percent of France\u2019s electricity generation, electricity represents just one part of the country\u2019s overall energy consumption.\nFounder of Beyond Nuclear Linda Gunter says nuclear energy investments are a difficult investment \u201cunder climate change conditions, as France has already discovered\u201d.\nEDF temporarily shut down two nuclear reactors during Europe\u2019s summer as the country grappled with heatwaves and limited available water needed for cooling.\nBut even if France delivers its new nuclear reactors on schedule, they will do little to alleviate the continent\u2019s immediate energy concerns.",
+    "id": "NDI=",
+    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+    "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+    "summary": "\"There are more of these models nowadays that show that El Ni\u00f1o will intensify,\" says Timmermann.\nThat can effectively make it easier for the atmosphere and upper ocean to sync up - potentially allowing El Ni\u00f1o to grow.\nBut whether that creates stronger El Ni\u00f1o events in practice is still an open question for many scientists.\nSome climate models even suggest that El Ni\u00f1o could begin to weaken in a warmer world.\nWarmer air can hold more moisture, so where El Ni\u00f1o brings wetter weather, these downpours can be heavier.",
     "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-12-08T21:09:23Z",
-    "source": "Al Jazeera English"
+    "bias": "left",
+    "publishedAt": "2026-12-10T00:27:23Z",
+    "source": "BBC News"
   },
   {
-    "id": "NDI=",
-    "url": "https://www.repubblica.it/en/europe/news/2026/12/08/news/environment_food_security_geopolitical_index_italy_supply_chains-425778997/",
-    "title": "Climate and wars threaten Italy\u2019s food supplies, the new Food Geopolitical Index reveals",
-    "summary": "Climate and wars threaten Italy\u2019s food supplies, the new Food Geopolitical Index revealsConfagricoltura has launched a new tool to measure the vulnerability of the food on our tables in the face of wars, tariffs and rising energy prices.\nFrom beef to coffee, some products are particularly at risk",
+    "id": "NDg=",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko",
+    "title": "From barking dogs to fish killings: The impact of neighbour noise",
+    "summary": "Terry Pigram, who lives in a council-owned block in Lawford on the Essex-Suffolk border, says his upstairs neighbour was doing DIY for \"about five months\" earlier this year.\nPigram says he has repeatedly complained to Tendring District Council, which owns the building.\nHis neighbour says none of the noise made was intentional, that his DIY work had been completed and that the main problem is with the building itself.\nBBC data shows the district council took formal action over eight of the 1,250 complaints it received between 2021 and 2025.\n\"Based on the information available, we have not identified grounds for formal enforcement action,\" Baker says.",
     "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-12-08T00:00:00Z",
-    "source": "La Repubblica"
+    "bias": "left",
+    "publishedAt": "2026-12-09T02:08:18Z",
+    "source": "BBC News"
   }
 ]
