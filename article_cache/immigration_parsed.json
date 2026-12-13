@@ -1,6 +1,36 @@
 [
   {
+    "id": "MjA=",
+    "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+    "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders\u2019 passports after uncovering border control flaws",
+    "summary": "Is a news writer who covers the streaming wars, consumer tech, crypto, social media, and much more.\nA cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC.\nZveare presented his research at the Black Hat cybersecurity conference on Thursday, and says all vulnerabilities have since been fixed.\nThe flaws in Nigeria\u2019s border control system exposed millions of other records, including passport information and visa applications.\nZveare says he started his project in 2025, after discovering a \u201cbackoffice system for Nigerian passports\u201d through a Bing search.",
+    "category": "immigration",
+    "bias": "left",
+    "publishedAt": "2026-12-11T16:41:53Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "Mjc=",
+    "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+    "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+    "summary": "The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London.\nHe also found that data on multiple employees from OpenAI, including CEO Sam Altman, were exposed, along with an executive from Mastercard and numerous other prominent global companies.\nThere\u2019s no way that foreign intelligence services hadn\u2019t discovered this as well.\u201dZveare, a longtime security researcher, has found and disclosed many publicly exposed databases and other vulnerable systems over the years.\nParticularly noteworthy about the border control system findings, he says, was that in two cases he actually saw evidence that other actors had already accessed at least some of the exposed systems he had found.\nMeanwhile, Zveare found defacements inside Sri Lanka\u2019s Readmission Case Management System (RCMS) where a hacker had left calling cards taking credit for a compromise.",
+    "category": "immigration",
+    "bias": "left",
+    "publishedAt": "2026-12-10T08:00:00Z",
+    "source": "Wired"
+  },
+  {
     "id": "NTA=",
+    "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon",
+    "title": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+    "summary": "A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week has arrived in Myanmar\u2019s largest city, Yangon.\nHundreds of people gathered outside the port, hoping to catch a glimpse of friends and relatives returning from Malaysia after periods of detention.\nThe latest transfer is the second sea-based repatriation of Myanmar nationals from Malaysia in less than three months.\nMalaysian Prime Minister Anwar Ibrahim told parliament last month that Malaysia intended to repatriate 6,803 Myanmar nationals in December \u2013 1,500 by sea and the remaining 5,303 by air \u2013 with the Myanmar government covering the transport costs.\nDespite hosting them, Malaysia is not a party to the UN Refugee Convention and treats refugees as undocumented migrants.",
+    "category": "immigration",
+    "bias": "center",
+    "publishedAt": "2026-12-12T06:57:58Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NTE=",
     "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe",
     "title": "Thousands of migrant children were detained in Europe, some alone",
     "summary": "Share Thousands of migrant children were detained in Europe, some alone on social mediaAt least 23,076 children were held in immigration detention across the European Union and the United Kingdom between 2021 and 2025, according to an investigation by the journalism collective Lost in Europe.\nRights groups and lawmakers have warned that the deal could increase the number of children held.\nThey did not comment on the specific findings but stated that \u201cthe border procedure [for migrants] does not require the systematic use of detention.\u201dAdvertisementThe true number of detained children could be higher than the study suggests.\nNot every country provided figures on children in detention; some countries supplied partial data, and some withheld exact numbers where fewer than five children had been detained.\nIn Bulgaria, border police have held children for 24 hours upon arrival.",
@@ -10,7 +40,7 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NTE=",
+    "id": "NTI=",
     "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees",
     "title": "UK blocks visitor visas for Eritreans over refusal to \u2018take back\u2019 deportees",
     "summary": "\u2018Let this stand as a warning to other countries,\u2019 British Home Secretary Shabana Mahmood says about the ban.\nThe United Kingdom has barred Eritreans from visiting the country in \u2060response to what it calls \u2060Asmara\u2019s refusal to take back rejected migrants.\nIt is the first time the UK has put a blanket visa ban on all visitors from one \u2060country, British Home Secretary Shabana Mahmood said.\n\u201cIn October, I gave the Eritrean government an ultimatum: accept returns or lose UK visa access.\nThursday\u2019s unprecedented move will see Eritreans blocked from obtaining visas to visit the UK, including for holidays, family visits, and business trips.",
@@ -20,27 +50,37 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NTM=",
-    "url": "https://www.jezebel.com/hundreds-of-thousands-children-separated-from-parents-trump-mass-deportations",
-    "title": "Hundreds of Thousands of Children Have Been Separated from Their Parents by Trump\u2019s Mass Deportations",
-    "summary": "They\u2019ve been sent to third countries they\u2019ve have no connection to and endured putrid conditions in overcrowded immigration jails.\nAnd many have been separated from their U.S. citizen children, not knowing if they\u2019ll ever be able to see them again.\nOf the children who had a parent deported, more than 30,000 of them no longer have parents living in the U.S.\nThe government, naturally, is also reporting drastically lower numbers of children who have been separated from their parents, reporting that only 36,000 parents of U.S. citizens have been deported.\nAnd the Trump administration has never had any use for norms.",
-    "category": "immigration",
-    "bias": "center",
-    "publishedAt": "2026-12-09T11:40:40Z",
-    "source": "Jezebel"
-  },
-  {
     "id": "NTQ=",
-    "url": "https://www.cbc.ca/news/world/us-scotus-third-country-deportation-case-9.7453786",
-    "title": "U.S. Supreme Court takes up Trump administration's controversial 3rd-country deportations",
-    "summary": "Demonstrators carried signs with slogans \u200csuch as \"Immigrants Make America Great,\" \"It's Time for Moral Courage\" and \"End 3rd Country Deportations.\"\nThe Trump administration is arguing that it has wide discretion over the third-country removal policy because Congress did not specify procedures under immigration law for determining whether a migrant would face persecution or torture in a particular country.\n\"What you're saying is we are not going to give any opportunity to challenge the notice or the process,\" Sotomayor told Sauer.\nAs to a suitable time frame to raise a credible fear objection, Adams told Justice Samuel Alito that \"you need two weeks to be able to talk with your family, to gather evidence.\"\nThe number of cases has increased as the Trump administration has prioritized the removal of persons in the U.S. without legal status.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak",
+    "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+    "summary": "UK gov\u2019t investigating claims that flaws in immigration systems in six countries let hacker access passport details.\nPassport details of former British Prime Ministers Boris Johnson and Tony Blair, India\u2019s Prime Minister Narendra Modi and actress Angelina Jolie were also shared on Zveare\u2019s website, with sensitive personal details blurred.\nBritain\u2019s Prime Minister Andy Burnham told journalists on Friday that while it had happened in a different country, the compromised immigration systems had \u201cimplications for British security\u201d.\nNigeria\u2019s Interior Minister Olubunmi Tunji-Ojo told The Associated Press that the data breach happened while passport data systems were being managed by contractors.\nZveare\u2019s breach comes as warnings grow worldwide about cybersecurity risks as advances in AI reveal vulnerabilities in online systems.",
     "category": "immigration",
-    "bias": "center",
-    "publishedAt": "2026-12-09T13:08:35Z",
-    "source": "CBC News"
+    "bias": "left",
+    "publishedAt": "2026-12-11T18:50:38Z",
+    "source": "Al Jazeera English"
   },
   {
     "id": "NTU=",
+    "url": "https://www.yahoo.com/news/us/article/passports-of-prince-harry-and-meghan-sam-altman-bill-gates-and-more-apparently-posted-online-urgent-investigation-launched-102215644.html",
+    "title": "Passports of Prince Harry and Meghan, world leaders, Sam Altman and more apparently posted online in security breach",
+    "summary": "Sensitive travel and passport details belonging to Sam Altman, Prince Harry, Meghan Markle, Angelina Jolie, Bill Gates and many more appear to have been posted online by a U.S. cybersecurity researcher.\nAdvertisement AdvertisementAdvertisement AdvertisementIn a blog post outlining the breach, Zveare shared what appeared to be a passport and travel visa for OpenAI CEO Altman, as well as the passports of British royals Prince Harry, Meghan and Prince Edward, the Duke of Edinburgh.\nHe said the breach exposed vulnerabilities in international border systems and could expose \"wider implications for world travel in general.\"\nWe can confirm that neither our passport nor visa systems have been compromised.\nZveare said he reported the flaws in the Nigerian system to U.S. authorities last year, who alerted the Nigerian authorities.",
+    "category": "immigration",
+    "bias": "left",
+    "publishedAt": "2026-12-11T10:22:15Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "NTY=",
+    "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
+    "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+    "summary": "A US security researcher has released photos online which appear show redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex.\nEaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed.\nHe also said that, in some circumstances, he would have been able to approve and deny visa applications.\nZveare said he decided to publish the redacted information \"because it would show how the impact is not theoretical\".\nAsked if he received any payment, Zveare said: \"The countries never gave me any type of reward, except mostly 'thank yous'\".",
+    "category": "immigration",
+    "bias": "lean left",
+    "publishedAt": "2026-12-11T09:45:23Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "NTc=",
     "url": "https://www.breitbart.com/immigration/2026/12/10/a-record-number-of-illegal-migrants-have-chosen-to-self-deport/",
     "title": "A Record Number of Illegal Migrants have Chosen to Self Deport",
     "summary": "Federal data shows a record number of illegal migrants are choosing to voluntarily leave the U.S. in what the Trump administration calls self-deportation, as federal immigration officials initiates a higher rate of formal removal orders.\nBut illegal migrants who are forcibly deported are permanently barred from legal migration to the U.S. after deportation.\nNow, during Trump\u2019s second term, Illegal migrants choosing to leave voluntarily and at the own expense has skyrocketed.\nRELATED: Trump \u2014 Our Crime Numbers Are So Good Because of Deportations\u201cAccording to data from Transactional Records Access Clearinghouse (TRAC) Immigration, immigration judges granted 9,899 voluntary departures in October 2026.\nIf a judge finds an illegal alien has no right to be in this country, we are going to remove them.",
@@ -51,22 +91,62 @@
   },
   {
     "id": "NTg=",
-    "url": "https://www.pbs.org/newshour/show/european-countries-consider-sending-rejected-asylum-seekers-to-rwanda",
-    "title": "European countries consider sending rejected asylum seekers to Rwanda",
-    "summary": "Five European Union nations plan to send rejected asylum seekers to Rwanda.\nMalcolm Brabant:With winter, fast approaching, there's been a surge of asylum seekers squeezing into unseaworthy vessels in Africa and heading to Europe.\nMalcolm Brabant:Greece, Austria, Germany, the Netherlands and Denmark have reached a preliminary agreement to send rejected asylum seekers to camps in Rwanda just south of the equator.\nMalcolm Brabant:To gauge reaction to the Rwanda plan, we have come to the Kaershovedgard detention camp for rejected asylum seekers in woodland 150 miles west of the Danish capital, Copenhagen.\nRwanda may be prepared to accept rejected asylum seekers, but the last thing the African country wants to do is to play host to hundreds of convicts.",
-    "category": "immigration",
-    "bias": "center",
-    "publishedAt": "2026-12-09T23:30:44Z",
-    "source": "PBS"
-  },
-  {
-    "id": "NjA=",
-    "url": "https://www.breitbart.com/europe/2026/12/10/after-uk-bans-eritrean-visas-farage-says-pakistan-next/",
-    "title": "As UK Bans Eritrean Visas, Farage Says 'Pakistan Next'",
-    "summary": "The UK wont issue holiday visas to Eritrean travellers until Eritrea takes back its own illegals and criminals.\nHe said in a statement on Thursday: \u201cI congratulate the government for suspending Eritrean visas.\nNigel Farage\u2019s lieutenant in Reform UK, Zia Yusuf, pointed to this situation in his remarks on Mahmood\u2019s statement, and he said: \u201cIn the year to June, just 269 Eritrean nationals were issued UK visitor visas.\nThe only visas they\u2019ve banned are visitor visas\u2026 so Eritreans can still come on every other type of visa.\nThat announcement came just days after Nigel Farage announced a visa ban policy and vowed to deport all illegals.",
+    "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597",
+    "title": "Supreme Court temporarily stays ruling that would reinstate TPS for Venezuelan immigrants",
+    "summary": "Venezuelans attend a vigil in Doral, Florida, May 8, 2025, to show support for extending Temporary Protected Status, a case now before the U.S. Supreme Court.\nVenezuelans attend a vigil in Doral, Florida, May 8, 2025, to show support for extending Temporary Protected Status, a case now before the U.S. Supreme Court.\nVenezuelans attend a vigil in Doral, Florida, May 8, 2025, to show support for extending Temporary Protected Status, a case now before the U.S. Supreme Court.\nVenezuelans attend a vigil in Doral, Florida, May 8, 2025, to show support for extending Temporary Protected Status, a case now before the U.S. Supreme Court.\nThe Supreme Court on Friday issued an administrative stay of a lower court ruling that would reinstate temporary protected status for hundreds of thousands of Venezuelan immigrants living in the United States.",
     "category": "immigration",
     "bias": "lean right",
-    "publishedAt": "2026-12-10T17:32:33Z",
-    "source": "Breitbart News"
+    "publishedAt": "2026-12-11T22:35:37Z",
+    "source": "Abcnews.com"
+  },
+  {
+    "id": "NTk=",
+    "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+    "title": "VIP passports exposed by Swiss cheese border security",
+    "summary": "Boris Johnson's redacted passport scan Courtesy of Eaton ZveareAsked about the exposed British passport records, a UK government spokesperson told The Register: \"We are urgently investigating a potential breach of British nationals' data from international databases.\nExploiting vulnerabilities allowed him to access various systems related to international and domestic passport databases, e-visa applications, immigration dashboards, and the Border Management Information System (BMIS), software used at border control.\nThe researcher gained admin access to various other systems related to immigration control, e-visa platforms, deportation portals, and passport databases using similar API and token flaws.\nGhana's system was taken down more than two weeks after the initial report, following repeated attempts to reach the contractor.\nThe affected systems held millions of passport, visa, and passenger records, Zveare said, although the number of unique individuals exposed is unclear.",
+    "category": "immigration",
+    "bias": "lean right",
+    "publishedAt": "2026-12-11T14:01:00Z",
+    "source": "Theregister.com"
+  },
+  {
+    "id": "NjE=",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "summary": "A US security researcher has released photos online which appear to be redacted passports belonging to high-profile figures, including the Duke and Duchess of Sussex.\nEaton Zveare told the BBC he had exploited flaws in six countries' immigration systems to access the details of millions of people, adding these weaknesses had now been fixed.\nNigeria said it had strengthened its systems after the 2025 breach, while Prime Minister Andy Burnham said the hack had \"implications for British security\".\nHe pointed out that the breach happened outside the UK and said the Home Office was conducting a review of the matter.\n\"If I'd used the current [AI] models, they could have found this stuff in under a day,\" he said.",
+    "category": "immigration",
+    "bias": "lean left",
+    "publishedAt": "2026-12-11T03:02:59Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "NjI=",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier",
+    "title": "Are the UK\u2019s border policies making small boat crossings deadlier?",
+    "summary": "NewsFeed Are the UK\u2019s border policies making small boat crossings deadlier?\nAn 11-year-old girl died while attempting to cross the English Channel in a small boat on December 4.\nThe following day, two more people died on the same journey.\nAfter several days without any crossings, what has changed?\nAl Jazeera\u2019s Marah Rayan explains.",
+    "category": "immigration",
+    "bias": "center",
+    "publishedAt": "2026-12-11T18:31:37Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NjU=",
+    "url": "https://www.aljazeera.com/video/on-the-record/2026/12/10/rwandas-foreign-minister-from-global-sports-to-migrant-return-hubs",
+    "title": "Rwanda\u2019s Foreign Minister: from global sports to migrant return hubs",
+    "summary": "Olivier Nduhungirehe, Rwanda\u2019s Foreign Minister, sits down with Al Jazeera.\nIn this episode of On The Record, Olivier Nduhungirehe, Rwanda\u2019s Foreign Minister, sits down with Al Jazeera to discuss economic diplomacy, hosting global sports events, peace talks with DRC, and a new EU migrant return scheme.",
+    "category": "immigration",
+    "bias": "left",
+    "publishedAt": "2026-12-10T13:34:53Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NzQ=",
+    "url": "https://www.jezebel.com/mar-a-lago-cheap-foreign-workers-donald-trump-hiring-pay-decreases-h-2b-visas-temporary-work-florida-immigration-deportations",
+    "title": "Never Forget That When It Comes to Mar-a-Lago, Trump LOVES Cheap Foreign Workers",
+    "summary": "Employs them literally whenever he\u2019s able to do so, wherever there\u2019s opportunity to do so, all while banging on about favoring American workers and touting the favors he\u2019s supposedly done for them.\nAs Trump said more than a decade ago about employing foreign workers at his properties: \u201cDuring the season in Palm Beach, it\u2019s very, very hard to get help.\nCritics of these systems note, however, that the large numbers of temporary foreign workers automatically depress what the \u201cprevailing wage\u201d would otherwise be in the area for such work, keeping wages artificially low.\nYou know, while also making \u201cHire American\u201d a central part of your personal platform.\nTrump has likewise signed executive orders clamping down on foreign hiring, barring U.S. employers from sponsoring foreign workers for permanent residency even as he buses in foreign workers to make the beds and cook the lobsters at Mar-a-Lago.",
+    "category": "immigration",
+    "bias": "center",
+    "publishedAt": "2026-12-11T15:21:06Z",
+    "source": "Jezebel"
   }
 ]
