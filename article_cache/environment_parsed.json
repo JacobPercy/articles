@@ -1,72 +1,62 @@
 [
   {
-    "id": "MjM=",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-    "title": "These organizations are applying AI to climate and nature solutions",
-    "summary": "Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges.\nToday at Demo Day in Singapore, which is streaming live online, they\u2019re sharing the results.\nThrough our inaugural Google DeepMind Accelerator: AI for the Planet, these teams paired hands-on mentorship from Google DeepMind researchers with our latest models \u2014 including AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch, and Gemini.\nToday, all of these organizations already have solutions running live in field testing or production.\nHere\u2019s a closer look at how six of them are putting these tools to work \u2014 and the results they\u2019ve seen so far.",
-    "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-12-10T02:00:00Z",
-    "source": "Blog.google"
-  },
-  {
-    "id": "Mzc=",
-    "url": "https://www.businessinsider.com/pge-bets-ai-data-centers-can-cut-california-power-bills-2026-12",
-    "title": "PG&E Bets AI Data Centers Can Cut California Power Bills",
-    "summary": "PG&E estimates that 1 gigawatt of new data center demand could equate to a 1% cut to the bills.\nManuel Orbegozo for BIIt's an idea that runs counter to the national discourse, since other states have seen AI data centers drive up electricity bills.\nAlso, an interim state rule incentivizes data center developers to pay upfront for necessary infrastructure upgrades.\nPlus, California requires extra environmental review if a building needs a 100-megawatt backup generator, which is a major obstacle for the biggest AI training data centers.\nThere's so much demand to build the data centers, though, that Min expects \"tons\" of new customers in and around Silicon Valley.",
+    "id": "MTg=",
+    "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+    "title": "The giant AI data centers reshaping America's energy map",
+    "summary": "Business Insider reporters visited Meta's Hyperion data center in Louisiana, likely to become one of the world's largest AI server farms.\nAs data center campuses expand across America, their appetite for dependable electricity is reaching staggering levels, occasionally exceeding the energy consumption of entire states.\nThe backlash against data centers was clear in the US midterm elections of 2026.\nHow will big data center builders strike a balance between the demand for AI compute and the mounting wave of opposition?\nThis documentary is a follow-up to the video we produced in 2025, which took a deep dive into the exclusive reporting by Business Insider on data centers' water and power use.",
     "category": "environment",
     "bias": "lean left",
-    "publishedAt": "2026-12-10T16:48:36Z",
+    "publishedAt": "2026-12-13T06:10:47Z",
     "source": "Business Insider"
   },
   {
-    "id": "Mzk=",
-    "url": "https://www.nature.com/articles/s41586-026-11529-w",
-    "title": "Author Correction: Food systems transformation would reshape global agriculture",
-    "summary": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made.\nThe images or other third party material in this article are included in the article\u2019s Creative Commons licence, unless indicated otherwise in a credit line to the material.\nIf material is not included in the article\u2019s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder.\nTo view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.\nReprints and permissions",
+    "id": "MjQ=",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+    "title": "Global fossil fuel emissions are finally falling, but there\u2019s a catch",
+    "summary": "Global carbon dioxide emissions from fossil fuels are expected to fall by 0.4% in 2026, according to the latest research from the Global Carbon Project.\nThe 2026 Global Carbon Budget estimates that fossil fuel carbon dioxide (CO 2 ) emissions will reach 38.2 billion metric tons this year.\nHow Carbon Emissions Are Changing Around the WorldThe 2026 Global Carbon Budget highlights several important differences in emissions trends across major economies and regions:China: Carbon emissions are expected to fall by 0.9% in 2026 after two consecutive years of modest emissions growth.\nIn 2026, global emissions from oil are expected to decrease by 1.9% and those from natural gas by 0.3%.\nCompiled by an international team of more than 140 scientists, the Global Carbon Budget provides an annual, peer-reviewed assessment of global carbon emissions and their distribution across the atmosphere, land, and oceans.",
     "category": "environment",
-    "bias": "lean left",
-    "publishedAt": "2026-12-10T00:00:00Z",
-    "source": "Nature.com"
+    "bias": "lean right",
+    "publishedAt": "2026-12-13T13:10:55Z",
+    "source": "Science Daily"
   },
   {
-    "id": "NDA=",
-    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
-    "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
-    "summary": "\"There are more of these models nowadays that show that El Ni\u00f1o will intensify,\" says Timmermann.\nThat can effectively make it easier for the atmosphere and upper ocean to sync up - potentially allowing El Ni\u00f1o to grow.\nBut whether that creates stronger El Ni\u00f1o events in practice is still an open question for many scientists.\nSome climate models even suggest that El Ni\u00f1o could begin to weaken in a warmer world.\nWarmer air can hold more moisture, so where El Ni\u00f1o brings wetter weather, these downpours can be heavier.",
+    "id": "MjY=",
+    "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o",
+    "title": "Rare Rosser's Sac spider discovered in Wales for the first time",
+    "summary": "A rare species of spider, found only in wetlands, has been discovered in Wales for the first time.\nThe Rosser's Sac spider was first discovered in the 1950s but were feared extinct for many years until a discovery in Chippenham Fen in Cambridgeshire in 2010, the only other location in the UK with recent records of the species.\nNow, the light brown spider has been found at nature reserve Crymlyn Bog, near Swansea, as part of a survey by Natural Resources Wales (NRW).\nCrymlyn Bog shares characteristics with wetlands in Cambridgeshire, including Chippenham Fen - the Rosser's Sac spider discovered was in an area of tall, tussocky fen being kept open by pony grazing.\nHe added habitat management such as pony grazing helped species to thrive and would be important for the long-term future of the Rosser's Sac spider population.",
     "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-12-10T00:27:23Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-13T12:50:20Z",
     "source": "BBC News"
   },
   {
-    "id": "NDE=",
-    "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
-    "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-    "summary": "The Met Office has predicted that 2027 will be the hottest year ever recorded.\nRising global temperatures are not surprising given our continued production of planet-warming gases from burning fossil fuels.\nBut the scientists behind the forecast say they \"are truly shocked\" by the scale of the increase.\n\"When I've told my colleagues what this forecast is showing, some of them are truly shocked,\" says Prof Adam Scaife, who leads the team behind the Met Office forecast.\n\"When you say 1.7 above pre-industrial, that is a really big jump, a really big perturbation in the climate system.\"",
-    "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-12-10T11:22:42Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "NDI=",
-    "url": "https://www.vox.com/climate/514011/baaja-endangered-species-clean-water-act",
-    "title": "America is about to speed up development. It will come at a high cost for wildlife.",
-    "summary": "They are among hundreds of endangered species whose future could be at risk because of BAAJA.\n\u201cThis is the largest rollback of environmental law in history,\u201d said Patrick Parenteau, professor of law emeritus at Vermont Law and Graduate School (he also signed the letter; it\u2019s hard to find an environmental law expert who didn\u2019t).\n\u201cIn terms of endangered species, it\u2019s pretty much all negative.\u201dBAAJA is in part rewriting the Endangered Species Act and the Clean Water Act, with changes that range from how they\u2019re enforced to the definition of science itself.\nIn general, it\u2019s the law that environmentalists turn to when projects threaten to harm endangered species or their habitats.\nThat means they will have a more difficult time performing due diligence assessments of whether proposed projects will threaten or harm endangered species.",
+    "id": "Mjc=",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
+    "title": "Restoring Britain\u2019s lost rainforests could slash flood peaks by 40%",
+    "summary": "Restoring Britain's temperate rainforests could provide a surprisingly powerful natural defense against flooding.\nTemperate rainforests occupy just 1% of England's land surface.\nThe reduction in flood risk for rivers downstream of temperate rainforests is particularly pertinent as we enter the wetter months, with flooding damage likely again this winter.\nThe modeling suggests that restoring temperate rainforest throughout a catchment could lower flood peaks by up to 40%.\nThis is another step forward as part of our \u00a338million, 100-year program with the Wildlife Trusts to help reintroduce lost rainforests of the British Isles.\"",
     "category": "environment",
     "bias": "lean left",
-    "publishedAt": "2026-12-10T22:56:59Z",
-    "source": "Vox"
+    "publishedAt": "2026-12-13T11:59:39Z",
+    "source": "Science Daily"
   },
   {
-    "id": "NDU=",
-    "url": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate/",
-    "title": "The 4 big questions that will determine BAAJA\u2019s climate impact",
-    "summary": "But we can\u2019t move clouds or air currents, which means that we can produce solar and wind power only in certain parts of the country.\nNot every major organization that modeled BAAJA\u2019s climate impact considered this provision, and those that did came to different conclusions about what it would do.\nIf hyperscalers continue to pour billions of dollars into computing facilities with round-the-clock processing needs, that will increase demand for gas power, since it offers 24/7 reliability that renewables don\u2019t.\nIn many forecasts, the question of AI demand could tip the law from climate positive to climate negative.\nUnder more pessimistic models, like the NRDC\u2019s, the law could actually increase emissions by allowing for more data center-driven gas power.",
+    "id": "MzE=",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+    "title": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates \u2014 thousands march to protest being 'held to ransom' as rates are 28% higher than European median",
+    "summary": "Irish residents are marching in the streets of Dublin to express their anger over increasing household electricity prices, which are rising due to demands from data centers.\nThe report says data centers make up a whopping 50% of Dublin\u2019s energy demand and 23% for the rest of the country.\nBy comparison, the average data center share of consumption for the rest of the EU is 3% and 2.5% for the UK.\nFor example, The Guardian says that a planned 200MW data center in County Clare will include a 120MW gas power plant.\nBecause of this policy, emissions from gas power will put the country further off track from its 2030 target of halving its emissions and achieving climate neutrality by 2050.",
+    "category": "environment",
+    "bias": "lean right",
+    "publishedAt": "2026-12-12T14:35:00Z",
+    "source": "Tom's Hardware UK"
+  },
+  {
+    "id": "MzI=",
+    "url": "https://truthout.org/articles/baaja-will-ravage-the-environment-the-next-congress-must-repeal-it/",
+    "title": "BAAJA Will Ravage the Environment. The Next Congress Must Repeal It.",
+    "summary": "Subsequently, Congress passed an amendment to BAAJA that purports to fix tribal concerns about historic preservation, but Indigenous leaders have responded that it does not materially address their concerns with BAAJA.\nImportantly, though, it does not govern the permitting of data centers on private lands, which is still subject to local zoning and building codes and state and tribal laws.\nThere\u2019s still a huge opportunity to fight for bans and moratoria on hyperscale data centers at the state, tribal, and local levels.\nIn the November elections, almost all ballot initiatives to ban hyperscale data centers, or impose moratoria or restrictive regulations on them, passed by wide margins.\nBAAJA must be repealed, and Congress must pass a just permitting bill instead, based on the vision of frontline communities.",
     "category": "environment",
     "bias": "center",
-    "publishedAt": "2026-12-11T09:45:00Z",
-    "source": "Grist"
+    "publishedAt": "2026-12-12T15:54:20Z",
+    "source": "Truthout"
   }
 ]

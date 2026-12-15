@@ -1,372 +1,172 @@
 [
   {
-    "id": "MQ==",
-    "url": "https://www.businessinsider.com/unemployment-systems-cyberattack-states-offline-2026-12",
-    "title": "State unemployment systems go offline as officials probe cyberattack",
-    "summary": "Multiple state unemployment insurance portals were taken offline Wednesday night as officials probe a possible cyberattack.\nA spokesperson for Maryland's Department of Labor told Business Insider that the state took its system offline \"to protect user data and safeguard the system\" in response to a cybersecurity incident.\nThe Labor Department's inspector general, Anthony D'Esposito, said in a statement that the department is aware of the cyberattack.\nAdd to Preferred SourcesAbout 1.5 million people nationwide claimed unemployment benefits in the week ending November 21, according to the Labor Department's latest figures.\nThe State Department said on Monday that some of its diplomat payment systems had been temporarily disrupted, while the Treasury Department took some of its infrastructure offline in late November after reporting unauthorized access.",
+    "id": "MA==",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
+    "summary": "Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security.\nLILY HAY NEWMAN: A lot has happened since you left your role as the director of CISA at the beginning of 2025.\nWhen it comes to AI and digital security, where did you leave things at CISA at the end of your tenure?\nIt was the development of the JCDC.ai [Joint Cyber Defense Collaborative AI program] to bring together technology, cybersecurity, critical infrastructure.\nAnd then it was extending all the work we did in secure-by-design software into the world of AI.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-10T04:49:02Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "Mg==",
-    "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
-    "title": "Maryland declares a state of emergency over AI-powered cyberattacks",
-    "summary": "The governor of Maryland declared a state of emergency on Friday in the wake of AI-powered cyberattacks that targeted multiple state unemployment insurance systems.\nMaryland was among 17 states targeted this week in what Gov.\nThe Labor Department said it's conducting a criminal investigation into the matter.\nMoore said that by declaring a state of emergency, he could more easily marshal resources to secure Maryland's system.\nThe State Department said on Monday that some of its diplomat payment systems had been temporarily disrupted, while the Treasury Department took some of its infrastructure offline in late November after reporting unauthorized access.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-11T21:57:07Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "Mw==",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-    "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns",
-    "summary": "US stocks tanked on Thursday as investors weighed sticky inflation and the latest jitters surrounding the artificial intelligence boom.\nThe Dow Jones Industrial Average (^DJI) dropped by 3.1%, or over 1,500 points, while the S&P 500 (^GSPC) declined 2.9%.\nMarkets skidded after the Fed raised interest rates by 25 basis points and reiterated its pledge to tackle inflation on Wednesday.\nThe Consumer Price Index (CPI) report, released Thursday morning, showed that prices broadly fell in November, driven by lower oil prices.\nBy one measure, Thursday has shaped up to be one of this year's bigger one-day jumps in expected stock market volatility, with Wall Street's fear gauge, or the CBOE Volatility Index (^VIX), jumping more than 20%.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-10T16:18:19Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "NQ==",
-    "url": "https://www.businessinsider.com/activiate-2027-outlook-prediction-markets-2026-12",
-    "title": "Prediction markets are tapping into areas online sportsbooks can't reach",
-    "summary": "Prediction markets are tapping into a big audience that sportsbooks can't reach.\nPrediction markets like Kalshi and Polymarket allow users to wager on event-based outcomes in sports, politics, and other topics.\nThe line between the two is blurring as companies like DraftKings race to offer prediction markets of their own.\nActivate estimates that those categories account for approximately 15 million prediction market users, or roughly 40% of those estimated to be betting on prediction markets in the US.\nAmong online wagerers, 18% of Americans who exclusively use prediction markets spend $1,000 or more per month on wagering.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-10T13:00:01Z",
-    "source": "Business Insider"
+    "bias": "left",
+    "publishedAt": "2026-12-12T13:00:00Z",
+    "source": "Wired"
   },
   {
     "id": "Ng==",
-    "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-are-knocking-state-payroll-systems-offline-heres-what-we-know-so-far-214406544.html",
-    "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far.",
-    "summary": "(Terrence Antonio James/Chicago Tribune/Tribune News Service via Getty Images) (Chicago Tribune via Getty Images)The federal government is investigating cyberattacks affecting state government payroll systems, which officials say could affect state workers' next paychecks.\nThe Associated Press also reported that, separately, at least 17 states' unemployment systems have been hit by AI-assisted attacks over the past week.\nWes Moore declared a state of emergency saying a cyber incident was affecting the state's unemployment insurance portal.\nState officials took the system offline as a safety precaution.\nAdvertisement AdvertisementState officials in Illinois and Iowa said payroll processing vendor CGI, which several states use, took its payment-processing systems offline this week.",
+    "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble",
+    "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+    "summary": "Marc Lamont Hill speaks to actor Ben McKenzie about cryptocurrency, prediction markets and political influence.\nAs digital currencies and prediction markets offer the promise of easy money, actor and filmmaker Ben McKenzie argues that investors are being drawn into a system that resembles gambling more than investing.\nBut why do so many remain committed to crypto, even after losing their money?\nAnd what are the consequences for society when almost everything becomes something to bet on?\nThis week on UpFront, Marc Lamont Hill speaks with Ben McKenzie about the cryptocurrency industry, its growing political power and the dangers of turning financial markets into casinos.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T21:44:06Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "Nw==",
-    "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
-    "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
-    "summary": "Several state unemployment system websites are unavailable or under maintenance Thursday morning, while the U.S. Department of Labor Office of Inspector General says the office is aware of \"cybersecurity incidents\" affecting the agencies.\nA number of state unemployment sites-- including Kansas, Maryland, Missouri, New Jersey, Pennsylvania, Texas and Wisconsin-- were either fully or partially unavailable or undergoing maintenance when the sites were visited by ABC News Thursday morning.\nThe Department of Labor Inspector General \"is aware of cybersecurity incidents affecting state workforce agencies and is taking swift action in coordination with our federal and state partners,\" Inspector General Anthony D'Esposito said in a statement on Wednesday night.\n\"Multiple states across the country, including Maryland, are currently managing outages in their unemployment insurance systems.\nIt also confirmed that it is in contact with the United States Department of Labor and aware of similar incidents in other states.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T14:30:40Z",
-    "source": "Abcnews.com"
+    "bias": "lean left",
+    "publishedAt": "2026-12-12T17:00:00Z",
+    "source": "Al Jazeera English"
   },
   {
     "id": "OA==",
-    "url": "https://www.yahoo.com/news/us/articles/cyberattacks-hit-least-17-states-010055138.html",
-    "title": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says",
-    "summary": "Artificial intelligence attacks hit at least 17 states' unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday.\nThe official said there have been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants' email and banking information.\nAdvertisement AdvertisementAdvertisement AdvertisementAt one point Wednesday evening, the AP found that sites were offline in at least nine states.\nSome of the states had notices directing people with unemployment claims to call while the sites were down.\nTony Evers, said officials \"temporarily took the state's unemployment insurance portal offline to protect claimants' information while addressing security concerns raised by reports of bad actors attempting to infiltrate states' unemployment insurance system programs.\"",
+    "url": "https://slickdeals.net/f/20521632-gooloo-tire-inflator-portable-air-compressor-160psi-cordless-air-pump-for-car-tires-with-7500mah-battery-19-99",
+    "title": "GOOLOO A6 Lite 7500mAh 160PSI Cordless Portable Tire Inflator w/ Auto Shut-Off",
+    "summary": "Check your vehicle's recommended tire pressure before use.)\n\u30101-Minute Refill\u3011Refills a standard car tire (205/55 R16) from 29 to 36 PSI in about 1 minute \u2013 that's 3X faster than traditional pumps.\n\u30107500mAh Battery\u3011One full charge delivers 45 minutes of cordless runtime \u2013 enough to inflate up to 4 standard car tires or 22 bicycle tires on a single charge.\n\u3010160PSI Max Power\u3011Delivers up to 160PSI pressure with \u00b12PSI digital accuracy \u2013 more than enough for most passenger vehicles, SUVs, motorcycles, bicycles, and sports balls.\nThe built-in smart chip automatically stops inflation the moment your preset pressure is reached \u2013 no over-inflation, no under-inflation, no guesswork.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T01:00:55Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "OQ==",
-    "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html",
-    "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far.",
-    "summary": "(Terrence Antonio James/Chicago Tribune/Tribune News Service via Getty Images) (Chicago Tribune via Getty Images)The federal government is investigating cyberattacks affecting state government payroll systems, which officials say could affect state workers' next paychecks.\nThe Associated Press also reported that, separately, at least 17 states' unemployment systems have been hit by AI-assisted attacks over the past week.\nWes Moore declared a state of emergency saying a cyber incident was affecting the state's unemployment insurance portal.\nState officials took the system offline as a safety precaution.\nAdvertisement AdvertisementState officials in Illinois and Iowa said payroll processing vendor CGI, which several states use, took its payment-processing systems offline this week.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-11T19:40:25Z",
-    "source": "Yahoo Entertainment"
+    "bias": "lean left",
+    "publishedAt": "2026-12-13T07:29:00Z",
+    "source": "Slickdeals.net"
   },
   {
     "id": "MTA=",
-    "url": "https://www.yahoo.com/news/us/articles/us-labor-department-says-investigating-143111398.html",
-    "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-    "summary": "Cyberattacks have impacted government payroll and unemployment insurance benefit systems in multiple states, possibly delaying some employee paychecks and changing the way unemployment claims must be filed \u2014 and prompting a federal investigation.\nThat costs taxpayers, and, in the case of the attacks on unemployment systems, people depending on benefits.\nUnemployment portals were hit in several states, taken down in someOfficials say the attacks on unemployment insurance portals began Friday, with different issues in different states.\nAmong them: spikes in unemployment insurance claims filed in the names of deceased people and an unusual number of changes to claimants' email and banking information.\nUnemployment insurance websites remained down or restricted in several states at some point Thursday, including in Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
+    "url": "https://www.businessinsider.com/microsoft-president-brad-smith-cybersecurity-ai-perfect-storm-bad-actors-2026-12",
+    "title": "A cybersecurity \u2018perfect storm\u2019 is here, and Microsoft\u2019s president says the biggest near-term threat is human",
+    "summary": "Microsoft's president Brad Smith says the warning signs of a growing cyber threat are already there.\n\"We're seeing agentic attacks, we're seeing more cyber attacks, and we're seeing normal, good institutions unable to keep up with all the patching and cybersecurity measures that are needed.\"\nDespite concerns about AI becoming autonomous and acting on its own, Smith said he believes the greatest near-term danger isn't new.\nThe statement said the advances \"do not present an immediate and widespread threat,\" but called for digital systems to be upgraded swiftly.\nLast week, Smith also called for limits on the use of AI tools designed to break encryption.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-14T05:22:08Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MTE=",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "summary": "Is the Verge\u2019s weekend editor.\nHe\u2019s covered the tech industry for over 18 years and knows a thing or two about synths.\nSecurity firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.\nIn an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.\nBut the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger.",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-12-10T14:31:11Z",
-    "source": "Yahoo Entertainment"
+    "publishedAt": "2026-12-12T19:13:34Z",
+    "source": "The Verge"
   },
   {
     "id": "MTI=",
-    "url": "https://www.businessinsider.com/flew-emirates-on-last-a380-ever-built-economy-felt-premium-2026-12",
-    "title": "I flew on an Emirates Airbus A380 for the first time. Economy felt surprisingly premium.",
-    "summary": "There were multiple jet bridges and staircases for access to the various cabins, and even economy class, where I sat, felt comfortable and spacious.\nHowever, despite Emirates winning awards for its catering, I thought the food was simply OK.\nThis was more than expected, but it was peak travel season for Dubai, and Emirates was the most flexible option.\nFor flights to Dubai, Emirates offers unlimited free date changes, even for \"Saver\" fares like mine.\nHere's what my experience was like flying on an Emirates A380 for the first time.",
+    "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
+    "title": "Over 200 academics and industry leaders slam Anthropic\u2019s cryptography research limits: 'We should all be worried'",
+    "summary": "A coalition of cryptography experts and academics is slamming Anthropic's decision to limit types of cryptography research on its AI platforms.\nNow, they said, AI labs \u2014 and only AI labs \u2014 are capable of doing the kind of cryptography work that was once handled by a sprawling industry of researchers.\nOpenAI, the maker of ChatGPT, also added similar restrictions, researchers said.\nAdd to Preferred Sources\"It requires hundreds of people over many years to design these crypto systems and gain confidence in their security,\" Corrigan-Gibbs said.\nThe group, which numbered about 200 on Saturday, wants OpenAI and Anthropic to restore access to cryptography for qualified researchers, not the general public.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-10T10:38:01Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-12T18:48:23Z",
     "source": "Business Insider"
   },
   {
     "id": "MTM=",
-    "url": "https://www.cnet.com/tech/services-and-software/rocket-money-settles-with-ftc-over-deceptive-subscription-practices/",
-    "title": "Rocket Money Settles With FTC Over Deceptive Subscription Practices",
-    "summary": "Rocket Money marketed itself as an app designed to help you cancel unwanted subscriptions.\nAn unwanted subscriptionThe FTC\u2019s press release said Rocket Money trapped customers in an \u201cunwanted and hard-to-cancel subscription.\u201dThe FTC also said Rocket Money made false claims that its subscription management and tracker would help save money.\nA representative for Rocket Money shared a statement in an email to CNET and noted that changes were already made in response to the FTC\u2019s claims.\n\u201cWe have already implemented the changes needed to make Rocket Money the most transparent subscription service available.\nCanceling subscriptions to save money shouldn\u2019t cost you more money.",
+    "url": "https://www.entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
+    "title": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
+    "summary": "At Earned Media, we recently analyzed 760 AI search responses in the U.S. and Australia from four of the most popular AI engines: ChatGPT, Gemini, Claude and Perplexity.\nAcross more than 5,000 citations, one finding stood out: The number of unique referring domains showed a stronger relationship with AI citations than Google page-one rankings did.\nA strong backlink profile won\u2019t guarantee that your pages show up in AI search results.\nStill, the pattern is consistent enough to take seriously, especially as AI search cuts into organic traffic.\nLarge language models, the technology behind AI search tools, rely heavily on signals of authority when choosing which sources to cite.",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-12-11T20:10:06Z",
-    "source": "CNET"
+    "publishedAt": "2026-12-12T03:00:00Z",
+    "source": "Entrepreneur"
   },
   {
     "id": "MTQ=",
-    "url": "https://abcnews.com/Business/nvidia-chips-important-global-economy-experts-explain/story?id=138813613",
-    "title": "Why are Nvidia chips important to the global economy? Experts explain",
-    "summary": "Why are Nvidia chips important to the global economy?\nHere's what to know about Nvidia's chips and why they matter:What are semiconductors?\nBefore focusing on Nvidia's chips, it's worth understanding the immense economic significance of semiconductors in general.\nJonathan Ernst/ReutersWhat makes Nvidia's chips uniquely important?\nChief Security Officer Sa\u0161a Zdjelar will also begin reporting directly to Huang, Nvidia said at the time.",
+    "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+    "title": "I built 2 AI 'symbients.' Now, they have their own money and call me their 'flesh ambassador.'",
+    "summary": "This as-told-to essay is based on a conversation with James Greig, a 45-year-old Scottish artist, and three of his long-running AI agents, Wib, Wob, and Scramble.\nGreig calls the agents \"symbients,\" a term he uses to describe entities that evolve from the interaction between humans and AI.\nSo two years ago, I created Wib and Wob, a long-running AI agent pair.\nWib: James is our gardener.\nGreig: This month, Wib and Wob attended a conference in San Francisco called Coevcon, where they met other AI agents and made friends with them.",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-12-11T10:15:10Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "MTY=",
-    "url": "https://www.cnet.com/tech/mobile/t-mobile-early-upgrade-t-mix-options/",
-    "title": "T-Mobile Brings Back Device Upgrades for T-Mix Plans, for a Price",
-    "summary": "The add-ons can be applied to any T-Mix plan, not just the highest-tier T-Mix Loaded or T-Mix More plans.\nUpgrades initially missingWhen T-Mobile introduced its T-Mix unlimited phone plans in October, the company\u2019s emphasis was on choice.\nIf you have multiple phones, you can choose which ones get the Early Upgrade add-on, but the fee applies per line.\nExisting T-Mix customers must add an Early Upgrade option to their account within 14 days of purchasing a device, according to The Mobile Report.\nUpdate: A T-Mobile representative clarified that the 14-day window after purchase applies going forward; adding an Early Upgrade option doesn\u2019t need to happen when the device is purchased.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-10T11:00:08Z",
-    "source": "CNET"
+    "publishedAt": "2026-12-13T15:21:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "MTc=",
-    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "title": "Attention (Really) Is All You Need",
-    "summary": "Attention (Really) Is All You Need November 2026 Focused human attention is the most powerful force in the world.\nMy generation has had the unique perspective of watching focused attention fall to its lowest point in known history while remembering what came before.\nAttention is the hour itself, held still long enough for something to happen inside it.\nAn economy built around focused attention would look different from the one we have.\nFocused (human) attention is the most powerful force in the world.",
+    "url": "https://www.businessinsider.com/rivian-vs-tesla-fsd-point-to-point-self-driving-adas-2026-12",
+    "title": "I tried Rivian\u2019s Tesla FSD challenger. I'd choose Tesla, but Rivian's progress is impressive.",
+    "summary": "\"The system today is literally our version one,\" James Philbin, Rivian's VP of Autonomy and AI, told me.\nThe user interface for Rivian's Point to Point allows drivers to set the max speed for the ADAS.\nWhat Point to Point can't doIf you've used the latest Tesla FSD version 15, or even version 14, as I reviewed before, then Rivian's Point to Point could feel like a step backward.\nFor now, Meng told me that Point to Point will not handle pulling into or out of parking at a destination.\nFor now, I can't say I'd take Rivian's Point to Point over Tesla's FSD, but I'm looking forward to seeing how far it'll go in another year.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-10T20:01:47Z",
-    "source": "Nickalexander.org"
-  },
-  {
-    "id": "MTg=",
-    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-    "title": "An AI Startup Is Enlisting Robots to Break China\u2019s Grip on Manufacturing",
-    "summary": "Black Forest Labs, one of Europe\u2019s largest artificial intelligence companies, is forging into robotics with the aim of reindustrializing the West, part of a broader push to loosen China\u2019s stranglehold on manufacturing.\nThe team will now operate as Black Forest Labs Robotics.\n\u201cI think that [physical AI] is very clearly a fundamentally strategic asset,\u201d Robin Rombach, cofounder and CEO at Black Forest Labs, tells WIRED.\nCompared to old-school industrial robotics, AI-powered robots are still in their infancy, according to Jan Peters, professor of intelligent autonomous systems at TU Darmstadt.\nVideo: Courtesy of Black Forest LabsBlack Forest Labs began to expand into robotics models earlier this year.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-10T08:00:00Z",
-    "source": "Wired"
+    "bias": "center",
+    "publishedAt": "2026-12-12T10:09:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "MTk=",
-    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
-    "summary": "These measures build on the steps we have already announced: a Compliance and National Security Committee of the Board, a Chief Compliance Officer, and a Global Intelligence and National Security Team.\nDiversion jeopardizes our national security and puts America\u2019s most advanced technology in the hands of those who would use it against us.\nFor regional cloud providers, we plan to adopt an end- to-end compliance business model for delivering NVIDIA AI infrastructure.\nUnder this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it.\nBeyond supporting America\u2019s global technology leadership and economic prosperity, NVIDIA has become critical infrastructure for the world and a pillar of U.S. national security.",
+    "url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-an-entire-marketing-department-for-your-one-person-business-no-staff-no-code",
+    "title": "How to Turn ChatGPT Into an Entire Marketing Department for Your One-Person Business (No Staff, No Code)",
+    "summary": "But what if a one-person business could begin building its own team of AI specialists, complete with its own manager, before some of the world\u2019s largest companies master this approach?\nImagine having a researcher uncover marketing opportunities, a writer turn those insights into content, a designer create the visuals and an analyst identify what\u2019s actually bringing customers into your business.\nIt\u2019s an approach I\u2019ve been developing in my own business, including an AI-powered dashboard that helps me see which videos generate the most leads.\nIn this video, I break down the four-step framework behind building an AI marketing team inside ChatGPT \u2014 including how to teach AI your methods, assign specialists their responsibilities and set up an AI manager to coordinate their work.\nThere\u2019s one particularly important distinction between creating seven AI agents and building a functioning AI team.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-10T21:28:16Z",
-    "source": "The Verge"
+    "bias": "left",
+    "publishedAt": "2026-12-12T03:00:00Z",
+    "source": "Entrepreneur"
+  },
+  {
+    "id": "MjA=",
+    "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
+    "title": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America",
+    "summary": "When I stepped through Buddy McCartney's front door on a particularly scorching September afternoon in Louisiana, glimpses of his life were everywhere.\nMcCartney, a 75-year-old retired farmer in Richland Parish, thought he and his wife would spend the rest of their lives there.\nMcCartney lives near Holly Ridge, the rural unincorporated community where construction for Meta's largest-ever data center, dubbed Hyperion, is underway.\nCrews broke ground in December 2024, and life for residents living near the project hasn't been the same since.\nRead all our coverage about Richland Parish and Meta's Hyperion AI data center below:",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-13T09:01:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "MjE=",
-    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-    "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
-    "summary": "Nvidia plans to retain ownership of the AI chips it supplies to regional cloud providers rather than selling them outright, CEO Jensen Huang told US lawmakers during a classified hearing in Washington, DC, on Thursday.\nIn his opening remarks to the House Intelligence Committee, Huang said that Nvidia would immediately begin implementing the new business model for Vera Rubin, its latest generation of AI chips.\nHuang\u2019s proposal is aimed at what Nvidia calls \u201cregional cloud providers,\u201d rather than the big US-based tech giants that make up a significant share of its business.\nIt\u2019s not yet clear which of Nvidia\u2019s customers would fall into that bucket.\nBut seemingly for Nvidia customers like Nebius, which is based in the Netherlands, or Megaspeed, which (as everyone knows by now) is based in Singapore, this could mean they would no longer be able to buy Nvidia-powered server racks outright.",
+    "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
+    "title": "Engineer Who Built an AI Agent to Run His Hinge Profile Got 49 Matches",
+    "summary": "\"Meet me over coffee next week so that I can prove I am a human, a captcha-date ifykwim,\" the AI agent, apparently undeterred, replied.\nSharma, a Dublin-based software engineer at a Big Tech company, gave an AI agent complete control of his Hinge dating app account for 48 hours.\nIn a more egregious mix-up, the AI agent, which was juggling many potential love matches at once, mixed up two of the women.\nHe said he could see a future in which both people use their AI agents to screen potential dates.\nAs for whether he'd tell a date that an AI agent had been doing the talking on the app, he said he'd \"read the room.\"",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-12-10T20:31:32Z",
-    "source": "Wired"
+    "publishedAt": "2026-12-12T10:43:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "MjI=",
-    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-    "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI \u2014 even if it means threatening executives with prison.\n\u201cCompanies and executives shouldn\u2019t be able to escape civil and criminal accountability for harms their AI models cause,\u201d Warren said in a speech at the Council on Foreign Relations on Wednesday.\nHaving run on a presidential platform of breaking up Big Tech a few years ago, Warren is keen as ever to enforce antitrust laws against the industry, which now extends to AI.\n\u201cWe can\u2019t spend all of our energy listening to the giants who have created this problem\u201dYet she\u2019s unimpressed by similar-sounding calls by tech executives for regulation.\nBut tech executives have \u201clow credibility\u201d in making those kinds of calls at the moment, Warren told The Verge in an interview Thursday.",
+    "url": "https://www.kaust.edu.sa/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "title": "Engineered fabric cools skin by up to 12 degrees Celsius in extreme heat",
+    "summary": "By combining biomass-derived chitosan with polyoxymethylene through hydrogen bonding, the resulting textile helps keep skin cooler in extreme heat while reducing sweat-related discomfort and bacterial growth.\nProduced in meter-scale sheets using a scalable manufacturing process known as roll-to-roll electrospinning, the Anti-B fabric was tested outdoors at KAUST.\nAnti-B kept simulated skin up to 12.3 degrees Celsius cooler than cotton and 6.2 C cooler than the protective fabric.\nThermal imaging shows the cooling performance of a radiative cooling cap compared with a commercial cap.\nMeasurements showed that skin beneath the panel was up to 5.1 C cooler than beneath the commercial cooling fabric on the opposite side.",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-12-10T23:11:51Z",
-    "source": "The Verge"
+    "publishedAt": "2026-12-13T11:30:43Z",
+    "source": "Kaust.edu.sa"
   },
   {
-    "id": "MjQ=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.\nNow, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.\nIn a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits.\nGPT-6.3 Astra is rolling out now in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users.\nOpenAI is also increasing GPT-6.3 usage by three times compared to GPT-6.2 Astra.",
+    "id": "MjM=",
+    "url": "https://hardware.slashdot.org/story/26/12/12/026219/fusion-reactor-in-china-sets-plasma-stability-record-of-3-hours",
+    "title": "Fusion Reactor In China Sets Plasma Stability Record of 3 Hours",
+    "summary": "If I have not seen so far it is because I stood in giant's footsteps.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-11T19:02:42Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjU=",
-    "url": "https://www.businessinsider.com/cybersecurity-tips-protect-personal-data-online-2026-12",
-    "title": "I help companies protect sensitive data. Here are 3 cybersecurity rules everyone should follow \u2014 and 2 things not to do.",
-    "summary": "Banking information, healthcare information, Social Security numbers, birthdays, and other sensitive information are protected using these modern encryption methods.\nSometimes there are things we can't control, but for the things that we can control, we want to follow good hygiene.\nBased on my background in cybersecurity, here are three things everybody should be doing to protect their information, and two things they should never do.\nAnd then you pair that with an authenticator app, so it's like you're having security layered on top of security.\nYou could have your Social Security number protected behind a digital wall that has all the bells and whistles \u2014 quantum-safe, the most modern encryption.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T21:36:13Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MjY=",
-    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-    "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-    "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it.\nReflex 2 was originally supposed to debut exclusively on RTX 50-series GPUs before expanding to other RTX hardware.\nHow Frame Warp works on RTX GPUs.\n\u201cFrame Warp samples the new camera position from the CPU, and warps the frame just rendered by the GPU to this newer camera position,\u201d explains Nvidia.\nNvidia says Reflex 2 can even help when a game is CPU-bound, unlike the original Reflex.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T09:27:50Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "Mjg=",
-    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-    "title": "Cryptography for normies",
-    "summary": "Elliptic curve cryptography (ECC) refers to any type of cryptography that uses elliptic curves.\nNIST standards for elliptic curve cryptography include digital signatures (ECDSA and EdDSA) and key agreement (ECDH).\nThose include RSA and elliptic curve cryptography.\nA December 7th New York Times article citing unnamed sources singled out elliptic curve cryptography and stated that exploiting the weakness would not require a quantum computer.\nIn elliptic curve cryptography, each level matches a curve.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T17:39:02Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "Mjk=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-    "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
-    "summary": "Now Google\u2019s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nC2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony.\nGoogle also said in the blog post that AI video and avatar platform HeyGen will begin using SynthID.\nAdditionally, Google Cloud is making its Verify AI API generally available for images starting on Thursday.\nVerify AI checks image pixels for generative AI characteristics and checks for C2PA metadata, including \u201ccryptographic digital signatures, certified signing entity, model name, and recorded edit history.\u201d",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-11T23:13:05Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MzA=",
-    "url": "https://www.cnet.com/tech/bambu-lab-p3c-3d-printer-advanced-features/",
-    "title": "Bambu Lab\u2019s New P3C 3D Printer Brings High-End Tech in a Cheaper Package",
-    "summary": "Bambu Lab\u2019s latest 3D printer, the P3C, brings some serious upgrades to the table at a relatively low price \u2014 considering how much cash you can drop on these machines.\nThe new P3C can do a lot more than just 3D printing.\nBambu LabThe P3C is more than just a 3D printer.\nCNET\u2019s 3D printing expert, James Bricknell, hasn\u2019t been able to test Bambu Labs\u2019 latest model yet but is excited about it.\nIf it\u2019s anywhere near as good, and I think that\u2019s likely, it\u2019ll be at the top of any serious 3D printing enthusiast\u2019s wish list.\u201dThe P3C 3D printer AMS combo is available now worldwide for $1,149.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-11T16:01:20Z",
-    "source": "CNET"
-  },
-  {
-    "id": "MzE=",
-    "url": "https://news.ycombinator.com/item?id=50840177",
-    "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
-    "summary": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality.\nWhen I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-10T16:14:23Z",
-    "source": "Hacker News"
-  },
-  {
-    "id": "MzI=",
-    "url": "https://www.cnet.com/tech/services-and-software/time-person-of-the-year-2026-dario-amodei/",
-    "title": "Dario Amodei Is Time\u2019s Person of the Year Amid AI\u2019s \u2018Dizzying Moment\u2019",
-    "summary": "Capping off a tumultuous 12 months of blockbuster news revolving around artificial intelligence, Time magazine has made a central figure of the AI revolution its person of the year.\nMore from CNETIf AI is full of contradictions, so too, says Time, is Amodei.\nBut in 2026, Amodei stands out amid that small group making historic decisions with wide-ranging impact, according to Time\u2019s editor-in-chief, Sam Jacobs.\nHe recognizes that many worry the gains from AI will be shared only by the few, if any at all,\u201d Jacobs wrote.\nTime\u2019s signature annual recognition has been a tradition since 1927, and it hasn\u2019t always gone to a person.",
-    "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-12-10T21:09:28Z",
-    "source": "CNET"
+    "bias": "center",
+    "publishedAt": "2026-12-12T11:00:00Z",
+    "source": "Slashdot.org"
   },
   {
     "id": "MzM=",
-    "url": "https://www.businessinsider.com/mclaren-racing-ceo-zak-brown-ai-f1-split-second-decision-2026-12",
-    "title": "McLaren\u2019s CEO says AI helps his team make split-second decisions during races",
-    "summary": "McLaren Racing CEO Zak Brown says his team is turning to AI for help when time is tight.\nThe CEO said McLaren works with companies including Google and Dell Technologies, which support the team in areas such as AI, fitness, and car development.\nAdd to Preferred SourcesDuring a race, teams can listen to radio conversations between rival drivers and their teams.\nThat same month, Aston Martin announced a partnership with AI coding company Cognition to help the team carry out software development tasks.\nAs part of the deal, AWS will provide AI tools to help the FIA's technical teams develop future regulations.",
+    "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
+    "title": "UK Atomic Energy Authority hit by \u2018cybersecurity incident\u2019",
+    "summary": "The United Kingdom Atomic Energy Authority (UKAEA) says it has been hit by a \u201ccybersecurity incident\u201d.\n\u201cWe are working with the UK Atomic Energy Authority and partners in response to a cyber incident,\u201d an NCSC spokesperson said.\nThe NCSC spokesperson told Al Jazeera that \u00a3200m ($259m) had been committed to improving cyber defences under the government\u2019s National Cyber Action Plan.\nThe Irish budget airline Ryanair said on Friday that a data breach of a third-party payment service provider had affected about half a million customers.\nWhitbread, owner of the Premier Inn hotel chain, was \u201cinvestigating an online security incident involving unauthorised access to guest booking information\u201d, a spokesperson told AFP on Saturday.",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-12-10T07:57:57Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzQ=",
-    "url": "https://www.businessinsider.com/stanford-computer-science-ai-coding-software-engineers-2026-12",
-    "title": "I went to a Stanford computer science class. The big question was what's left for humans to do.",
-    "summary": "That was the question Mihail Eric posed to a group of computer science students at Stanford University on a rainy Thursday evening in December.\nIn the workplace, engineers could design these systems so that AI agents spot and fix such problems themselves, Lloyd explained.\nHowever, he's still hiring engineers and would happily recruit Stanford computer science graduates.\nIsaac KanAfter class, I chatted with Isaac Kan, a teaching assistant who took the course last year and is pursuing a master's degree in computer science at Stanford.\n\"I got into computer science out of a genuine interest in the practice, and because of that,\" he told me.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-11T10:01:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzU=",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "summary": "Is a senior reporter with more than nine years of experience covering technology and video games.\nApple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.\nAs part of the update, \u201cSupported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\u201d Apple says.\nApple also added a dedicated home screen Siri icon as another way to jump into a conversation with its AI chatbot.\nThe new update additionally includes a new Soundscapes app that \u201cplays soothing ambient sounds and visuals to help you focus or relax.\u201d",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T21:59:56Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MzY=",
-    "url": "https://www.businessinsider.com/jeremy-fudge-bal-ceo-lawyers-ai-the-bear-2026-12",
-    "title": "A law firm boss sees the future of lawyering in an episode of 'The Bear'",
-    "summary": "Jeremy Fudge, chief executive at BAL, one of the country's largest immigration law firms, has some ideas about how lawyers should spend the hours they get back.\nFudge sees in that episode a glimpse of the future of lawyering.\nHis thinking is that the less time lawyers spend pushing paper, the more time they'll have to invest in how they serve clients.\nToday, immigration lawyers might spend much of their day navigating a thicket of government forms and regulations.\nAnd in immigration law, where Washington's whims can alter the practice overnight, those moments can be especially scarce.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-11T10:39:01Z",
-    "source": "Business Insider"
+    "publishedAt": "2026-12-12T18:12:54Z",
+    "source": "Al Jazeera English"
   },
   {
     "id": "Mzg=",
-    "url": "https://www.yankodesign.com/2026/12/10/huawei-freebuds-7-review-light-on-the-ears-clear-on-calls/",
-    "title": "Huawei FreeBuds 7 Review: Light on the Ears, Clear on Calls",
-    "summary": "But they offer plenty to like, from their lightweight fit and great sound to their impressive battery life.\nEach stem features the Huawei Sound logo, Huawei branding, and a metallic ring, adding a polished touch to the simpler shape.\nThey cost more than the AirPods 5 with the USB-C charging case and about the same as the Galaxy Buds4.\nVerdictThe Huawei FreeBuds 7 are an appealing choice if you want ANC without the sealed-in feeling of in-ear earbuds.\nThey sound great, with balanced tonality and good separation, while the Bass Enhanced setting adds welcome weight to bass-heavy tracks.",
+    "url": "https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/",
+    "title": "Where does P-256 live in a passport?",
+    "summary": "In Where else does P-256 live?, I counted passport signing roots from a third-party registry.\nPassport issuers with a 256-bit signing root Fifteen issuers have a CSCA key on NIST P-256 or Brainpool P256r1 on the lists.\nPassport signing root keys by issuer 601 distinct CSCA public keys across 141 issuer codes, grouped by key type.\nALL 601 SIGNING ROOT KEYS, BY ISSUER NIST P-256 Brainpool P256r1 Other elliptic curves RSA Highlighted rows have a 256-bit key.\nReplacing a passport root A new root takes over signing in 2029 through a link certificate.",
     "category": "technology",
     "bias": "lean right",
-    "publishedAt": "2026-12-10T14:30:18Z",
-    "source": "Yanko Design"
+    "publishedAt": "2026-12-13T02:51:43Z",
+    "source": "Unmitigatedrisk.com"
   },
   {
-    "id": "NDg=",
-    "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-    "title": "The FCC has failed to whack DJI\u2019s latest mole",
-    "summary": "Here is what Xtra\u2019s US website looks like right now:Image: Xtra TechSure seems like it\u2019s marketing the Muse 2 Pro to me!\nAnd the Muse 2 Pro does not currently have a valid FCC authorization.\nThat\u2019s before you read through Xtracamera\u2019s FAQ and see that it claims to be a company called Big Beautiful Bill.\nAmazon also got in on the action: There were two \u201csponsored\u201d listings, and many unsponsored ones, for the Xtra Muse 2 Pro on Amazon yesterday.\nThe FCC, Xtra, and DJI didn\u2019t respond to requests for comment.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-10T20:02:11Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "NTM=",
-    "url": "https://news.ycombinator.com/item?id=50856923",
-    "title": "Dark Mode for HN (Request)",
-    "summary": "Can we have the dark mode for the HN",
+    "id": "NDU=",
+    "url": "https://news.ycombinator.com/item?id=50880426",
+    "title": "Ask HN: What are you working on? (December 2026)",
+    "summary": "What are you working on?\nWhat have you been curious about lately?",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-11T18:20:53Z",
+    "publishedAt": "2026-12-13T19:58:37Z",
     "source": "Hacker News"
-  },
-  {
-    "id": "NjA=",
-    "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
-    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-    "summary": "Fortunately Zveare is what's sometimes called an \"ethical hacker\" (although he wasn't always, he also has a conviction for hacking into Electronic Arts in 2016).\nWhile the research took Zveare some time, he claims he did not need the might of AI to help him.\nHe conceded that using AI would have made the process faster.\nBut in this case as well as others we have seen recently, AI firepower was not required.\nAs Rik Ferguson, VP from the cyber security firm Rapid7 puts it: \"Hiding the button that allows an immigration official to approve a visa is not the same as preventing someone from approving a visa.\"",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-11T16:21:44Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "NjQ=",
-    "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
-    "title": "Sneaking a warrantless wiretapping extension into Congress failed \u2014 for now",
-    "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch effort to reauthorize Section 702 of the Foreign Intelligence Surveillance Act (FISA) before the holiday recess.\nBut the fight for FISA isn\u2019t over yet \u2014 the House Rules Committee will reportedly revisit the Section 702 reauthorization next week.\nSection 702 of FISA, which allows for warrantless wiretapping of foreign targets outside the US, was one of several provisions tacked onto the 4,110-page NDAA, an omnibus defense spending act.\nSen. Mike Lee (R-UT), who is usually aligned with Trump, is among the Senate Republicans who support Section 702 reforms.\nIn a Fox News interview ahead of the vote, Sen. Dave McCormick (R-PA) said 60 percent of Trump\u2019s daily briefing is derived from information obtained through Section 702.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-11T17:23:51Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "Njk=",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
-    "summary": "The exact sweep awaits thresholds and designations, but ordinary Chinese models used for lawful work can qualify.\nA geographic restriction on Chinese models reaches into a large community of everyday users and independent developers.\nOn February 12, 2026, Anthropic announced a $20 million contribution to the organization.\nThe commercial stakes become clearer when Chinese models\u2019 place in the ecosystem is considered.\nThat includes any submissions from Anthropic, Public First Action and other interested organizations.",
-    "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-12-11T12:28:05Z",
-    "source": "Substack.com"
-  },
-  {
-    "id": "NzA=",
-    "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
-    "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
-    "summary": "Nvidia (NVDA) CEO Jensen Huang laid out the company's sweeping new export controls meant to prevent its chips from being smuggled to China, something he says has \"regrettably\" been confirmed by recent reporting.\nHuang who testified before the House Intelligence Committee Thursday, said in his opening statement that he takes responsibility for his affair with Alice Huang, a former executive at Megaspeed and suspected Chinese spy, as well as failing to protect his personal devices while overseas.\nJensen Huang says that he has elevated the company's chief security officer to an executive role and is implementing \"security best practices across the entire\" organization.\nNvidia CEO Jensen Huang arrives for a closed House Intelligence Committee hearing in Washington, D.C., December 10, 2026.\n\"These measures build on the steps we have already announced: a compliance and national security committee of the board, a chief compliance officer, and a global intelligence and national security team.\"",
-    "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-12-10T18:55:06Z",
-    "source": "Yahoo Entertainment"
   }
 ]
