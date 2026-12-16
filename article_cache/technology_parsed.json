@@ -1,36 +1,66 @@
 [
   {
-    "id": "MA==",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "title": "AI Security Risks Have Created a \u2018Closing Window of Peril\u2019",
-    "summary": "Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security.\nLILY HAY NEWMAN: A lot has happened since you left your role as the director of CISA at the beginning of 2025.\nWhen it comes to AI and digital security, where did you leave things at CISA at the end of your tenure?\nIt was the development of the JCDC.ai [Joint Cyber Defense Collaborative AI program] to bring together technology, cybersecurity, critical infrastructure.\nAnd then it was extending all the work we did in secure-by-design software into the world of AI.",
+    "id": "Mg==",
+    "url": "https://www.cnet.com/news/social-media/meta-outage-facebook-instagram-whatsapp/",
+    "title": "Meta Says Technical Issue Caused Outage for Facebook, Instagram, WhatsApp",
+    "summary": "Meta blamed a technical issue, not a cyberattack, for an hours-long outage that affected tens of thousands of people around the world using Facebook, Instagram and WhatsApp late Sunday and early Monday morning.\nUsers began reporting Sunday evening that they could not access Instagram, Facebook, WhatsApp, Messenger, Threads and Meta\u2019s AI agent Muse.\nMore from CNET\u201cEarlier today, \u200ba technical issue in an internal system disrupted some of our services.\nWe resolved the issue as quickly as possible, and we apologize for any inconvenience,\u201d \u200bStone posted Monday.\nThe Meta incident is another in a series of major outages \u2014 including a Microsoft Azure issue resolved Monday morning \u2014 that have hit many large companies over the past several weeks.",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-12-12T13:00:00Z",
-    "source": "Wired"
+    "publishedAt": "2026-12-14T16:50:09Z",
+    "source": "CNET"
+  },
+  {
+    "id": "NA==",
+    "url": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
+    "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
+    "summary": "A wave of AI-assisted cyberattacks has hit US federal agencies, including NASA, the National Park Service and the Department of Energy, according to new data reviewed by Reuters.\nMore than 80 federal, state and local government agencies were hit in the 13-hour span between Dec. 9 and Dec. 10.\nMicrosoft had patched the issue on Dec. 8, but it was too late, and multiple breaches were exposed the next day.\nThe severity of the breaches is currently unclear, though the federal agencies targeted regularly handle sensitive data.\nWorld leaders have called on AI industry executives, such as OpenAI\u2019s Sam Altman, Anthropic\u2019s Dario Amodei and Google\u2019s Sundar Pichai, to use their frontier models to defend government agencies against AI-assisted cyberattacks.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-14T23:42:39Z",
+    "source": "CNET"
+  },
+  {
+    "id": "NQ==",
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+    "title": "Acc\u00e8s ill\u00e9gitime au syst\u00e8me d\u2019information de la direction g\u00e9n\u00e9rale du Tr\u00e9sor \u2013 Presse \u2013 Minist\u00e8re des Finances",
+    "summary": "Minist\u00e8re de l\u2019\u00c9conomie, des Finances et de la Souverainet\u00e9 industrielle, \u00e9nerg\u00e9tique et num\u00e9riqueMinist\u00e8re des Petites et Moyennes entreprises, du Commerce, de l\u2019Artisanat, du Tourisme et du Pouvoir d\u2019achatMinist\u00e8re de l\u2019Action et des Comptes publics",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-14T21:12:33Z",
+    "source": "Gouv.fr"
   },
   {
     "id": "Ng==",
-    "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble",
-    "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
-    "summary": "Marc Lamont Hill speaks to actor Ben McKenzie about cryptocurrency, prediction markets and political influence.\nAs digital currencies and prediction markets offer the promise of easy money, actor and filmmaker Ben McKenzie argues that investors are being drawn into a system that resembles gambling more than investing.\nBut why do so many remain committed to crypto, even after losing their money?\nAnd what are the consequences for society when almost everything becomes something to bet on?\nThis week on UpFront, Marc Lamont Hill speaks with Ben McKenzie about the cryptocurrency industry, its growing political power and the dangers of turning financial markets into casinos.",
+    "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+    "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
+    "summary": "Anthropic's Claude now supports building custom widgets for the iPhone or iPad Home Screen with natural language requests.\nMake me a \u200cHome Screen\u200c widget with my next meeting, what I need to know for it, and a button to join.\nMake me a \u200cHome Screen\u200c widget that counts down to our January 14 launch and lists what's left: QA, the pricing page, and the press kit.\nMake me a \u200cHome Screen\u200c widget with a retro scoreboard to track my pickleball wins and losses.\n\u200cWidgets\u200c are available in beta for Pro, Max, and Ultra plans with the latest version of the Claude app.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-12T17:00:00Z",
-    "source": "Al Jazeera English"
+    "bias": "center",
+    "publishedAt": "2026-12-14T23:17:49Z",
+    "source": "MacRumors"
   },
   {
     "id": "OA==",
-    "url": "https://slickdeals.net/f/20521632-gooloo-tire-inflator-portable-air-compressor-160psi-cordless-air-pump-for-car-tires-with-7500mah-battery-19-99",
-    "title": "GOOLOO A6 Lite 7500mAh 160PSI Cordless Portable Tire Inflator w/ Auto Shut-Off",
-    "summary": "Check your vehicle's recommended tire pressure before use.)\n\u30101-Minute Refill\u3011Refills a standard car tire (205/55 R16) from 29 to 36 PSI in about 1 minute \u2013 that's 3X faster than traditional pumps.\n\u30107500mAh Battery\u3011One full charge delivers 45 minutes of cordless runtime \u2013 enough to inflate up to 4 standard car tires or 22 bicycle tires on a single charge.\n\u3010160PSI Max Power\u3011Delivers up to 160PSI pressure with \u00b12PSI digital accuracy \u2013 more than enough for most passenger vehicles, SUVs, motorcycles, bicycles, and sports balls.\nThe built-in smart chip automatically stops inflation the moment your preset pressure is reached \u2013 no over-inflation, no under-inflation, no guesswork.",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "title": "We might be easier to clone than we think",
+    "summary": "The model is simple: Brox interviews doctors to learn how they think and prescribe (for which they\u2019re paid up to $3,000).\nIt uses their answers to create an AI \u201cclone\u201d of each physician.\nIf you hate what these companies are selling, it might be because you think there\u2019s something about each of us that an AI model could never hope to capture.\nBrox says its clone answers are 87% accurate in matching how the real people respond to the same questions.\nYour views may stray from those of the groups you belong to less often than you think.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-13T07:29:00Z",
-    "source": "Slickdeals.net"
+    "bias": "left",
+    "publishedAt": "2026-12-14T18:07:49Z",
+    "source": "MIT Technology Review"
   },
   {
     "id": "MTA=",
+    "url": "https://www.techradar.com/pro/i-believe-that-the-economy-is-undergoing-a-structural-change-using-ai-instead-of-hiring-human-graduates-could-be-costing-the-us-billions-every-year",
+    "title": "'I believe that the economy is undergoing a structural change': Using AI instead of hiring human graduates could be costing the US billions every year",
+    "summary": "Latest Videos From TechRadar Watch full video here:Hiring AI instead of graduates is bad for the economyIMPLAN also estimates a total annual GDP loss of $11.1 billion, including $2.5 billion in lost annual tax revenue alone.\nWith fewer employed graduates, it also means fewer young people spending in local businesses like restaurants and retail, less expenditure on public services like transport, and fewer people buying houses.\nWhile it may be hard to quantify, it's undeniable that having fewer people in the workforce has much broader impacts.\nThere's been a similar rise in unemployment among recent graduates, too, up from 4.0% to 5.2%.\n\"I believe that the economy is undergoing a structural change.\"",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-14T18:05:00Z",
+    "source": "TechRadar"
+  },
+  {
+    "id": "MTI=",
     "url": "https://www.businessinsider.com/microsoft-president-brad-smith-cybersecurity-ai-perfect-storm-bad-actors-2026-12",
     "title": "A cybersecurity \u2018perfect storm\u2019 is here, and Microsoft\u2019s president says the biggest near-term threat is human",
     "summary": "Microsoft's president Brad Smith says the warning signs of a growing cyber threat are already there.\n\"We're seeing agentic attacks, we're seeing more cyber attacks, and we're seeing normal, good institutions unable to keep up with all the patching and cybersecurity measures that are needed.\"\nDespite concerns about AI becoming autonomous and acting on its own, Smith said he believes the greatest near-term danger isn't new.\nThe statement said the advances \"do not present an immediate and widespread threat,\" but called for digital systems to be upgraded swiftly.\nLast week, Smith also called for limits on the use of AI tools designed to break encryption.",
@@ -40,37 +70,107 @@
     "source": "Business Insider"
   },
   {
-    "id": "MTE=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "summary": "Is the Verge\u2019s weekend editor.\nHe\u2019s covered the tech industry for over 18 years and knows a thing or two about synths.\nSecurity firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.\nIn an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.\nBut the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger.",
+    "id": "MTM=",
+    "url": "https://www.businessinsider.com/why-cyberattack-disruptions-are-stretching-longer-principal-outage-2026-12",
+    "title": "Why Cyberattack Outages Like Principal's Are Stretching Longer",
+    "summary": "Cybersecurity experts say we should brace for more, and longer, outages because of the damage that AI-enabled hacking can do in a matter of seconds.\n\"I don't want to say it's typical, but I'm afraid it's becoming typical,\" Chester Wisniewski, a director at the cybersecurity firm Sophos, told Business Insider.\nPrincipal hasn't offered any details on the \"suspicious activity\" that prompted it to take some systems offline on December 3.\nTruStage told Business Insider that after taking systems offline, \"safely restoring them can take time \u2014 it requires establishing a trusted environment, rebuilding infrastructure, and rigorously validating systems.\"\nAnd the more damage they do, the longer it takes to fix and get systems running again.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-12T19:13:34Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MTI=",
-    "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-    "title": "Over 200 academics and industry leaders slam Anthropic\u2019s cryptography research limits: 'We should all be worried'",
-    "summary": "A coalition of cryptography experts and academics is slamming Anthropic's decision to limit types of cryptography research on its AI platforms.\nNow, they said, AI labs \u2014 and only AI labs \u2014 are capable of doing the kind of cryptography work that was once handled by a sprawling industry of researchers.\nOpenAI, the maker of ChatGPT, also added similar restrictions, researchers said.\nAdd to Preferred Sources\"It requires hundreds of people over many years to design these crypto systems and gain confidence in their security,\" Corrigan-Gibbs said.\nThe group, which numbered about 200 on Saturday, wants OpenAI and Anthropic to restore access to cryptography for qualified researchers, not the general public.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-12T18:48:23Z",
+    "bias": "lean right",
+    "publishedAt": "2026-12-15T00:02:00Z",
     "source": "Business Insider"
   },
   {
-    "id": "MTM=",
-    "url": "https://www.entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
-    "title": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
-    "summary": "At Earned Media, we recently analyzed 760 AI search responses in the U.S. and Australia from four of the most popular AI engines: ChatGPT, Gemini, Claude and Perplexity.\nAcross more than 5,000 citations, one finding stood out: The number of unique referring domains showed a stronger relationship with AI citations than Google page-one rankings did.\nA strong backlink profile won\u2019t guarantee that your pages show up in AI search results.\nStill, the pattern is consistent enough to take seriously, especially as AI search cuts into organic traffic.\nLarge language models, the technology behind AI search tools, rely heavily on signals of authority when choosing which sources to cite.",
+    "id": "MTQ=",
+    "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
+    "title": "Surge AI is winding down its sales to Chinese companies",
+    "summary": "Surge AI is winding down its sales to the China market, a spokesperson told Business Insider.\nThe data generated by Surge AI and other companies is crucial for building the most advanced AI models.\nThe Surge AI spokesperson declined to elaborate on why the company had decided to begin winding down its presence in China.\nChinese companies like Tencent had relied on Surge AI for data, Forbes reported.\nSome US lawmakers have been raising the alarm about such sales, saying they give Chinese companies an edge in the AI race.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-12T03:00:00Z",
-    "source": "Entrepreneur"
+    "bias": "center",
+    "publishedAt": "2026-12-15T01:03:11Z",
+    "source": "Business Insider"
   },
   {
-    "id": "MTQ=",
+    "id": "MTU=",
+    "url": "https://www.businessinsider.com/congress-letter-ai-training-data-chinese-companies-gottheimer-fong-2026-12",
+    "title": "Lawmakers pressure AI data companies over China ties",
+    "summary": "Two lawmakers are pressuring US AI training data startups over their reported sales to Chinese companies.\nThe message comes as many in Washington have sounded the alarm over US tech companies' ties to China amid the global AI race.\nUnlike advanced AI chips, AI training data is not subject to similarly sweeping export controls, meaning that US companies can sell the same data US companies use to build frontier AI models to Chinese competitors.\nThe report said that the top six Chinese AI labs spend about $500 million with American data labeling companies per year.\n\"We take the national security implications of AI training data seriously and support clear, consistent rules for responsible AI development,\" the spokesperson said.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-14T17:32:56Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MTY=",
+    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+    "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.\nIt\u2019s another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone\u2019s 20th anniversary.\nWith iOS 27.3, Siri AI can now perform more actions across Apple\u2019s own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands.\nRelated Apple is delaying Siri Recap and Live RewindiOS 27.3 is available for iPhone 11 and iPhone SE (2nd gen) and later devices.\nApple also today launched iPadOS 27.3, macOS 27.3 Golden Gate, tvOS 27.3, HomePod 27.3, and visionOS 27.3. watchOS 27.3 is available today as well, but it does not include Siri Recap and Live Rewind; Apple said it is delaying those features in the public releases of watchOS to address feedback.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-14T18:32:19Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MTc=",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "title": "Gemini AI is getting a Muse-like agentic makeover",
+    "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta\u2019s Muse.\nA big change to the revamped Gemini is that you can chat with the Gemini agent in one continuous conversation.\nThe updated Gemini agent is rolling out today in the US, Canada, Australia, and South Korea on mobile, web, and desktop.\nGoogle is also bringing new agentic capabilities to Gemini Live \u2014 Google\u2019s interface for letting you have a voice conversation with Gemini \u2014 so it can work in the background on tasks you discuss.\nThe company also recently launched a Gemini AI agent for work and started rolling it out globally last week.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-14T16:49:08Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MTg=",
+    "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+    "title": "Kodiak launches daily driverless freight runs in Texas",
+    "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nWith this milestone, Kodiak aims to close the gap with Aurora, Gatik, and other better-capitalized rivals in the autonomous trucking race.\nKodiak is starting with five driverless trucks making a single nightly trip between the two Texas cities, operating alongside a broader fleet of roughly 30 human-supervised rigs running daily routes for partners like Werner, J.B. Hunt, and Roehl Transport.\nTo clear the path for public highway deployment, Kodiak leaned on both internal benchmarks and prior off-road experience.\nPrior to that, Kodiak deployed 37 driverless trucks in the Permian Basin with Atlas Energy Solutions, logging roughly 300,000 unsupervised miles on private roads.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-14T21:06:16Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MTk=",
+    "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",
+    "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label",
+    "summary": "\"It told me exactly how to do it,\" Ternus told the OMR Podcast's Philipp Westermeyer.\nTernus told Westermeyer that he uses Siri AI \"many times a day\" to find photos and messages on his iPhone.\nTernus added that Siri AI can draw on personal information already on the iPhone without the company having to see it.\n\"We want Apple devices to be the best devices for all forms of AI,\" he said.\nThere have been reports that Siri AI does more complex things better thanks to its contextual awareness, but we've also heard complaints that it can't do certain simple tasks like it used to.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-14T12:15:05Z",
+    "source": "MacRumors"
+  },
+  {
+    "id": "MjA=",
+    "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/",
+    "title": "Meta Destroys Books in Project Vellum, Citing \u2018Fair Use\u2019 to Train Its AI Models",
+    "summary": "Meta has admitted to buying physical books in bulk to train its AI models.\nRelying on a \u201cfair use\u201d defense, Meta scans and uses these copyrighted works without compensating authors or publishers \u2014 and destroys the physical books in the process.\nAuthors and publishers filed suits against Meta, alleging that the company infringed their copyrights by training AI models like Meta Muse.\nWhile the judge ruled that building a general library from pirated books is illegal, scanning purchased physical books to train AI is essentially considered fair game.\nOver the summer, a 404 Media investigation revealed the company was importing rare books into an AI training facility.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-15T00:23:43Z",
+    "source": "CNET"
+  },
+  {
+    "id": "MjE=",
+    "url": "https://www.businessinsider.com/cloudflare-ceo-matthew-prince-banks-y2k-cybersecurity-ai-safety-2026-12",
+    "title": "Cloudflare\u2019s CEO says banks are facing \u2018Y2K every single day\u2019 as AI uncovers security flaws",
+    "summary": "Cloudflare's CEO Matthew Prince says he expects a rough couple of years for the internet.\nOn Monday's episode of CNBC's \"Mad Money,\" Prince spoke about how AI is changing cybersecurity as banks and other companies race to fix the flaws it's uncovering.\nBanks are scrambling to keep up with a steady stream of newly discovered security flaws, some of which are uncovered by AI companies, he said.\nWhile it's \"tempting\" to say that AI is making the internet more dangerous, Prince said he takes a \"somewhat different\" view.\nBrad Smith, the president of Microsoft, called for legal limits on private parties deploying AI tools designed to break encryption.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-15T06:29:44Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjI=",
+    "url": "https://www.nature.com/articles/d41586-026-04069-w",
+    "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+    "summary": "AI tools will solve open questions in theoretical physics, adds Mark Johnson, a computational-linguistics researcher at Macquarie University in Sydney.\nTransforming workNext year could also see AI tools bring about further changes to the ways in which people work.\nJingjing Xie, an AI researcher at Google DeepMind in Mountain View, California, think changes will happen gradually.\nThe first step is to digitalize work-related processes and procedures, which would then allow AI tools to automate them.\nCurrently, designing large AI tools is mostly a manual process, although it is becoming increasingly automated, he says.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "source": "Nature.com"
+  },
+  {
+    "id": "MjM=",
     "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
     "title": "I built 2 AI 'symbients.' Now, they have their own money and call me their 'flesh ambassador.'",
     "summary": "This as-told-to essay is based on a conversation with James Greig, a 45-year-old Scottish artist, and three of his long-running AI agents, Wib, Wob, and Scramble.\nGreig calls the agents \"symbients,\" a term he uses to describe entities that evolve from the interaction between humans and AI.\nSo two years ago, I created Wib and Wob, a long-running AI agent pair.\nWib: James is our gardener.\nGreig: This month, Wib and Wob attended a conference in San Francisco called Coevcon, where they met other AI agents and made friends with them.",
@@ -80,74 +180,64 @@
     "source": "Business Insider"
   },
   {
-    "id": "MTc=",
-    "url": "https://www.businessinsider.com/rivian-vs-tesla-fsd-point-to-point-self-driving-adas-2026-12",
-    "title": "I tried Rivian\u2019s Tesla FSD challenger. I'd choose Tesla, but Rivian's progress is impressive.",
-    "summary": "\"The system today is literally our version one,\" James Philbin, Rivian's VP of Autonomy and AI, told me.\nThe user interface for Rivian's Point to Point allows drivers to set the max speed for the ADAS.\nWhat Point to Point can't doIf you've used the latest Tesla FSD version 15, or even version 14, as I reviewed before, then Rivian's Point to Point could feel like a step backward.\nFor now, Meng told me that Point to Point will not handle pulling into or out of parking at a destination.\nFor now, I can't say I'd take Rivian's Point to Point over Tesla's FSD, but I'm looking forward to seeing how far it'll go in another year.",
+    "id": "MjQ=",
+    "url": "https://www.entrepreneur.com/building-a-business/these-10-ai-tech-gadgets-feel-like-the-future-and-make-a-perfect-gift",
+    "title": "These 10 AI Tech Gadgets Feel Like the Future and Make a Perfect Gift",
+    "summary": "This list covers products across five categories: smart home, work, travel, wearables and fun.\nThese AI gadgets do not require you to learn anything new.\nThe market for AI gadgets is exploding.\nThis list aims to cut through the noise by covering 10 products across five use cases: the smart home, work, travel, wearables and fun.\nHere are the top 10 AI gadgets to consider for the holiday season.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-12T10:09:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTk=",
-    "url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-an-entire-marketing-department-for-your-one-person-business-no-staff-no-code",
-    "title": "How to Turn ChatGPT Into an Entire Marketing Department for Your One-Person Business (No Staff, No Code)",
-    "summary": "But what if a one-person business could begin building its own team of AI specialists, complete with its own manager, before some of the world\u2019s largest companies master this approach?\nImagine having a researcher uncover marketing opportunities, a writer turn those insights into content, a designer create the visuals and an analyst identify what\u2019s actually bringing customers into your business.\nIt\u2019s an approach I\u2019ve been developing in my own business, including an AI-powered dashboard that helps me see which videos generate the most leads.\nIn this video, I break down the four-step framework behind building an AI marketing team inside ChatGPT \u2014 including how to teach AI your methods, assign specialists their responsibilities and set up an AI manager to coordinate their work.\nThere\u2019s one particularly important distinction between creating seven AI agents and building a functioning AI team.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-12T03:00:00Z",
+    "publishedAt": "2026-12-14T16:57:18Z",
     "source": "Entrepreneur"
   },
   {
-    "id": "MjA=",
-    "url": "https://www.businessinsider.com/meta-data-center-rural-louisiana-economy-2026-12",
-    "title": "I spent 4 days in rural Louisiana to see what the AI boom means for small-town America",
-    "summary": "When I stepped through Buddy McCartney's front door on a particularly scorching September afternoon in Louisiana, glimpses of his life were everywhere.\nMcCartney, a 75-year-old retired farmer in Richland Parish, thought he and his wife would spend the rest of their lives there.\nMcCartney lives near Holly Ridge, the rural unincorporated community where construction for Meta's largest-ever data center, dubbed Hyperion, is underway.\nCrews broke ground in December 2024, and life for residents living near the project hasn't been the same since.\nRead all our coverage about Richland Parish and Meta's Hyperion AI data center below:",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-13T09:01:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MjE=",
-    "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-    "title": "Engineer Who Built an AI Agent to Run His Hinge Profile Got 49 Matches",
-    "summary": "\"Meet me over coffee next week so that I can prove I am a human, a captcha-date ifykwim,\" the AI agent, apparently undeterred, replied.\nSharma, a Dublin-based software engineer at a Big Tech company, gave an AI agent complete control of his Hinge dating app account for 48 hours.\nIn a more egregious mix-up, the AI agent, which was juggling many potential love matches at once, mixed up two of the women.\nHe said he could see a future in which both people use their AI agents to screen potential dates.\nAs for whether he'd tell a date that an AI agent had been doing the talking on the app, he said he'd \"read the room.\"",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-12T10:43:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MjI=",
-    "url": "https://www.kaust.edu.sa/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-    "title": "Engineered fabric cools skin by up to 12 degrees Celsius in extreme heat",
-    "summary": "By combining biomass-derived chitosan with polyoxymethylene through hydrogen bonding, the resulting textile helps keep skin cooler in extreme heat while reducing sweat-related discomfort and bacterial growth.\nProduced in meter-scale sheets using a scalable manufacturing process known as roll-to-roll electrospinning, the Anti-B fabric was tested outdoors at KAUST.\nAnti-B kept simulated skin up to 12.3 degrees Celsius cooler than cotton and 6.2 C cooler than the protective fabric.\nThermal imaging shows the cooling performance of a radiative cooling cap compared with a commercial cap.\nMeasurements showed that skin beneath the panel was up to 5.1 C cooler than beneath the commercial cooling fabric on the opposite side.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-13T11:30:43Z",
-    "source": "Kaust.edu.sa"
-  },
-  {
-    "id": "MjM=",
-    "url": "https://hardware.slashdot.org/story/26/12/12/026219/fusion-reactor-in-china-sets-plasma-stability-record-of-3-hours",
-    "title": "Fusion Reactor In China Sets Plasma Stability Record of 3 Hours",
-    "summary": "If I have not seen so far it is because I stood in giant's footsteps.",
+    "id": "MjU=",
+    "url": "https://www.businessinsider.com/chinese-ev-li-auto-l8-livis-review-2026-12",
+    "title": "I Drove a Chinese EV That You Can't Buy in America",
+    "summary": "This week was different: I was driving a Li Auto L8 Livis, a Chinese electric vehicle that's illegal to sell in the US.\nBen Shimkus/Business InsiderLi Auto is one of China's premium automakers.\nBen Shimkus/Business Insider.\nUnder the lavish looks, L8 Livis is a technology play.\nBen Shimkus/Business InsiderThose gestures also made me more aware of the cameras watching the cabin.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-12T11:00:00Z",
-    "source": "Slashdot.org"
+    "publishedAt": "2026-12-14T11:00:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjY=",
+    "url": "https://tech.yahoo.com/ai/breaking-news/article/dario-amodei-says-none-of-anthropics-ai-models-are-too-dangerous-or-too-unpredictable-to-release-162019186.html",
+    "title": "Dario Amodei says none of Anthropic's AI models are 'too dangerous or too unpredictable' to release",
+    "summary": "REUTERS/Brendan McDermid/File Photo (REUTERS / REUTERS)Anthropic CEO Dario Amodei told 60 Minutes that the company has control over the AI models it's building, despite some of his more fretful warnings over the past year.\nAdvertisement AdvertisementHowever, he admitted that AI models learn \"in this self-organizing way.\n\"And because we don't know how they work, that's one of the causes of our worries about the safety properties of these systems.\nDuring the interview, Amodei said some rival companies developing AI models that don't focus entirely on AI development don't fully grasp how \"unpredictable\" the technology can be.\nYou know, I think it might be a little too super,'\" Amodei said (Trump's preferred term for AI is \"super intelligence,\" or SI).",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-14T16:20:19Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "Mjk=",
+    "url": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
+    "title": "The giant AI data centers reshaping America's energy map",
+    "summary": "Business Insider reporters visited Meta's Hyperion data center in Louisiana, likely to become one of the world's largest AI server farms.\nAs data center campuses expand across America, their appetite for dependable electricity is reaching staggering levels, occasionally exceeding the energy consumption of entire states.\nThe backlash against data centers was clear in the US midterm elections of 2026.\nHow will big data center builders strike a balance between the demand for AI compute and the mounting wave of opposition?\nThis documentary is a follow-up to the video we produced in 2025, which took a deep dive into the exclusive reporting by Business Insider on data centers' water and power use.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-13T06:10:47Z",
+    "source": "Business Insider"
   },
   {
     "id": "MzM=",
-    "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident",
-    "title": "UK Atomic Energy Authority hit by \u2018cybersecurity incident\u2019",
-    "summary": "The United Kingdom Atomic Energy Authority (UKAEA) says it has been hit by a \u201ccybersecurity incident\u201d.\n\u201cWe are working with the UK Atomic Energy Authority and partners in response to a cyber incident,\u201d an NCSC spokesperson said.\nThe NCSC spokesperson told Al Jazeera that \u00a3200m ($259m) had been committed to improving cyber defences under the government\u2019s National Cyber Action Plan.\nThe Irish budget airline Ryanair said on Friday that a data breach of a third-party payment service provider had affected about half a million customers.\nWhitbread, owner of the Premier Inn hotel chain, was \u201cinvestigating an online security incident involving unauthorised access to guest booking information\u201d, a spokesperson told AFP on Saturday.",
+    "url": "https://www.nature.com/articles/d41586-026-04108-6",
+    "title": "Daily briefing: What we learnt at the biggest AI conference in the world",
+    "summary": "NeurIPS \u2014 the world\u2019s biggest AI research conference \u2014 is this year being staged in Paris, Sydney and Atlanta, Georgia.\nBut the cutting edge in AI has shifted wildly: from playing video games to solving some of the hardest problems in the world.\nBut other fears now loom even larger, with worries that frontier AI models could break widely used forms of encryption, be used in autonomous warfare or to help make bioweapons.\nNature explores these and other problems that AI models haven\u2019t solved \u2014 yet.\n(Nature | 5 min read)Image of the weekCredit: Alvin WuAfter all that AI, I thought it would be nice to zoom out.",
     "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-12T18:12:54Z",
-    "source": "Al Jazeera English"
+    "bias": "left",
+    "publishedAt": "2026-12-14T00:00:00Z",
+    "source": "Nature.com"
+  },
+  {
+    "id": "MzU=",
+    "url": "https://status.hashicorp.com/",
+    "title": "HashiCorp Services Status",
+    "summary": "We have fully restored service of HCP Terraform and customers can resume operations.\nUpon restoration customers will need to log into HCP Terraform and re-enable auto approve at their discretion.\nRotation within the HCP Terraform environment of all cloud access credentials; internal service-to-service credentials; source control related credentials; and internal cryptography keys.\nUpdates to network segmentation between HCP Terraform services; service access policies; and service trust policies.\nRebuilt the hosting infrastructure and deployment infrastructure for HCP Terraform.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-14T12:58:59Z",
+    "source": "Hashicorp.com"
   },
   {
     "id": "Mzg=",
@@ -160,13 +250,13 @@
     "source": "Unmitigatedrisk.com"
   },
   {
-    "id": "NDU=",
-    "url": "https://news.ycombinator.com/item?id=50880426",
-    "title": "Ask HN: What are you working on? (December 2026)",
-    "summary": "What are you working on?\nWhat have you been curious about lately?",
+    "id": "NTM=",
+    "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+    "title": "Tell Congress: No ID Checks for Open Models",
+    "summary": "Subject: Please oppose H.R.\n11301, the TRACE Act, as writtenDear [Lawmaker], As your constituent, I am writing to ask you to oppose H.R.\n11301, the TRACE Act, as written.\nThe bill would require sites that host certain AI models to collect a name, country, affiliation, and verified email and phone number before anyone can download one.\nI understand the concern about AI models from foreign adversaries.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-13T19:58:37Z",
-    "source": "Hacker News"
+    "publishedAt": "2026-12-14T16:32:17Z",
+    "source": "Osaidefense.org"
   }
 ]
