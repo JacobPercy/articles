@@ -10,7 +10,17 @@
     "source": "BBC News"
   },
   {
-    "id": "Mw==",
+    "id": "NQ==",
+    "url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html",
+    "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu.",
+    "summary": "President Trump and Chinese President Xi Jinping are set to sit down Tuesday evening for a dinner high on pageantry while sidestepping growing tensions between the world's two largest economies.\nA trade truce between the US and China is set to expire on Jan. 10, potentially reigniting tensions, even if a short-term extension is announced in the weeks ahead.\nTrump has unveiled plans for new tariffs that could raise rates on China by 20% to address excess manufacturing capacity that can flood markets with cheap surplus exports.\nThose duties are set to be finalized in the early months of next year.\nChina has its own leverage, controlling much of the world's supply of rare earth minerals that are key building blocks for the global economy.",
+    "category": "international",
+    "bias": "center",
+    "publishedAt": "2026-12-15T16:11:44Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "Ng==",
     "url": "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
     "title": "Xi calls out 'protectionism' while seated next to Trump as US-China tensions surface at G20",
     "summary": "Tensions between the US and China were hard to miss on Monday as the G20 leaders summit kicked off in Florida.\nIn his opening remarks, Chinese President Xi Jinping said \"unfettered trade is critical to the metabolism of a healthy global economy\" as President Trump sat inches away.\nHe offered little immediate reaction to Xi's remarks and thanked the Chinese president afterward.\nPresident Donald Trump sits next to Chinese President Xi Jinping in a plenary session during the G20 Summit at Trump National Doral Miami on Monday.\nTrump suggested to reporters late last week that an extension of the trade truce was likely.",
@@ -20,7 +30,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "Nw==",
+    "id": "MTM=",
     "url": "https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html",
     "title": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light",
     "summary": "The Vietnam deal will draw extra scrutiny after it was negotiated at the same time President Trump's company was negotiating a new Trump Tower in Hanoi.\nThe plans had included a new 20% tariff on Vietnam and new 17% duties on India.\nTrump touted the deal as \"long in the making\" and said Vietnam will eliminate tariffs on almost all US exports and remove other trade barriers.\nVietnam has also agreed to new purchases as part of the deal, Trump said, including 20 Boeing 777s and new defense equipment, as well as additional agricultural products.\nThe Vietnamese president said the deal would allow his country to achieve massive economic growth.",
@@ -30,17 +40,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "OQ==",
-    "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo",
-    "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-    "summary": "According to Carney, tariffs would be reduced or eliminated on 95% of the goods and services traded between the two countries.\n\"India also believes that the world today needs not new blocs, but new partnerships - partnerships that strengthen the strategic autonomy of nations,\" Modi said.\nBut under Carney, relations between Ottawa and Delhi now appear to be thawing, with Canadian officials describing India as a \"trusted partner\".\nOn Saturday, the prime minister's office said that in 2025, India was Canada's seventh-largest goods and services trading partner.\nCarney also spoke at the conference about India's booming population and economy, saying it was experiencing a transformation.",
-    "category": "international",
-    "bias": "left",
-    "publishedAt": "2026-12-13T03:36:30Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "Mjg=",
+    "id": "MzM=",
     "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
     "title": "Antonio Guterres laments global conflict in United Nations farewell speech",
     "summary": "Outgoing United Nations Secretary General Ant\u00f3nio Guterres has said he is leaving with a \"heavy heart\" amid multiplying conflicts, climate chaos, and uncontrolled AI.\nGuterres has not endorsed any candidate for his successor, and the process remains deadlocked.\nThe General Assembly's session of 193 member states on Monday had been called specifically to farewell Guterres.\nThere have been 10 rounds of inconclusive voting at the UN Security Council, and an 11th is planned for Wednesday, as no contender has gone without opposition from at least one Council member.\nThere are hopes that Security Council members might come to agreement on the sidelines of the G20 also on this week in Miami.",
@@ -50,7 +50,7 @@
     "source": "BBC News"
   },
   {
-    "id": "MzI=",
+    "id": "Mzg=",
     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
     "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
     "summary": "Moscow has agreed to observe a ceasefire in its war with Ukraine over Catholic Christmas, the New Year and Orthodox Christmas, the Russian Ministry of Defence has said.\n\"This opportunity for a ceasefire is another example of how much can happen when America wants it,\" Ukraine's President Volodymyr Zelensky said last week.\n\"Unfortunately, we are seeing the supply of interceptors against Russian missiles being slow-walked again \u2013 now not only for Patriots, but also for Nasams,\" Zelensky wrote on Telegram.\nSince Russia launched its full-scale invasion of Ukraine in 2022, several temporary ceasefires have been announced, but few have held without violations being reported from either side.\nBut in last week's annual news conference in Moscow, Putin once again demonstrated his unwillingness to entertain a swift end to the war he unleashed on Ukraine.",
@@ -60,27 +60,57 @@
     "source": "BBC News"
   },
   {
-    "id": "MzQ=",
-    "url": "https://www.nature.com/articles/d41586-026-04039-2",
-    "title": "How the G20 can support disaster resilience",
-    "summary": "They evaluate built and natural systems separately.\nTo enhance national and global security, the G20 needs to establish a common framework for measuring resilience across regions and across natural and built systems.\nMeasure dynamics of changeThe G20 should translate the S20 recommendations into concrete action by establishing requirements for resilience investments that support recovery.\nIt should fund internationally coordinated demonstration projects to evaluate how resilience strategies reduce cascading disruptions and accelerate recovery across interconnected built, natural and social systems.\nResilience should be evaluated across coupled physical, social and ecological systems, rather than just using physical losses, asset economic indicators or static resilience ratings.",
-    "category": "international",
-    "bias": "left",
-    "publishedAt": "2026-12-14T00:00:00Z",
-    "source": "Nature.com"
-  },
-  {
-    "id": "NDM=",
-    "url": "https://www.yahoo.com/news/world/articles/serbias-top-security-officials-meet-094830944.html",
-    "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
-    "summary": "BELGRADE, Serbia (AP) \u2014 Serbia increased security at military and defense industry facilities following blasts at an explosives factory that killed 14 people and injured more than 1,700, the acting president said Sunday.\nRussia criticized its traditional Balkan ally after ammunition produced in Serbia ended up being used by Ukraine in its defense against Russia.\nHe said he and his wife saw flames through the window after the first blast rocked Baric at 3:40 a.m. Saturday.\n\"We were all shaken by the tragedy in Baric,\" Serbian tennis star Novak Djokovic wrote on social media.\nThe Prva Iskra factory in Baric manufactures TNT and other high explosives using \"the latest, most modern equipment available,\" according to its website.",
+    "id": "Mzk=",
+    "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+    "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+    "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.\nUkraine, though not invited to the G20, continued to be a major point of contention during the final day of the summit.\nRussian Foreign Minister Sergey Lavrov claimed during a news conference that the US opposed a European bid to refer to the Ukraine war in the final summit declaration.\nAt a signing ceremony on the sidelines of the G20 summit, Trump said Turkiye, Uzbekistan and Kazakhstan were formally joining the initiative.\nEnergy securityOver two sessions on energy and innovation, the participating leaders stressed the importance of securing global energy needs.",
     "category": "international",
     "bias": "lean left",
-    "publishedAt": "2026-12-13T09:48:30Z",
+    "publishedAt": "2026-12-15T23:24:19Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NDE=",
+    "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo",
+    "title": "Watch: Hundreds of prisoners exchanged between Russia and Ukraine",
+    "summary": "Five hundred prisoners of war from each side have been exchanged between Russia and Ukraine on the first day of a large scale return agreed as part of peace negotiations.\nMore are expected to be handed over via Belarus tomorrow as part of the deal announced by Donald Trump.\nIt is hoped in total it will involve as many as 3,400.\nUkraine correspondent Dan Johnson reports from the Ukrainian border with Belarus.\nRead more: Russia and Ukraine begin largest prisoner exchange of the war",
+    "category": "international",
+    "bias": "left",
+    "publishedAt": "2026-12-15T17:42:03Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "NDY=",
+    "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
+    "title": "How is Sudan\u2019s war testing regional alliances?",
+    "summary": "Share How is Sudan\u2019s war testing regional alliances?\non social mediaEgypt has warned that Sudan\u2019s war could spread beyond its borders after the Sudanese army reported a military build-up inside neighbouring Ethiopia.\nEgypt has backed Sudan\u2019s army, while the Sudanese government has accused Ethiopia of providing military and logistical assistance to the RSF.\nCould Sudan\u2019s war become a regional conflict?\nEgypt and the UAE have participated in diplomatic efforts to end Sudan\u2019s war alongside the United States and Saudi Arabia, despite their differing positions on the conflict.",
+    "category": "international",
+    "bias": "center",
+    "publishedAt": "2026-12-16T00:11:02Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NDg=",
+    "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+    "title": "Could Sudan\u2019s war spill into a wider conflict in the Horn of Africa?",
+    "summary": "Share Could Sudan\u2019s war spill into a wider conflict in the Horn of Africa?\nSudan\u2019s army said on December 2 that it had detected build-ups in Ethiopian border areas and that the forces intended to attack Gedaref.\nAn internal Ethiopian security services document reviewed by Reuters said about 4,300 fighters were undergoing training at the facility in early January.\nIn September, Sudan\u2019s army chief of staff accused Ethiopia of exploiting the war to seize farmland in five border areas.\nMore than 11 million people remained forcibly displaced by Sudan\u2019s war as of December 7, according to the United Nations High Commissioner for Refugees (UNHCR).",
+    "category": "international",
+    "bias": "lean left",
+    "publishedAt": "2026-12-15T21:24:55Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NDk=",
+    "url": "https://uk.news.yahoo.com/exclusive-zelenskiy-says-ready-step-203718896.html",
+    "title": "Exclusive-Zelenskiy says he would step down if it meant Russia would end the war",
+    "summary": "But if his departure would really help bring about the end of the war, he was ready to walk away immediately.\nAdvertisement AdvertisementAdvertisement Advertisement\"He demonstrates that he's in each day's search how to find reasons not to end the war,\" Zelenskiy said.\nPutin, in his video address on Monday, said Russia was ready to work with Ukraine, the United States and Europe on a peace settlement.\nAfter nearly five years of war, Moscow controls about 20% of Ukrainian territory, much of it seized before the \u200bfull-scale invasion in 2022.\nMeanwhile, Russia has stepped up its missile and drone attacks on Ukrainian cities since the summer.",
+    "category": "international",
+    "bias": "left",
+    "publishedAt": "2026-12-15T22:25:18Z",
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NDQ=",
+    "id": "NTA=",
     "url": "https://www.yahoo.com/news/politics/articles/trump-gathers-world-leaders-south-063403553.html",
     "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
     "summary": "Putin, who did not attend in person, delivered remarks via video link, denying that the war was an illegal invasion.\n... You have to get President Zelenskiy also.\nUKRAINE'S ZELENSKIY OMITTEDTrump has said Zelenskiy was not invited because his country is not a member of the G20, unlike Russia.\nAdvertisement AdvertisementThe American \u200cpresident also had separate meetings planned with the leaders of France, Italy and Central Asian countries.\nThe G20 includes 19 of the world's largest economies plus the European Union and the African Union.",
@@ -90,7 +120,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NDU=",
+    "id": "NTE=",
     "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
     "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine",
     "summary": "President Donald Trump speaks during the first plenary session at the G20 Leaders' Summit, December 14, 2026 in Doral, Florida.\nPresident Donald Trump speaks during the first plenary session at the G20 Leaders' Summit, December 14, 2026 in Doral, Florida.\nPresident Donald Trump speaks during the first plenary session at the G20 Leaders' Summit, December 14, 2026 in Doral, Florida.\nPresident Donald Trump welcomed global leaders to the G20 Leaders' Summit on Monday, using his opening remarks to say a ceasefire including Christmas Day between Russia and Ukraine was agreed to on Monday.\nPresident Donald Trump speaks during the first plenary session at the G20 Leaders' Summit, December 14, 2026 in Doral, Florida.",
@@ -100,7 +130,7 @@
     "source": "Abcnews.com"
   },
   {
-    "id": "NDY=",
+    "id": "NTI=",
     "url": "https://www.yahoo.com/news/politics/articles/putin-tells-g20-russia-open-200922757.html",
     "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
     "summary": "Speaking from the Valdai presidential residence in northwestern Russia, Putin rejected the Western criticism of Moscow's military actions in Ukraine as an unprovoked act of aggression.\nAdvertisement AdvertisementAdvertisement Advertisement\"I would like to point out that this is not a matter of an invasion of Ukraine by Russian forces,\" Putin said.\n\"There was one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin,\" he said.\nUrsula von der Leyen, the president of the European Commission, added that leaders attending the opening session had \"listened very carefully to President Putin, so I am convinced that President Putin is also listening to us.\"\nAdvertisement AdvertisementTrump also said that Ukrainian President Volodymyr Zelenskyy shouldered the blame along with Putin for the conflict, saying that \"it takes two to tango.\"",
@@ -110,7 +140,47 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NDg=",
+    "id": "NTM=",
+    "url": "https://uk.news.yahoo.com/g20-takeaways-boost-russia-warm-214802946.html",
+    "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+    "summary": "Asked by CNN on Tuesday whether he thought Russia had invaded Ukraine, Witkoff declined to answer.\nAdvertisement AdvertisementAdvertisement Advertisement\"Isolation of Russia in process,\" the Russian Embassy in Kenya captioned the photos on X, adding the face-in-clouds emoji.\nXi reiterated China's willingness to cooperate with the US but did not announce new agreements between the two countries.\nHe highlighted a China-led AI coalition involving dozens of countries, part of Beijing's efforts to expand its global influence over AI governance.\nTHE G20, TRUMP'S WAYOne of Trump's favorite songs \u2014 Frank Sinatra's \"My Way\" \u2014 could have been the soundtrack to his hosting of the G20 summit this week.",
+    "category": "international",
+    "bias": "left",
+    "publishedAt": "2026-12-16T03:28:40Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "NTQ=",
+    "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+    "title": "EU and Israel to reset ties as Kallas says new government \u2018wants change\u2019",
+    "summary": "Israel\u2019s foreign minister says the Eisenkot government will change policy towards the occupied West Bank.\nShare EU and Israel to reset ties as Kallas says new government \u2018wants change\u2019 on social mediaIsrael and the European Union have signalled a reset to their relationship under Israel\u2019s new government following years of tensions over Gaza and the occupied West Bank.\nEU foreign policy chief Kaja Kallas said on Tuesday that the Israeli government, which was formed last week, \u201cwants change\u201d.\n\u201cThe new Israeli government wants change \u2013 change from the extremist policies of the previous government,\u201d Kallas told a joint news conference with Israel\u2019s Foreign Minister Yair Lapid.\nKallas said at the news conference that the EU wanted to work with Israel to bring more aid into Gaza, where virtually the entire population has been displaced by the genocidal Israeli war.",
+    "category": "international",
+    "bias": "left",
+    "publishedAt": "2026-12-15T16:12:40Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NTY=",
+    "url": "https://www.businessinsider.com/heres-who-each-g20-summit-world-leader-is-2026-12",
+    "title": "Here's Who Each G20 Summit World Leader Is",
+    "summary": "It was the venue of choice for this year's G20 Summit, which the United States hosted on December 14 and 15.\nThe annual summit comprises 19 member countries, the European Union, and the African Union.\nThree G20 member countries are led by women: President Claudia Sheinbaum of Mexico, Prime Minister Sanae Takaichi of Japan, and Prime Minister Giorgia Meloni of Italy.\nEuropean Commission President Ursula von der Leyen, who jointly represented the EU with European Council President Ant\u00f3nio Costa, brought the count to four.\nSee photos of each G20 member arriving at the events.",
+    "category": "international",
+    "bias": "left",
+    "publishedAt": "2026-12-15T21:57:23Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "NTc=",
+    "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar",
+    "title": "Who is Israel\u2019s new deputy foreign minister, Devorah Sharifian Bachar?",
+    "summary": "Israel\u2019s new Iranian-born deputy foreign minister called for an end to the Islamic Republic in a Persian-language interview.\nShare Who is Israel\u2019s new deputy foreign minister, Devorah Sharifian Bachar?\non social mediaAn Iranian-born former Mossad official has been appointed Israel\u2019s deputy foreign minister as part of Prime Minister Gadi Eisenkot\u2019s new government.\nShe entered the Knesset for the first time following this year\u2019s election and was appointed deputy foreign minister on December 10, serving under Foreign Minister Yair Lapid.\nBut Sharifian Bachar herself is unlikely to have significant influence over the direction of Israeli foreign policy, she said.",
+    "category": "international",
+    "bias": "lean left",
+    "publishedAt": "2026-12-15T11:38:48Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NTg=",
     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
     "title": "G20 Miami summit: Who\u2019s attending, who\u2019s not and what\u2019s on the agenda?",
     "summary": "Share G20 Miami summit: Who\u2019s attending, who\u2019s not and what\u2019s on the agenda?\nThe G20 is a forum for international economic cooperation comprising 19 countries and two continental blocs \u2013 the European Union and the African Union.\nThe G20 presidency rotates among its members, with the host country setting the agenda and inviting nonmember countries and international organisations to participate.\nIt will be the second G20 leaders\u2019 summit in the US.\nDespite its exclusion, South Africa maintains that it remains a member of the G20 and intends to participate in next year\u2019s summit in the UK.",
@@ -120,7 +190,7 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NDk=",
+    "id": "NTk=",
     "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon",
     "title": "Is the Trump administration abandoning Lebanon?",
     "summary": "What has been different about the Trump administration is that, for the first time in over 40 years, Washington has managed to bring together the Lebanese and Israeli governments for bilateral negotiations.\nAdvertisementEarly in the administration, US presidential envoy Steve Witkoff, who is extraordinarily close to Trump, played a key role in Lebanon, as did his deputy at the time, Morgan Ortagus.\nTrump administration officials have described their upheaval of diplomatic staff at the Department of State as necessary to appoint professionals who are \u201caligned\u201d with the president\u2019s policy.\nFor that reason, I expect the Trump administration, particularly through Ambassadors Mike Huckabee and Michel Issa, to press for rapid implementation of the June framework agreement.\nBut without sustained engagement from Washington, will regional actors who want to continue their endless tug-of-war between occupation and resistance be able to wait out the Trump administration?",
@@ -130,73 +200,13 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NTA=",
-    "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands",
-    "title": "Iraqi foreign minister: \u2018Decision-making is coming back into Iraqi hands\u2019",
-    "summary": "Iraq\u2019s foreign minister says Baghdad\u2019s foreign policy is all about balance.\nCaught between the interests of the economic and military powerhouse the United States and neighbouring Iran, Fuad Hussein says keeping good relationships with both countries even in a time of war is in the interest of all Iraqis.\nAt the same time, he says, it\u2019s essential for maintaining stability in the entire region.\nHe says Iraq will not be a tool for any foreign country and its sovereignty depends on keeping decision-making in Iraqi hands.",
-    "category": "international",
-    "bias": "center",
-    "publishedAt": "2026-12-13T15:12:09Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTE=",
+    "id": "NjE=",
     "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis",
     "title": "Going days without food: Inside South Sudan\u2019s hunger crisis",
     "summary": "Juba, South Sudan \u2013 Nyaduoth Ruei Ruach has a family of 30 to feed.\nThe latest Integrated Food Security Phase Classification (IPC) analysis, released on December 10, projects that 58 percent of the population assessed will face high levels of acute food insecurity during the lean season.\nNearly 2.8 million people are expected to face emergency levels of hunger, and 111,000 to face catastrophic conditions.\nAdvertisementMutinta Chimuka, WFP country director in South Sudan, urged all parties to allow humanitarian workers to reach communities safely and without obstruction.\n\u201cThe scale of hunger in South Sudan is unprecedented, but the worst is not inevitable,\u201d Chimuka said.",
     "category": "international",
     "bias": "left",
     "publishedAt": "2026-12-15T02:29:24Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTQ=",
-    "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies",
-    "title": "Somalia relaunches national airline after 35-year absence from the skies",
-    "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.\nShare Somalia relaunches national airline after 35-year absence from the skies on social mediaMogadishu, Somalia \u2013 Three Somali Airlines aircraft have landed in the capital, Mogadishu, marking the return of Somalia\u2019s national carrier after 35 years.\nSomali officials relaunched the airline on Sunday as part of broader efforts to rebuild national institutions after decades of conflict, aiming to boost international transport links and create new economic opportunities.\nSomali Airlines ceased flying in 1991, the year Somalia\u2019s central government collapsed, plunging the country into decades of conflict.\nA competitive marketPrivate Somali operators and foreign airlines have maintained the country\u2019s air connections in the absence of its national carrier, aviation analyst Alex Macheras told Al Jazeera.",
-    "category": "international",
-    "bias": "lean left",
-    "publishedAt": "2026-12-13T16:58:28Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTU=",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua",
-    "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-    "summary": "NewsFeed Colombia severs diplomatic ties with Cuba and NicaraguaColombia President Abelardo de la Espriella has formally severed diplomatic relations with Cuba and Nicaragua, fulfilling a campaign pledge as he shifts foreign policy towards closer relations with the US and away from what he calls \u2018authoritarian\u2019 governments.",
-    "category": "international",
-    "bias": "lean left",
-    "publishedAt": "2026-12-15T06:15:15Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTY=",
-    "url": "https://www.yahoo.com/news/world/articles/israel-government-approves-state-commission-092835170.html",
-    "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
-    "summary": "JERUSALEM (AP) \u2014 Israel's new government on Monday unanimously approved a state commission of inquiry into the security and policy failures surrounding Hamas' Oct. 7, 2023, attack, fulfilling a major campaign pledge.\nThe surprise attack was the deadliest in Israel's history and sparked the war in Gaza.\nIsrael's retaliatory offensive has killed nearly 75,000 Palestinians, according to Gaza's Health Ministry, part of the Hamas-run government.\nThe commission will consist of five members to be appointed in consultation with the head of Israel's Supreme Court.\nIn a sign of change, new Foreign Minister Yair Lapid on Sunday called Gaza's humanitarian crisis a tragedy that \"contributes nothing to Israel's security.\"",
-    "category": "international",
-    "bias": "lean left",
-    "publishedAt": "2026-12-14T09:28:35Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "NTc=",
-    "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset",
-    "title": "EU\u2019s Kallas headed to Israel for talks with new gov\u2019t on potential reset",
-    "summary": "EU\u2019s chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank \u201cpositive\u201d.\nShare EU\u2019s Kallas headed to Israel for talks with new gov\u2019t on potential reset on social mediaEuropean Union foreign policy chief Kaja Kallas has said she will visit Israel for talks with the new government, which could trigger a reset of strained relations.\nKallas is due to hold talks with Foreign Minister Yair Lapid in Jerusalem and with Palestinian Prime Minister Mohammad Mustafa and Vice President Hussein al-Sheikh in Ramallah on Tuesday.\nThe trip comes a day after Lapid called violent settlers in the occupied West Bank \u201cterrorists\u201d.\nNetanyahu\u2019s former government often slammed Kallas for her criticism of Israel\u2019s actions in Gaza and settler expansionism in the occupied West Bank.",
-    "category": "international",
-    "bias": "lean left",
-    "publishedAt": "2026-12-14T21:27:46Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTg=",
-    "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions",
-    "title": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine\u2019s exclusion",
-    "summary": "Russian president invited by Trump to attend in person but declines the offer while Ukrainian leader is not invited.\nShare Trump says Putin to join G20 via video; Zelenskyy slams Ukraine\u2019s exclusion on social mediaUnited States President Donald Trump says Russia\u2019s Vladimir Putin will join the Group of 20 summit next week via video call as Ukrainian President Volodymyr Zelenskyy has expressed frustration at Kyiv\u2019s exclusion from the meeting of world leaders.\n\u201cPresident Putin will be working, will be going through Zoom,\u201d Trump told reporters on Saturday.\nThere was no immediate confirmation from Moscow that Putin would be participating via video.\nPutin had been invited by Trump to attend in person but declined the offer.",
-    "category": "international",
-    "bias": "left",
-    "publishedAt": "2026-12-13T08:07:36Z",
     "source": "Al Jazeera English"
   }
 ]
