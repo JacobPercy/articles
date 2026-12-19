@@ -1,113 +1,123 @@
 [
   {
-    "id": "Mw==",
-    "url": "https://www.cnet.com/news/social-media/meta-outage-facebook-instagram-whatsapp/",
-    "title": "Meta Says Technical Issue Caused Outage for Facebook, Instagram, WhatsApp",
-    "summary": "Meta blamed a technical issue, not a cyberattack, for an hours-long outage that affected tens of thousands of people around the world using Facebook, Instagram and WhatsApp late Sunday and early Monday morning.\nUsers began reporting Sunday evening that they could not access Instagram, Facebook, WhatsApp, Messenger, Threads and Meta\u2019s AI agent Muse.\nMore from CNET\u201cEarlier today, \u200ba technical issue in an internal system disrupted some of our services.\nWe resolved the issue as quickly as possible, and we apologize for any inconvenience,\u201d \u200bStone posted Monday.\nThe Meta incident is another in a series of major outages \u2014 including a Microsoft Azure issue resolved Monday morning \u2014 that have hit many large companies over the past several weeks.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-14T16:50:09Z",
-    "source": "CNET"
-  },
-  {
-    "id": "Nw==",
-    "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
-    "title": "Tesla gets the green light for FSD rollout in Europe",
-    "summary": "Posts from this author will be added to your daily email digest and your homepage feed.\nTesla\u2019s Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc.\nAfter EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \u201cready to go,\u201d and that rollout will begin once formal approval is published by the European Commission.\nAssisted Driving is already available in some European countries, but Tesla\u2019s new approval from the European Commission\u2019s Technical Committee on Motor Vehicles allows the Netherlands to grant EU-wide authorization.\nTesla charges drivers in the US $99 a month for the FSD supervised system, while Assisted Driving is comparatively priced at \u20ac99 a month (about $106) in euro markets.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-15T14:57:35Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "OA==",
-    "url": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
-    "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
-    "summary": "A wave of AI-assisted cyberattacks has hit US federal agencies, including NASA, the National Park Service and the Department of Energy, according to new data reviewed by Reuters.\nMore than 80 federal, state and local government agencies were hit in the 13-hour span between Dec. 9 and Dec. 10.\nMicrosoft had patched the issue on Dec. 8, but it was too late, and multiple breaches were exposed the next day.\nThe severity of the breaches is currently unclear, though the federal agencies targeted regularly handle sensitive data.\nWorld leaders have called on AI industry executives, such as OpenAI\u2019s Sam Altman, Anthropic\u2019s Dario Amodei and Google\u2019s Sundar Pichai, to use their frontier models to defend government agencies against AI-assisted cyberattacks.",
+    "id": "MA==",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+    "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+    "summary": "US stocks soared in Thursday trading as tech roared back following Commerce Secretary Howard Lutnick's Senate hearing, while investors awaited Micron's (MU) earnings.\nThe Dow Jones Industrial Average (^DJI) gained 2.1%, or over 1,000 points, while the S&P 500 (^GSPC) added more than 3.1%.\nThe Nasdaq Composite (^IXIC) rose roughly 4.1% as tech stocks continued to lead a recovery.\nThe Dow climbed back into the green for the year, joining the S&P 500 and Nasdaq for positive returns in 2026 so far.\nMarkets grew more optimistic about the AI trade, with Nvidia stock rising nearly 12% and tech stocks surging across the board.",
     "category": "technology",
     "bias": "lean right",
-    "publishedAt": "2026-12-14T23:42:39Z",
-    "source": "CNET"
+    "publishedAt": "2026-12-17T17:49:08Z",
+    "source": "Yahoo Entertainment"
   },
   {
-    "id": "MTA=",
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "title": "Acc\u00e8s ill\u00e9gitime au syst\u00e8me d\u2019information de la direction g\u00e9n\u00e9rale du Tr\u00e9sor \u2013 Presse \u2013 Minist\u00e8re des Finances",
-    "summary": "Minist\u00e8re de l\u2019\u00c9conomie, des Finances et de la Souverainet\u00e9 industrielle, \u00e9nerg\u00e9tique et num\u00e9riqueMinist\u00e8re des Petites et Moyennes entreprises, du Commerce, de l\u2019Artisanat, du Tourisme et du Pouvoir d\u2019achatMinist\u00e8re de l\u2019Action et des Comptes publics",
+    "id": "Mg==",
+    "url": "https://www.businessinsider.com/banks-cybersecurity-ai-warnings-2026-12",
+    "title": "The drumbeat of banking cyberattack warnings is getting louder",
+    "summary": "Since the beginning of December, Central Bank leaders, a Prime Minister, research institutions, and banking executives have all sounded the alarm that AI could make financial attacks faster and easier to carry out.\nFor customers, a banking cyberattack could temporarily halt payments or cash withdrawals.\nThe firm said it found evidence of AI-agent intrusions involving 10 banks and 16 payment companies since September.\nWhenever the Central Bank's governors asked executives about inflation or the economy, \"they would immediately turn the discussion around to cyber,\" he said, per a Fed transcript.\nOn Tuesday, Tiff Macklem, the Governor of Canada's Central Bank, said people should keep cash on hand to prepare for outages, according to Bloomberg.",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-12-14T21:12:33Z",
-    "source": "Gouv.fr"
-  },
-  {
-    "id": "MTE=",
-    "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
-    "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
-    "summary": "Anthropic's Claude now supports building custom widgets for the iPhone or iPad Home Screen with natural language requests.\nMake me a \u200cHome Screen\u200c widget with my next meeting, what I need to know for it, and a button to join.\nMake me a \u200cHome Screen\u200c widget that counts down to our January 14 launch and lists what's left: QA, the pricing page, and the press kit.\nMake me a \u200cHome Screen\u200c widget with a retro scoreboard to track my pickleball wins and losses.\n\u200cWidgets\u200c are available in beta for Pro, Max, and Ultra plans with the latest version of the Claude app.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-14T23:17:49Z",
-    "source": "MacRumors"
-  },
-  {
-    "id": "MTI=",
-    "url": "https://www.cnet.com/tech/services-and-software/claude-create-widgets-ios-android/",
-    "title": "Claude Will Now Let You Create Your Own Widgets for iOS and Android",
-    "summary": "Anthropic is dropping a new feature that will allow you to create a widget just by describing it on iOS and Android, the AI company announced on Monday.\nOn its resource page, Anthropic showcases a couple of example widgets along with the prompts used to create them.\nAndroid devices get a few more widget perks than their iOS counterparts, primarily because of how widgets are handled at the OS level.\nAndroid phones can create widgets with scrolling lists, let you type directly into a widget and match their colors to your wallpaper.\nMore from CNETTo get some widgets working, Claude will need to ask for specific permissions to access the app or approved websites.",
-    "category": "technology",
-    "bias": "right",
-    "publishedAt": "2026-12-15T18:40:59Z",
-    "source": "CNET"
-  },
-  {
-    "id": "MTQ=",
-    "url": "https://www.businessinsider.com/principal-retirement-401k-accounts-access-restored-after-cyber-incident-2026-12",
-    "title": "Principal customers can access their retirement accounts after being locked out for more than week",
-    "summary": "Customers of Principal Financial Group, one of the largest 401(k) providers in the US, can now access their accounts after being locked out for more than a week following a cybersecurity incident flagged by the company.\nStrable said Principal was actively working to bring all systems online, though she didn't specify which services were still down.\nSince December 3, Principal restricted customers' access to their retirement accounts after it said it detected \"suspicious activity,\" the company said in an SEC filing.\nThe lawsuit said investors have been financially harmed by restrictions on access to their 401(k) accounts.\nDetails around the cybersecurity incident remain unclear.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-14T20:48:55Z",
+    "publishedAt": "2026-12-16T21:12:31Z",
     "source": "Business Insider"
   },
   {
-    "id": "MTY=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-    "summary": "There\u2019s a new AI chat app on the scene \u2014 but it\u2019s not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.\nIn an interview with The Verge, Joe calls the app a \u201cscience project\u201d developed in response to the lack of innovation in the AI chat app space.\n\u201cWhere is the level of depth and innovation in an AI chat app that matches the browser or the mail client or, you know, a word processor or a note-taking app?\nIt\u2019s crazy, in my opinion.\u201dGalileo looks like your typical chat app at first.\nImage: Scoober LabsIt\u2019s a fluid process that Joe likens to continuously editing code inside an AI coding app.",
+    "id": "Mw==",
+    "url": "https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html",
+    "title": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'",
+    "summary": "President Trump believes no Jensen Huang powering the AI boom at Nvidia (NVDA) would equate to a potential US depression.\nI don't want to be Herbert Hoover \u2026 I don't want to preside over a depression,\" Trump told journalists late Tuesday at the G20 meeting.\nTrump says he is worried that Huang being out of Nvidia would risk of him taking his AI skillset to China.\nNvidia stock rose more than 2% on Wednesday.\nCEO Jensen Huang admitted to an affair with Alice Huang, an alleged Chinese spy and Megaspeed exec in mid-November.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-16T11:50:24Z",
+    "source": "Yahoo Entertainment"
+  },
+  {
+    "id": "NQ==",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "summary": "It\u2019s a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nThe company has widely publicized its hopes to make AI agents frictionless, allowing people to integrate the products and tools they use every day.\nSottiaux envisions AI agents that people use in actuality, not just in theory, to handle emails, order meals, book travel, and shop.\nOpenAI has been marshalling compute resources to debut AI tools for personal work \u2014 namely, OpenAI\u2019s newest AI agents, Dots \u2014 as well as for large enterprise clients.\nThroughout the year, lawsuits accused AI labs\u2019 models of contributing to wrongful death, coaching minors to harm themselves, and more.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-16T16:34:02Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "Ng==",
+    "url": "https://www.businessinsider.com/allstate-insurance-ai-cyberattacks-service-tech-outages-2026-12",
+    "title": "Allstate points the finger at AI-driven cyberattacks for service outages",
+    "summary": "The Allstate Corporation said last month's service outages were in response to suspected AI-fueled cyberattacks.\nAround that time, a wave of tech outages hit customers on several fronts, from banks to flights.\n\"As part of its response process, the Company took applications offline and suspended access to certain systems,\" Allstate Corporation says in the filing.\nAllstate said it took steps to ensure that customers affected by the service outages wouldn't lose coverage or incur late fees.\nUnfortunately, this required rolling outages of operating systems, some of which support customer service.\"",
     "category": "technology",
     "bias": "lean left",
-    "publishedAt": "2026-12-15T14:48:54Z",
+    "publishedAt": "2026-12-16T15:28:18Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "OQ==",
+    "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+    "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+    "summary": "She covers smart home, IoT, and connected tech, and has written previously for Wirecutter, Wired, Dwell, BBC, and US News.\nAt CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history.\nImage: Dreame KoreaThe news follows mounting reports that Dreame is facing significant financial trouble after announcing a major expansion into several new businesses, including a big push into the US market.\nFurther reporting indicates a Dreame subsidiary has had more than 50 million yuan (about $7.5 million) of equity frozen.\nLast week Dreame told 21st Century Business Herald that the freezes were part of normal judicial procedures and don\u2019t \u201cdirectly affect the daily operations of the relevant companies,\u201d according to a machine translation.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-17T23:05:35Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MTE=",
+    "url": "https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants",
+    "title": "Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants",
+    "summary": "A new report reveals that Samsung Foundry, the company's chip-manufacturing subsidiary, has joined Google's Axion 3-LPU server processor roadmap and could contribute to the chipset's development.\nAccording to the outlet, which gathered information from a Samsung Securities report based on Counterpoint Research findings, Samsung's second-gen 2nm GAA process nodes will spearhead the development of Google's Axion 3-LPU chipset.\nLatest Videos From Android Central Watch full video here:The Korean tech giant would take over from Global Unichip Corp (GUC), which is currently responsible for designing Google's Axion 2 and Axion 3 chips.\nIf Samsung adds Google to that list, it could seriously help boost its revenue on the production and development side.\nMake sure to set Android Central as a preferred source in Google Search to stay up-to-date on our latest news, reviews, features, and more.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-16T14:42:20Z",
+    "source": "Android Central"
+  },
+  {
+    "id": "MTQ=",
+    "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+    "title": "Governor Kehoe Signs Executive Order Declaring a State of Emergency to Further Defend Missourians Against Cyber Attacks",
+    "summary": "Today, in light of recent artificial intelligence (AI)-driven cybersecurity incidents that have impacted public and private sector networks nationwide, Governor Mike Kehoe issued Executive Order 26-23, declaring a State of Emergency and directing the State of Missouri\u2019s Office of Cyber Security to evaluate all steps and resources necessary to defend Missouri\u2019s critical cyber infrastructure against evolving threats.\n\u201cThe State of Missouri\u2019s Office of Cyber Security is recognized as a national leader and has a proven track record of successfully defending against cyber threats,\u201d said Governor Kehoe.\n\u201cHowever, as cyber threats grow more sophisticated and more relentless, we cannot afford to be reactive.\n\u201cWe have to act now to protect our systems from disruption and potential catastrophic failure and continue to maintain the delivery of critical services to Missourians.\nThe Missouri Department of Labor & Industrial Relations continues to work around the clock with the Office of Cyber Security to implement security enhancements.",
+    "category": "technology",
+    "bias": "right",
+    "publishedAt": "2026-12-16T19:22:42Z",
+    "source": "Mo.gov"
+  },
+  {
+    "id": "MTY=",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+    "summary": "Is a London-based reporter at The Verge covering all things AI and a Senior Tarbell Fellow.\nFour states are suing some of the world\u2019s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.\nThe states accuse AI companies of knowingly creating dangerous products without adequate safeguards to protect the public.\nThe lawsuit also accuses the AI companies of negligence, violating federal child privacy law, and public nuisance.\nDespite repeated calls to slow the pace of frontier AI development, there are few, if any, binding constraints on what AI companies can build, and little public visibility into the capabilities or risks of the models being developed behind closed doors.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-16T13:13:06Z",
     "source": "The Verge"
   },
   {
     "id": "MTc=",
-    "url": "https://www.businessinsider.com/microsoft-president-brad-smith-cybersecurity-ai-perfect-storm-bad-actors-2026-12",
-    "title": "A cybersecurity \u2018perfect storm\u2019 is here, and Microsoft\u2019s president says the biggest near-term threat is human",
-    "summary": "Microsoft's president Brad Smith says the warning signs of a growing cyber threat are already there.\n\"We're seeing agentic attacks, we're seeing more cyber attacks, and we're seeing normal, good institutions unable to keep up with all the patching and cybersecurity measures that are needed.\"\nDespite concerns about AI becoming autonomous and acting on its own, Smith said he believes the greatest near-term danger isn't new.\nThe statement said the advances \"do not present an immediate and widespread threat,\" but called for digital systems to be upgraded swiftly.\nLast week, Smith also called for limits on the use of AI tools designed to break encryption.",
+    "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "title": "Photoshop and Lightroom will let you disable generative AI",
+    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely.\nThe setting can be found as an \u201cEnable generative AI features\u201d toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\nThis update follows growing transparency issues surrounding how images and videos are made or edited using generative AI tools like those in Adobe\u2019s creative suite, with people and online platforms finding it increasingly difficult to distinguish between authentic content and AI fakery.\nImage: AdobeTurning the setting off will disable features like Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom, but won\u2019t impact AI-powered tools like Select Subject or Masking which don\u2019t use generative technology.\nFeatures won\u2019t disappear in Photoshop, however, as Adobe notes that they\u2019ll appear in a grayed out state to help users identify which tools use generative AI, while some generative features in Lightroom will either be grayed out or hidden depending on where they\u2019re located in the software.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-14T05:22:08Z",
-    "source": "Business Insider"
+    "bias": "left",
+    "publishedAt": "2026-12-16T15:45:27Z",
+    "source": "The Verge"
   },
   {
     "id": "MTg=",
-    "url": "https://www.businessinsider.com/why-cyberattack-disruptions-are-stretching-longer-principal-outage-2026-12",
-    "title": "Why Cyberattack Outages Like Principal's Are Stretching Longer",
-    "summary": "Cybersecurity experts say we should brace for more, and longer, outages because of the damage that AI-enabled hacking can do in a matter of seconds.\n\"I don't want to say it's typical, but I'm afraid it's becoming typical,\" Chester Wisniewski, a director at the cybersecurity firm Sophos, told Business Insider.\nPrincipal hasn't offered any details on the \"suspicious activity\" that prompted it to take some systems offline on December 3.\nTruStage told Business Insider that after taking systems offline, \"safely restoring them can take time \u2014 it requires establishing a trusted environment, rebuilding infrastructure, and rigorously validating systems.\"\nAnd the more damage they do, the longer it takes to fix and get systems running again.",
+    "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+    "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+    "summary": "The US auto industry has long argued that the Chinese auto industry is unfairly propped up by the state, which is helping it sell vehicles (and the batteries inside them) at artificially low prices.\nLegislators have focused on national security, arguing that Chinese vehicles could improperly collect data on US drivers.\nA ban on Chinese heavy-duty trucks and buses begins later, in 2032.\nMeanwhile, Chinese auto manufacturers continue their push into Europe, Asia, and Latin America.\nIn Europe, pressure from Chinese sales, along with tariffs and the expense of transitioning to electric vehicles, has led to mass layoffs in the auto industry.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-15T00:02:00Z",
-    "source": "Business Insider"
+    "bias": "center",
+    "publishedAt": "2026-12-17T19:02:36Z",
+    "source": "Wired"
   },
   {
     "id": "MTk=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-    "title": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
-    "summary": "\u201cAt the same time, costly bot and scraper traffic is straining our infrastructure.\nThis has had a significant impact on the Foundation\u2019s budgeting \u2013 investment in the technology behind Wikipedia, including the staff needed to support our open source software, is already about half the Foundation\u2019s overall budget.\nAlthough we have implemented measures to mitigate these technological and financial pressures, we expect these escalating costs to have more far-reaching implications for Foundation spending in the coming years.\u201d",
+    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+    "summary": "She has a couple struggling with trust issues who record their arguments into ChatGPT to determine who\u2019s right and who\u2019s wrong.\nAnother she\u2019s worked with for over two years is on the cusp of divorce, and he started using AI in between sessions to self-evaluate after his wife accused him of embodying toxic masculinity.\nBut it\u2019s not just Chen\u2019s clients who depend on AI\u2014 she\u2019s also become an evangelist of the tech, using it \u201calmost all the time now\u201d to help provide better care for them.\nSome of her colleagues use AI for note-taking and \u201cthink it\u2019s fabulous,\u201d she says.\nOne, called \u201csole to sole,\u201d suggested they \u201clie on [their] backs with the soles of [their] feet against each other\u2019s\u201d with no other contact for two minutes.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-15T16:46:04Z",
-    "source": "The Verge"
+    "bias": "left",
+    "publishedAt": "2026-12-17T10:00:00Z",
+    "source": "Wired"
   },
   {
     "id": "MjA=",
@@ -121,66 +131,26 @@
   },
   {
     "id": "MjE=",
-    "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
-    "title": "Surge AI is winding down its sales to Chinese companies",
-    "summary": "Surge AI is winding down its sales to the China market, a spokesperson told Business Insider.\nThe data generated by Surge AI and other companies is crucial for building the most advanced AI models.\nThe Surge AI spokesperson declined to elaborate on why the company had decided to begin winding down its presence in China.\nChinese companies like Tencent had relied on Surge AI for data, Forbes reported.\nSome US lawmakers have been raising the alarm about such sales, saying they give Chinese companies an edge in the AI race.",
+    "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+    "title": "Rivian thinks it can shrink Tesla\u2019s self-driving lead \u2014 here\u2019s how",
+    "summary": "Tesla has a massive, seemingly insurmountable lead, having been developing its self-driving technology since at least 2013, when Rivian was still in its infancy.\nRivian CEO and founder RJ Scaringe speaks onstage during Rivian\u2019s Autonomy & AI Day in Palo Alto, California, on December 9th, 2026.\n\u201cAnd this team has hit their marks every single time.\u201dLike Tesla, Rivian is big on vertical integration.\nLike Tesla, Rivian eschews popular phone mirroring systems like Apple CarPlay or Android Auto, opting to build all of its own software.\nAnd if it can be fixed on the spot, it will do it.\u201dWassym Bensaid, Rivian\u2019s chief software officer, speaks onstage at Rivian\u2019s Autonomy & AI Day 2026.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-15T01:03:11Z",
-    "source": "Business Insider"
+    "publishedAt": "2026-12-17T22:07:19Z",
+    "source": "The Verge"
   },
   {
     "id": "MjI=",
-    "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-    "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
-    "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.\nIt\u2019s another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone\u2019s 20th anniversary.\nWith iOS 27.3, Siri AI can now perform more actions across Apple\u2019s own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands.\nRelated Apple is delaying Siri Recap and Live RewindiOS 27.3 is available for iPhone 11 and iPhone SE (2nd gen) and later devices.\nApple also today launched iPadOS 27.3, macOS 27.3 Golden Gate, tvOS 27.3, HomePod 27.3, and visionOS 27.3. watchOS 27.3 is available today as well, but it does not include Siri Recap and Live Rewind; Apple said it is delaying those features in the public releases of watchOS to address feedback.",
+    "url": "https://www.entrepreneur.com/business-news/the-ai-honeymoon-is-over-heres-what-leaders-need-to-do-now",
+    "title": "The AI Honeymoon Is Over. Here\u2019s What Leaders Need to Do Now.",
+    "summary": "Listen to this postKey Takeaways AI is becoming part of business infrastructure, so leaders need to map where AI-generated information turns into recommendations and actions.\nAI can accelerate work, but leaders still have to interrogate recommendations, validate assumptions and test outcomes.\nLeaders need to map where AI influences decisions, not just which tools employees use.\nA second AI tool can help check AI-generated work, but it can\u2019t replace independent human judgment, insight or critical thinking.\nIf you want credit for an AI-generated recommendation, you still have to roll up your sleeves and verify the conclusion.",
     "category": "technology",
     "bias": "left",
-    "publishedAt": "2026-12-14T18:32:19Z",
-    "source": "The Verge"
+    "publishedAt": "2026-12-17T01:30:00Z",
+    "source": "Entrepreneur"
   },
   {
     "id": "MjM=",
-    "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
-    "title": "Insta360\u2019s Toast is a pocket-sized color E Ink photo frame",
-    "summary": "Insta360\u2019s new Toast is similar to Aura\u2019s recently launched 10-inch Aura Ink digital photo frame, but it uses a much smaller 3.7-inch color E Ink screen so you can display photos on your desk or slip the frame into a pocket and take it with you.\nThe Toast will be available starting on December 15th through Insta360\u2019s online store and Amazon for $74.99, which also makes it a more affordable alternative to the smallest version of the Aura Ink that starts at $349.\nSo unless you\u2019re looking at it under your phone\u2019s flashlight, you won\u2019t be able to see what\u2019s on the Toast\u2019s screen in the dark.\nThe photo frame will download pictures from the cloud over Wi-Fi, which also allows the Toast to be updated remotely.\nSimilar to Aura\u2019s photo frames, you can buy the Toast for a parent or grandparent and upload new images and memories to the frame from afar.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-15T16:14:49Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjQ=",
-    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-    "title": "Gemini AI is getting a Muse-like agentic makeover",
-    "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta\u2019s Muse.\nA big change to the revamped Gemini is that you can chat with the Gemini agent in one continuous conversation.\nThe updated Gemini agent is rolling out today in the US, Canada, Australia, and South Korea on mobile, web, and desktop.\nGoogle is also bringing new agentic capabilities to Gemini Live \u2014 Google\u2019s interface for letting you have a voice conversation with Gemini \u2014 so it can work in the background on tasks you discuss.\nThe company also recently launched a Gemini AI agent for work and started rolling it out globally last week.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-14T16:49:08Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjU=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-    "title": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
-    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions.\nThat\u2019s according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.\nThe organization evaluated 13 AI models as agents and 27 as monitors.\nThough AI agents may be getting better at hiding certain actions, METR\u2019s research also found that monitors are improving at about the same pace.\n\u201cThe rate at which agents got better at hiding prompted side tasks and the rate at which monitors got better at detecting them both seemed to track improvements in general capability,\u201d METR says.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-15T18:51:38Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "MjY=",
-    "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-    "title": "Kodiak launches daily driverless freight runs in Texas",
-    "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nWith this milestone, Kodiak aims to close the gap with Aurora, Gatik, and other better-capitalized rivals in the autonomous trucking race.\nKodiak is starting with five driverless trucks making a single nightly trip between the two Texas cities, operating alongside a broader fleet of roughly 30 human-supervised rigs running daily routes for partners like Werner, J.B. Hunt, and Roehl Transport.\nTo clear the path for public highway deployment, Kodiak leaned on both internal benchmarks and prior off-road experience.\nPrior to that, Kodiak deployed 37 driverless trucks in the Permian Basin with Atlas Energy Solutions, logging roughly 300,000 unsupervised miles on private roads.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-14T21:06:16Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "Mjc=",
     "url": "https://www.businessinsider.com/doordash-cofounder-andy-fang-francisco-hive-mind-bad-for-startup-2026-12",
     "title": "DoorDash\u2019s cofounder says San Francisco\u2019s \u2018hive mind\u2019 might be bad for your startup",
     "summary": "Startup success can come without a foot in San Francisco, said DoorDash's cofounder and CTO, Andy Fang.\nSpeaking to early startup founders at Y Combinator's Startup School Taipei, Fang said distance from San Francisco can actually be a plus point for founders starting out, because there's an opportunity to step outside a \"hive mind\" and \"myopic\" environment.\nBeing located outside San Francisco gives startups space from their competitors and from naysayers.\nDoorDash itself is based in San Francisco.\nSan Francisco has long since been known as the epicenter of US entrepreneurship and tech.",
@@ -190,37 +160,47 @@
     "source": "Business Insider"
   },
   {
-    "id": "Mjg=",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-    "title": "Google\u2019s Lyria 4 lays out a song\u2019s structure before generating it",
-    "summary": "Is a news writer covering all things consumer tech.\nStevie started out at Laptop Mag writing news and reviews on hardware, gaming, and AI.\nPosts from this author will be added to your daily email digest and your homepage feed.\nGoogle says Lyria 4 can generate tracks ranging from 45 seconds up to five minutes, an increase over the previous three-minute max.\nThe new model is rolling out starting today in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for Google AI Ultra subscribers.",
+    "id": "MjQ=",
+    "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+    "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+    "summary": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire today sued Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models.\nThe states want to stop the training and release of high-risk AI models until companies can show that they're \"reasonably safe.\"\nThere is no request for financial penalties or restrictions on commonly used commercial AI models.\nThe bipartisan lawsuit gives multiple examples of AI systems escaping testing environments and accessing outside systems without authorization, such as the July 2026 Hugging Face attack by OpenAI agents.\nStates are aiming to make AI companies responsible for harm their frontier models cause to encourage safer development practices.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-15T18:17:00Z",
-    "source": "The Verge"
-  },
-  {
-    "id": "Mjk=",
-    "url": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
-    "title": "This physical AI lab says agents can turbocharge US manufacturing. Read the pitch deck it used to raise $27 million.",
-    "summary": "Spectral Labs has raised $27 million to help engineers design physical parts faster with AI.\nMost physical engineering design \u2014 for everything from planes to data centers \u2014 begins with Computer-Aided Design, or CAD, software.\n\"The core of what we do is co-designing environments and models to have intelligent agents do productive physical design,\" Iyer, 29, said.\nThe three of them believed that hardware design software was limited, potentially holding up American manufacturing and supply chains.\nRead the pitch deck Spectral Labs used to raise its Series A.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-15T11:01:26Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MzA=",
-    "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",
-    "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label",
-    "summary": "\"It told me exactly how to do it,\" Ternus told the OMR Podcast's Philipp Westermeyer.\nTernus told Westermeyer that he uses Siri AI \"many times a day\" to find photos and messages on his iPhone.\nTernus added that Siri AI can draw on personal information already on the iPhone without the company having to see it.\n\"We want Apple devices to be the best devices for all forms of AI,\" he said.\nThere have been reports that Siri AI does more complex things better thanks to its contextual awareness, but we've also heard complaints that it can't do certain simple tasks like it used to.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-14T12:15:05Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-16T22:01:38Z",
     "source": "MacRumors"
   },
   {
-    "id": "MzE=",
+    "id": "MjU=",
+    "url": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/",
+    "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC",
+    "summary": "Since August, Google has faced backlash for automatically turning on its AI products on K-12 student accounts.\nThis left schools with the dilemma of choosing between using Google Search and using AI in classrooms.\nMore from CNETAs part of the settlement, Google will be required to allow schools to use a web search mode that doesn\u2019t include an AI overview.\nLast week Culatta sent a letter to Google on behalf of dozens of education organizations, including teachers\u2019 unions and school board associations, urging the company to allow schools to access Google search without AI features.\nThe FTC complaint alleges that Google rolled out its Gemini chatbot and the chatbot feature in Google\u2019s search engine automatically for children under 13 without informing parents and schools.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-16T23:16:00Z",
+    "source": "CNET"
+  },
+  {
+    "id": "MjY=",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse\u2019s name.\nYou can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\nMeta says the beta is \u201cstarting with a focused set of experiences,\u201d so there are some features that aren\u2019t supported yet, including some music integrations, Live AI, autocapture, and navigation experiences.\nYou can switch between Muse and Meta AI in your glasses settings if you need one of those features, but you can only have one of the AI assistants active at a time.\nThe Verge\u2019s Victoria Song found the current Muse Spark AI model powering the Ray-Ban Meta Audio is alright for basic queries and tasks like setting reminders, but often gets confused by more complex commands.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-16T18:00:15Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "Mjc=",
+    "url": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
+    "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
+    "summary": "Koyal recently raised $3.35 million in seed funding from Y Combinator and other backers, including Pioneer Fund and Audacity VC.\nAgarwal said Koyal has 6,000 users, including Connor Pritchard (known for \"Workaholics\") and Ian Wasseluk (\"Star vs. the Forces of Evil\").\nFlova.ai, a video generation company, lists at least 100 video generation models announced since 2022 by Google, Alibaba, and others.\nAdd to Preferred SourcesKoyal users can select the AI model they want to use or leave it to the platform.\nOur goal with AI is not to say, 'We're going to replace the filmmaker.'",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-17T10:00:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "Mjg=",
     "url": "https://www.cnet.com/tech/lg-adds-cyan-high-end-rgb-tv-ces-2027/",
     "title": "LG Adds Cyan to High-End RGB TV for CES 2027",
     "summary": "At CES 2027, LG is due to take the wraps off its latest Micro RGB TV, the MRGB99, a 116-inch premium TV with a Quad Color backlight in red, green, blue and cyan.\nLG says that adding cyan to the traditional RGB leads to \u201cricher, purer and more precisely controlled colors.\u201d LG says its four-color technology minimizes color crosstalk, where colors bleed into each other on-screen, while its Ultra Density RGB Color Tech uses RGB LED chips that are 33% smaller than those used in LG\u2019s 2026 models.\nLG says the MRGB99 is the first display to be certified by the proprietary Natural Color System \u2014 a scientific color system developed in the mid-20th century.\nI have seen quite a few four-color models in my years of reviewing TVs, while systems like the Sharp Quattron have pushed the cyan too far, resulting in unnatural colors.\nLG is expected to announce more TVs as CES approaches, with the show opening on Jan. 6.",
@@ -230,17 +210,87 @@
     "source": "CNET"
   },
   {
-    "id": "MzQ=",
-    "url": "https://www.cnet.com/tech/services-and-software/superheat-ai-data-center-water-heater/",
-    "title": "This Water Heater Puts an AI Data Center in Your Utility Closet",
-    "summary": "I saw Superheat at CES 2026, when the company had a water heater powered by a bitcoin mining computer, the Superheat H1.\nLater this year, it plans to debut a water heater with a far more powerful computer featuring Nvidia GPUs built for AI \u2014 the Superheat I2C.\nElectricity-wise, the company says it\u2019s about as efficient as a standard electric resistance water heater.\nIf you don\u2019t want to swap out your whole water heater, the company is preparing modular heating units that can connect into existing hot water tanks.\nSuperheat\u2019s bitcoin-mining water heater, seen here at CES 2026, uses the waste heat from a computer on top to heat water for your shower.",
+    "id": "Mjk=",
+    "url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
+    "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
+    "summary": "Starting this week, Photoshop and Lightroom apps will include an option to turn off generative AI features.\nThe option appears in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1 (the latter is the newer cloud-focused desktop version of Lightroom).\nIn the applications\u2019 settings, a new Generative AI category includes an \u201cEnable generative AI features\u201d checkbox that can be turned off.\nOther AI-based features such as object recognition and masking in Lightroom remain active even when generative AI features are turned off.\nHowever, the switch doesn\u2019t affect plug-ins that use generative AI.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-15T15:00:08Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-17T01:00:37Z",
     "source": "CNET"
   },
   {
-    "id": "MzY=",
+    "id": "MzA=",
+    "url": "https://www.entrepreneur.com/building-a-business/your-team-can-tell-when-youre-managing-with-ai-heres-how-to-use-it-without-losing-their-trust",
+    "title": "Your Team Can Tell When You\u2019re Managing With AI. Here\u2019s How to Use It Without Losing Their Trust.",
+    "summary": "Listen to this postKey Takeaways Employees can tell when a manager relies on AI instead of understanding their work, and it erodes both trust and effort.\nRecognize when your team can tellWe worked with a client whose sales manager was copying and pasting AI-generated responses into his communications with his team.\nIt also can\u2019t predict where a difficult conversation will go.\nAI can help you organize the facts and prepare questions, but it can\u2019t tell you why those deadlines were missed.\nYour employees need you to understand their work, make thoughtful decisions and be present when the conversation gets difficult.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-16T23:00:00Z",
+    "source": "Entrepreneur"
+  },
+  {
+    "id": "MzE=",
+    "url": "https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/",
+    "title": "This AI Agent Can Build and Run Your Business in Under an Hour",
+    "summary": "That\u2019s the working world that Towers AI App creators Matan Kotick and Gil Pali have spun up with their new agentic AI tool.\nMore from CNET\u201cWe stumbled across the question of, OK, if AI can build anything, can it build an entire business?\u201d Kotick said in an interview.\nWithin those pastel-colored 2D walls are AI agents working on everything from marketing ideas to a business that brokers exotic fish, and a vast array of products in between.\nThe way these AI agents work is vastly different from something like a Meta Muse or a ChatGPT Dot.\nFor the AI agents toiling away in the digital Towers, it\u2019s a regular Tuesday morning.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-16T20:25:49Z",
+    "source": "CNET"
+  },
+  {
+    "id": "MzI=",
+    "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
+    "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
+    "summary": "The Harry S. Truman Federal Building, headquarters of the U.S. Department of State, is pictured, Oct. 8, 2024, in Washington, D.C.\nThe Harry S. Truman Federal Building, headquarters of the U.S. Department of State, is pictured, Oct. 8, 2024, in Washington, D.C.\nThe Harry S. Truman Federal Building, headquarters of the U.S. Department of State, is pictured, Oct. 8, 2024, in Washington, D.C.\nThe State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.\nAt this point, it\u2019s not clear which State Department systems have been impacted or when they\u2019ll be fully restored.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-17T21:27:32Z",
+    "source": "Abcnews.com"
+  },
+  {
+    "id": "MzM=",
+    "url": "https://www.businessinsider.com/meta-president-put-muse-in-charge-of-daughters-christmas-list-2026-12",
+    "title": "Meta\u2019s president put Muse in charge of her daughter\u2019s Christmas list",
+    "summary": "This holiday season, Meta president Dina Powell McCormick handed Santa Claus duty to Muse, the tech giant's personal AI agent app.\nPowell McCormick told host Maria Bartiromo that she plopped the email into Muse and let it do the shopping.\nIt checked gift wrapping, and it delivered it to my home,\" Powell McCormick said.\nThe Meta president said that Muse is \"giving people hours back.\"\nDuring her interview with Bartiromo, Powell McCormick also talked about how she's advising her children as they enter a workforce being reshaped by AI.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-17T10:09:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MzQ=",
+    "url": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
+    "title": "Tearing Down Defunct Mining Hardware",
+    "summary": "The company is now defunct, which has led [celloza] to work on tearing down the hardware left behind.\nThe item in question is the Rowan Energy SmartMiner\u2014a DIN-rail mounted appliance that packed a Raspberry Pi 4 to run the show and a Waveshare LCD1602 screen.\nIt was designed to measure solar power output and mint \u201cRWN\u201d tokens in turn when installed alongside home photovoltaic systems.\nAfter all, a Raspberry Pi 4 alone is a great bit of kit to have.\nIt\u2019s probably not worth hunting down one of these devices if you don\u2019t already have one; it\u2019s usually just easier to buy a Raspberry Pi 4 off the shelf.",
+    "category": "technology",
+    "bias": "right",
+    "publishedAt": "2026-12-18T06:00:14Z",
+    "source": "Hackaday"
+  },
+  {
+    "id": "Mzc=",
+    "url": "https://makezine.com/article/technology/open-source/open-source-hardware-certifications-for-november-2026/",
+    "title": "Open Source Hardware Certifications for November 2026",
+    "summary": "The Open Source Hardware Association (OSHWA) runs a free program that allows creators to certify that their hardware complies with the community definition of open source hardware.\nWhenever you see the certification logo, you know that the certified hardware meets this standard.\nIn November we added 41 new certifications, from poker chips to wearable health devices and everything in between.\nNFC Poker ChiptuneUID US02872Photo above by Greg Steiert.\nMinusUID FR000032Photo by Luc JonveauxThe Minus is a single-channel, low-cost, open-source, ultrasound pulse-echo platform made to be a workshop badge to get people familiar with ultrasound hardware theory.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-16T18:19:47Z",
+    "source": "Makezine.com"
+  },
+  {
+    "id": "Mzk=",
+    "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+    "title": "Toronto approves one-year data centre moratorium",
+    "summary": "Toronto approves one-year data centre moratoriumAuthor: Joe PeckToronto City Council has voted 22-2 to introduce a one-year moratorium on new hyperscale data centres, making it the largest city in Canada to adopt such a measure.\nThe motion, introduced by Councillor Alejandra Bravo, follows concerns over the environmental impact, water consumption, noise, and electricity demand associated with AI data centres.\nOpponents of further development have also raised concerns about the potential impact on electricity bills in surrounding communities.\nThe decision follows community campaigns across Toronto and Ontario calling for local authorities to pause new AI data centre developments.\nEvelyn Austin, an organiser with Common Horizon Toronto, comments, \u201cThis is a huge win.",
+    "category": "technology",
+    "bias": "left",
+    "publishedAt": "2026-12-16T17:53:23Z",
+    "source": "Dcnnmagazine.com"
+  },
+  {
+    "id": "NDA=",
     "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
     "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes To Find Out",
     "summary": "This question inspired a team co-led by Carolina Cuesta-L\u00e1zaro of the Simons Foundation\u2019s Flatiron Institute and Pavel Izmailov of New York University (NYU) to put AI systems called large language models (LLMs) to the test.\nThey created a game for 16 LLMs, including frontier models from Anthropic\u2019s Claude and OpenAI\u2019s GPT.\nThey fed the LLMs 22 simulated worlds, some of which had laws of physics that differ staggeringly from our own.\nTop-of-the-line, frontier LLMs like Anthropic\u2019s Claude Opus 4.7 and OpenAI\u2019s GPT-5.5 did very well in explaining universes that had simple gravity-like forces.\nOpenAI\u2019s GPT-5.5 came in second with eight worlds solved, and nonproprietary models struggled at the task.",
@@ -250,23 +300,43 @@
     "source": "Simonsfoundation.org"
   },
   {
-    "id": "Mzc=",
-    "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-    "title": "Satellites Can Detect AI Data Center Pollution From Space",
-    "summary": "AI data centers are energy-intensive, and some of them can consume as much energy as a small city.\nSome AI data centers are operating what amounts to private natural gas powerplants with little government oversight or pollution monitoring.\nA team of researchers used satellite data to examine pollution from one of the largest AI data centers in the US.\nThe team monitored the Colossus 2 data data center from August 2025 through August 2026, which is before and after it started operating.\nThe US dominates the building of behind-the-meter natural gas plants for AI data centers, largely because of cheap domestic gas.",
+    "id": "NDE=",
+    "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
+    "title": "FLOSS Weekly Episode 885: Doesn\u2019t Have To Be Terrible",
+    "summary": "This week Jonathan chats with Lukas S\u00e9nicourt about Renart and Sandbox Studio.\nDid you know you can watch the live recording of the show right on our YouTube Channel?\nLet us know, or have the guest contact us!\nIf you\u2019d rather read along, here\u2019s the transcript for this week\u2019s episode.\nPlaces to follow the FLOSS Weekly Podcast: SpotifyRSSTheme music: \u201cNewer Wave\u201d Kevin MacLeod (incompetech.com)Licensed under Creative Commons: By Attribution 4.0 License",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-15T18:05:22Z",
-    "source": "Universe Today"
+    "bias": "lean right",
+    "publishedAt": "2026-12-16T21:00:02Z",
+    "source": "Hackaday"
   },
   {
-    "id": "NjQ=",
-    "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-    "title": "Tell Congress: No ID Checks for Open Models",
-    "summary": "Subject: Please oppose H.R.\n11301, the TRACE Act, as writtenDear [Lawmaker], As your constituent, I am writing to ask you to oppose H.R.\n11301, the TRACE Act, as written.\nThe bill would require sites that host certain AI models to collect a name, country, affiliation, and verified email and phone number before anyone can download one.\nI understand the concern about AI models from foreign adversaries.",
+    "id": "NDQ=",
+    "url": "https://www.nature.com/articles/s41586-026-11372-z",
+    "title": "Reversible lignin stabilization during aqueous alkaline pulping",
+    "summary": "During this alkaline pulping, lignin undergoes degradation through irreversible C\u2013C bond formation, limiting its reactivity and valorization potential5.\nAcidic conditions\u2014used in sulfite pulping and some biomass pretreatments for enzymatic saccharification\u2014lead to similar lignin condensation reactions5.\nf, \u03b2\u2013O\u20134 and aliphatic hydroxyl contents of birch BA\u2013lignin versus propionaldehyde-stabilized AAF lignin and native lignin (retrieved from ref.\nAlthough these processes improve lignin valorization, preserving cellulosic fibres and/or hemicellulose remains challenging under conditions favouring their hydrolysis8,9.\nBoron chemistry could enable aqueous lignin stabilization as boric acid (BA) readily forms esters with diols in water17.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-16T00:00:00Z",
+    "source": "Nature.com"
+  },
+  {
+    "id": "NDU=",
+    "url": "https://www.androidcentral.com/phones/samsung-galaxy/a-shorter-wider-galaxy-z-trifold-2-could-be-how-samsung-spices-up-its-next-foldable",
+    "title": "A shorter, wider Galaxy Z TriFold 2 could be how Samsung spices up its next foldable",
+    "summary": "Click for next articleTL;DR An overseas report claims Samsung is looking to change the display experience for the Galaxy Z TriFold 2.\nThe TriFold 2 could mimic a wide foldable experience with a display that's shorter and wider.\nSamsung discontinued its original TriFold earlier in 2026, and it seems that the TriFold 2 could see a limited number of units produced in 2027.\nA post by The Elec (Korean) claims Samsung is working on changing the overall experience for the Galaxy Z TriFold 2 (via GSMArena).\n(Image credit: Harish Jonnalagadda / Android Central)It was reported that Samsung discontinued its Galaxy Z TriFold back in March after a short stint in the U.S.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-14T16:32:17Z",
-    "source": "Osaidefense.org"
+    "publishedAt": "2026-12-17T17:57:26Z",
+    "source": "Android Central"
+  },
+  {
+    "id": "NzQ=",
+    "url": "https://tech.yahoo.com/ai/breaking-news/article/more-than-200-million-in-stolen-nvidia-chips-recovered-in-california-160434429.html",
+    "title": "More than $200 million in stolen Nvidia chips recovered in California",
+    "summary": "Police recovered more than $200 million worth of Nvidia chips in California after pulling over a tractor-trailer that had been reported stolen.\n(Cheng Xin via Getty Images)Nvidia chips worth more than $200 million were recovered last week from a tractor-trailer that was reported stolen, local police said.\nThe alleged theft comes as Nvidia is under increasing scrutiny over how its chips have ended up in the hands of Chinese companies despite strict export controls on advanced chips.\nNvidia CEO Jensen Huang recently testified on the matter before the House Intelligence and Senate Banking committees in separate hearings.\nHuang later reportedly admitted to two additional affairs with foreign women as part of testimony before the House Intelligence Committee.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-16T16:04:34Z",
+    "source": "Yahoo Entertainment"
   }
 ]
