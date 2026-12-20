@@ -1,86 +1,56 @@
 [
   {
-    "id": "MzU=",
-    "url": "https://www.nature.com/articles/d41586-026-04035-6",
-    "title": "The UN is in turmoil \u2014 here\u2019s how that could harm science",
-    "summary": "It is under this system that the world\u2019s countries come together to discuss science, health and environmental policy.\nIn 2025, the United States sharply cut its UN funding: its total payments to all UN-related organizations dropped from US$14.4 billion in 2024 to $7.1 billion in 2025.\n(Even so, the United States remained the UN\u2019s largest funder that year, with 17% of all government donations).\nIn January, the United States withdrew from 31 UN-related bodies, including the WHO and the IPCC, both of which are facing funding shortfalls.\nOne example is the UNESCO Science Report series, which tracks spending and policy support for science, technology and innovation worldwide.",
+    "id": "MTA=",
+    "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
+    "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
+    "summary": "SynopsisAsian markets rallied as gains in US chip stocks revived optimism about artificial intelligence, lifting South Korean tech shares.\nJapan's shares advanced, and the Kospi climbed 2.1%, led by SK Hynix and Samsung.\nInvestors feared Federal Reserve hikes, volatility and doubts about AI spending's durability.\nOil rose on Middle East tensions, Treasuries steadied and Bitcoin hovered near $44,000 as dealmaking weakened ahead of US data and Micron results.",
     "category": "international",
-    "bias": "left",
-    "publishedAt": "2026-12-16T00:00:00Z",
-    "source": "Nature.com"
+    "bias": "center",
+    "publishedAt": "2026-12-17T00:53:03Z",
+    "source": "Economictimes.com"
   },
   {
-    "id": "NDk=",
-    "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-    "title": "Latvian man jailed for spying on Ukraine supporters for Russia",
-    "summary": "A Latvian security guard has been jailed for eight years and 10 months for spying on behalf of Russia.\nLatvia and neighbouring Nato nations are staunch allies of Ukraine in its war against Russia, which shares a border with the small Baltic states.\nAndrejevs denied knowingly passing information to Russia and claimed his documenting shop visitors had been part of efforts to stop Ukrainian scammers.\nThe Latvian State Security Service says the group was established in 2022 to publish personal details of Latvian politicians, journalists and supporters of Ukraine with the aim of handing this information to Russian intelligence.\nThe war has raised concerns among them about the potential for Russia to seek armed expansion into other former Soviet Union members.",
+    "id": "MTk=",
+    "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
+    "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
+    "summary": "The US auto industry has long argued that the Chinese auto industry is unfairly propped up by the state, which is helping it sell vehicles (and the batteries inside them) at artificially low prices.\nLegislators have focused on national security, arguing that Chinese vehicles could improperly collect data on US drivers.\nA ban on Chinese heavy-duty trucks and buses begins later, in 2032.\nMeanwhile, Chinese auto manufacturers continue their push into Europe, Asia, and Latin America.\nIn Europe, pressure from Chinese sales, along with tariffs and the expense of transitioning to electric vehicles, has led to mass layoffs in the auto industry.",
     "category": "international",
-    "bias": "lean right",
-    "publishedAt": "2026-12-16T22:15:30Z",
+    "bias": "center",
+    "publishedAt": "2026-12-17T19:02:36Z",
+    "source": "Wired"
+  },
+  {
+    "id": "Mzk=",
+    "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
+    "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+    "summary": "Chad on \u2018the front line of the world\u2019s largest displacement crisis\u2019, UN Refugee Agency official warns.\nShare Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN on social mediaHumanitarian needs are mounting in eastern Chad as refugees from neighbouring Sudan continue to arrive as they flee the civil war in Sudan.\nUNHCR, the UN Refugee Agency, praised Chad on Friday, noting that the country has left its borders open despite having taken in tens of thousands of refugees, and called for urgent support to provide aid.\n\u201cPeople continue to arrive from Sudan in desperate need of protection and assistance, yet humanitarian resources are falling dangerously short,\u201d he said.\n\u201cChad remains on the front line of the world\u2019s largest displacement crisis,\u201d Leis Garcia warned in a statement.",
+    "category": "international",
+    "bias": "lean left",
+    "publishedAt": "2026-12-18T20:47:38Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NDY=",
+    "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development",
+    "title": "Beyond the journey: Why migrants matter for MENA\u2019s development",
+    "summary": "On International Migrants Day, we must recognise migrants\u2019 contributions to development and the importance of protecting their rights.\nShare Beyond the journey: Why migrants matter for MENA\u2019s development on social mediaWhen we talk about migration in the Middle East and North Africa, the conversation too often focuses on the journey.\nBut on this International Migrants Day, the theme \u201cBeyond the Journey\u201d asks us to look further: at what migrants do, what they create and what they contribute once the journey itself is no longer the headline.\nA new IOM regional report, Why Migrants Matter for Development, provides compelling evidence of this contribution.\nOn International Migrants Day, we need to change the story we tell about migration.",
+    "category": "international",
+    "bias": "lean left",
+    "publishedAt": "2026-12-18T06:04:55Z",
+    "source": "Al Jazeera English"
+  },
+  {
+    "id": "NTQ=",
+    "url": "https://www.bbc.co.uk/news/articles/cm9d77zz319xo",
+    "title": "Taxi driver accused of spying on Foreign Office staff for Iran to face trial",
+    "summary": "A taxi driver accused of using his job as cover to spy on Foreign Office staff on behalf of Iran will go on trial next year.\nSiavash Rastinifard, from Borehamwood, Hertfordshire, is accused of engaging in conduct likely to assist the Iranian intelligence service between 1 May 2025 and 31 March 2026.\nThe 45-year-old appeared via video link at the Old Bailey where Mrs Justice Cheema-Grubb set a date for a six-week trial in October.\nOriginally from Iran, Rastinifard became a British citizen in 2018.\nA plea hearing was set for May and a provisional trial date given for 18 October at Bristol Crown Court.",
+    "category": "international",
+    "bias": "center",
+    "publishedAt": "2026-12-18T11:41:44Z",
     "source": "BBC News"
   },
   {
-    "id": "NTY=",
-    "url": "https://www.yahoo.com/news/world/articles/witkoff-kushner-expected-belarus-final-081320810.html",
-    "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
-    "summary": "KYIV, Ukraine (AP) \u2014 Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 \u2014 the biggest such swap of the nearly 5-year-old war.\nAdvertisement AdvertisementAdvertisement AdvertisementThe deal for the exchange came in the latest round of talks involving Russia, Ukraine and U.S. envoys in Abu Dhabi in November.\nThe details were announced Dec. 11 after a call between U.S. President Donald Trump and Russian President Vladimir Putin.\nTrump said the two leaders arranged for a total exchange of 3,404 prisoners, half from Russia and half from Ukraine.\nIt was the first publicly reported trip by Witkoff and Kushner to Belarus, which borders Russia and Ukraine.",
-    "category": "international",
-    "bias": "center",
-    "publishedAt": "2026-12-16T08:13:20Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "NTc=",
-    "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
-    "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
-    "summary": "Ukrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nUkrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nUkrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nUkrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nAbout 3,400 people -- split between Russian and Ukrainian prisoners -- were expected to be released in the exchange, according to Kushner.",
-    "category": "international",
-    "bias": "lean right",
-    "publishedAt": "2026-12-16T10:05:30Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "NTg=",
-    "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court",
-    "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-    "summary": "Mahdawi, a Columbia University student, faces the full bench of the 2nd US Circuit Court of Appeals as he fights deportation under Trump.\nShare Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court on social mediaRain drums against the windows of the cabin Palestinian activist Mohsen Mahdawi built in the leafy hinterland of Vermont, in the northeastern United States.\nThis time, however, he is facing all 13 active judges on the 2nd US Circuit Court of Appeals.\nWessler is also a member of the legal team representing Mahdawi as he challenges his detention in federal court.\n\u201cIt\u2019s really important that I go so they see me as a human being,\u201d Mahdawi told Al Jazeera.",
-    "category": "international",
-    "bias": "left",
-    "publishedAt": "2026-12-16T00:55:37Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTk=",
-    "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
-    "title": "How is Sudan\u2019s war testing regional alliances?",
-    "summary": "Share How is Sudan\u2019s war testing regional alliances?\non social mediaEgypt has warned that Sudan\u2019s war could spread beyond its borders after the Sudanese army reported a military build-up inside neighbouring Ethiopia.\nEgypt has backed Sudan\u2019s army, while the Sudanese government has accused Ethiopia of providing military and logistical assistance to the RSF.\nCould Sudan\u2019s war become a regional conflict?\nEgypt and the UAE have participated in diplomatic efforts to end Sudan\u2019s war alongside the United States and Saudi Arabia, despite their differing positions on the conflict.",
-    "category": "international",
-    "bias": "center",
-    "publishedAt": "2026-12-16T00:11:02Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NjE=",
-    "url": "https://abcnews.com/Politics/trump-administrations-top-economic-diplomat-jacob-helberg-stepping/story?id=139020827",
-    "title": "Trump administration\u2019s top economic diplomat Jacob Helberg stepping down: First to ABC",
-    "summary": "Undersecretary of State for Economic Affairs Jacob Helberg, a key player in the State Department\u2019s push to technologically outcompete China, said he plans to leave the Trump administration in early January 2027.\nHelberg has served as the U.S.\u2019s top economic diplomat since January 2025, acting as a trusted adviser to Secretary of State Marco Rubio on matters including emerging technologies, bilateral trade and supply chain security.\nDuring his time at the State Department, Helberg spearheaded the creation of Pax Silica -- an economic-security initiative aimed at protecting access to critical minerals vital to the manufacturing of advanced technologies by reducing dependence on China.\n\"Serving the United States of America has been the honor of a lifetime.\u201dBefore joining the Trump administration, Helberg was senior adviser to Palantir Technologies CEO Alex Karp.\nHe also served as a commissioner of the U.S.-China Economic and Security Review from 2022 to 2024.",
-    "category": "international",
-    "bias": "center",
-    "publishedAt": "2026-12-17T23:23:24Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "NjI=",
-    "url": "https://uk.news.yahoo.com/g20-takeaways-boost-russia-warm-214802946.html",
-    "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
-    "summary": "Asked by CNN on Tuesday whether he thought Russia had invaded Ukraine, Witkoff declined to answer.\nAdvertisement AdvertisementAdvertisement Advertisement\"Isolation of Russia in process,\" the Russian Embassy in Kenya captioned the photos on X, adding the face-in-clouds emoji.\nXi reiterated China's willingness to cooperate with the US but did not announce new agreements between the two countries.\nHe highlighted a China-led AI coalition involving dozens of countries, part of Beijing's efforts to expand its global influence over AI governance.\nTHE G20, TRUMP'S WAYOne of Trump's favorite songs \u2014 Frank Sinatra's \"My Way\" \u2014 could have been the soundtrack to his hosting of the G20 summit this week.",
-    "category": "international",
-    "bias": "left",
-    "publishedAt": "2026-12-16T03:28:40Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "NjM=",
+    "id": "NTU=",
     "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
     "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
     "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid war escalation.\nShare Qatar continuing mediation efforts between US and Iran, prime minister says on social mediaQatar says it is continuing mediation efforts between the United States and Iran, in coordination with regional and international partners, in an effort to keep dialogue open and find a way to end the war on all fronts.\nIn an interview with the Qatar News Agency (QNA) on Friday, Qatari Prime Minister and Foreign Affairs Minister Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani called on all sides to exercise maximum restraint to ease tensions and prevent a new wave of escalation in the region.\n\u201cDialogue is the only path to sustainable solutions for all regional and international crises,\u201d Sheikh Mohammed said.\nIn August, Sheikh Mohammed held meetings in Tehran to discuss key issues including the future of the Strait of Hormuz.",
@@ -90,7 +60,7 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "NjU=",
+    "id": "NTY=",
     "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations",
     "title": "Iranian FM visits western Africa to build trade and security relations",
     "summary": "Sahel region countries are changing their alliances with Western powers.\nThose three nations are in the Sahel region.\nAll have military governments, and their relations with traditional Western powers have been souring.\nSo, despite the international blockade and sanctions against Tehran, is it still business as usual on the trade front?\nPresenter: Rob MathesonGuests:Hassan Ahmadian \u2013 Associate professor, University of TehranOvigwe Eguegu \u2013 Policy analyst, Development ReimaginedEric Lob \u2013 Associate professor, Florida International University",
@@ -100,33 +70,13 @@
     "source": "Al Jazeera English"
   },
   {
-    "id": "Njk=",
-    "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
-    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "summary": "The Cuban government has said it is releasing more than 700 prisoners to coincide with the Christmas holidays, as part of an ongoing process brokered with the US and the Vatican.\nThe Caribbean nation's Foreign Ministry said 709 people had been granted presidential pardons before the end of their sentence, marking the third round of releases this year.\nCuba's Foreign Ministry did not provide a timeline for the releases but said has previously said individuals will \"receive their respective benefits gradually\".\nRecent early releases of prisoners come after an agreement struck with the US and the Vatican last year amid pressure from the Trump administration.\nThe Cuban Foreign Ministry claimed that more than 11,000 prisoners had benefitted from early release since 2011.",
-    "category": "international",
-    "bias": "right",
-    "publishedAt": "2026-12-16T17:45:34Z",
-    "source": "BBC News"
-  },
-  {
-    "id": "NzE=",
-    "url": "https://www.channelnewsasia.com/singapore/pm-wong-canada-megaspeed-goodwill-trust-6724561",
-    "title": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong",
-    "summary": "SINGAPORE: Singapore continues to enjoy \"considerable goodwill and trust\" associated with its high standing among its international partners amid the ongoing investigations into Megaspeed, Prime Minister Lawrence Wong said on Thursday (Dec 17).\nSingapore's ability to navigate a range of challenges in 2026 while keeping its economy resilient and strengthening international partnerships, should also give the country confidence going into the new year, he added.\nSpeaking to the media in Ottawa at the end of his trip to the United States and Canada, Mr Wong said the government takes the potential impact of the Megaspeed saga on Singapore's reputation as a trusted international business and technology hub seriously.\n\"From my interactions with many partners during these last few days, I would say there is still considerable goodwill and trust associated with Singapore's high standing,\" said Mr Wong, who is also Singapore's finance minister.\n\"And that's something that ... we do not take for granted, and we must continue to work very hard to uphold our reputation, our standing, and the trust that our partners have in Singapore.",
-    "category": "international",
-    "bias": "lean left",
-    "publishedAt": "2026-12-18T04:00:19Z",
-    "source": "CNA"
-  },
-  {
-    "id": "NzM=",
-    "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back",
-    "title": "Trump\u2019s G20 photo lineup sparks debate as UK\u2019s Burnham put at the back",
-    "summary": "In the Group of 20 summit\u2019s \u201cfamily photo\u201d, United States President and host Donald Trump stands front and centre while longstanding ally British Prime Minister Andy Burnham stands at the back.\nUS-UK relations run much deeper than the interpersonal relationship between the president and prime minister,\u201d Mumford told Al Jazeera.\nSpecial relationshipThe idea of a \u201cspecial relationship\u201d between the US and the UK was popularised by World War II-era Prime Minister Winston Churchill.\nFrom former Conservative Prime Minister Boris Johnson to current Labour Prime Minister Burnham, British leaders have entrenched Ukraine support as part of their foreign policy.\nTrump justified this on the grounds that Russia is a member of the G20 and Ukraine is not,\u201d she said.",
+    "id": "NTg=",
+    "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages",
+    "title": "\u2018My son struggles to breathe\u2019: Sudan\u2019s displaced face medicine shortages",
+    "summary": "Khartoum, Sudan \u2013 Life is gradually returning to Sudan\u2019s capital, Khartoum, as residents make their way back to homes they were forced to leave behind amid the country\u2019s bloody civil war.\nAt the same time, even getting water for drinking and daily use had become extremely difficult,\u201d she tells Al Jazeera.\n\u201cSometimes my son struggles to breathe at night, and I have to give him different medications to help him.\nThe war has left people facing increasingly difficult economic circumstances, while medicine prices continue to rise,\u201d she says.\nInflation has also pushed up the cost of transporting and distributing medicines, making it harder to reach displaced people across Sudan.",
     "category": "international",
     "bias": "left",
-    "publishedAt": "2026-12-16T07:24:57Z",
+    "publishedAt": "2026-12-19T06:52:02Z",
     "source": "Al Jazeera English"
   }
 ]

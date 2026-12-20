@@ -14,6 +14,18 @@
   {
     "article": {
       "id": "MQ==",
+      "url": "https://www.cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems/",
+      "title": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks",
+      "summary": "Reports began in early December, with media outlets reporting that more than a dozen state unemployment and insurance systems had gone down due to AI-powered cyberattacks.\nAnd the problems are ongoing, as some state unemployment systems are still down and benefits are in limbo.\nIf you\u2019re worried about your state\u2019s unemployment website status, job claims or unemployment payments, visit your state agency\u2019s website.\nSome unemployment systems are functioning normally, like Pennsylvania, which had some recent technical issues due to new security updates.\n\u201cThere is obviously a lot of pressure to get these unemployment systems back online, but agencies also need to understand what may have changed while attackers had access,\u201d McCurdy said.",
+      "category": "technology",
+      "bias": "right",
+      "publishedAt": "2026-12-18T19:55:02Z",
+      "source": "CNET"
+    }
+  },
+  {
+    "article": {
+      "id": "Mg==",
       "url": "https://finance.yahoo.com/economy/policy/article/trump-is-disappointed-in-fed-chairman-warsh-so-far-210009721.html",
       "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
       "summary": "President Trump on Thursday expressed frustration with the Federal Reserve for raising interest rates, saying he's disappointed in Fed Chairman Kevin Warsh.\n\"They're highly political,\" Trump said of the Fed during an interview at the America Business Forum in Miami.\nEven with Warsh at the helm, the president said, \"Well, I'm disappointed so far, but let's see what happens.\"\nInterest rate policy was a central point of friction between Trump and former Fed Chair Jerome Powell, whom Trump originally nominated in 2017.\nPowell said it was an excuse because Trump didn't like the Fed's monetary policy path.",
@@ -25,67 +37,7 @@
   },
   {
     "article": {
-      "id": "Mg==",
-      "url": "https://www.businessinsider.com/banks-cybersecurity-ai-warnings-2026-12",
-      "title": "The drumbeat of banking cyberattack warnings is getting louder",
-      "summary": "Since the beginning of December, Central Bank leaders, a Prime Minister, research institutions, and banking executives have all sounded the alarm that AI could make financial attacks faster and easier to carry out.\nFor customers, a banking cyberattack could temporarily halt payments or cash withdrawals.\nThe firm said it found evidence of AI-agent intrusions involving 10 banks and 16 payment companies since September.\nWhenever the Central Bank's governors asked executives about inflation or the economy, \"they would immediately turn the discussion around to cyber,\" he said, per a Fed transcript.\nOn Tuesday, Tiff Macklem, the Governor of Canada's Central Bank, said people should keep cash on hand to prepare for outages, according to Bloomberg.",
-      "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T21:12:31Z",
-      "source": "Business Insider"
-    }
-  },
-  {
-    "article": {
       "id": "Mw==",
-      "url": "https://finance.yahoo.com/markets/article/trump-on-nvidia-and-jensen-huang-i-dont-want-to-preside-over-a-depression-115024938.html",
-      "title": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'",
-      "summary": "President Trump believes no Jensen Huang powering the AI boom at Nvidia (NVDA) would equate to a potential US depression.\nI don't want to be Herbert Hoover \u2026 I don't want to preside over a depression,\" Trump told journalists late Tuesday at the G20 meeting.\nTrump says he is worried that Huang being out of Nvidia would risk of him taking his AI skillset to China.\nNvidia stock rose more than 2% on Wednesday.\nCEO Jensen Huang admitted to an affair with Alice Huang, an alleged Chinese spy and Megaspeed exec in mid-November.",
-      "category": "technology",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T11:50:24Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "NA==",
-      "url": "https://readwrite.com/massachusetts-high-court-unanimously-upholds-injunction-against-kalshi-sports-contracts/",
-      "title": "Massachusetts high court unanimously upholds injunction against Kalshi sports contracts",
-      "summary": "Massachusetts' top court has ruled that Kalshi needs a state sportsbook license to offer sports event contracts, rejecting its argument that federal swaps law protects it.\nThis is the first time a state\u2019s highest court has upheld an order like this against a prediction market.\nWhen the lower court ruled in January 2026, the AG\u2019s office said Kalshi had never sought or held a Massachusetts sports wagering license.\nCourt rejects Kalshi\u2019s claim that sports contracts are federal swapsKalshi\u2019s central defense was that its sports contracts are swaps that only the CFTC can regulate.\nEven if they were, the federal swaps law contains no clear statement from Congress overriding state regulation of sports gambling.",
-      "category": "economics",
-      "bias": "right",
-      "publishedAt": "2026-12-16T09:38:31Z",
-      "source": "ReadWrite"
-    }
-  },
-  {
-    "article": {
-      "id": "NQ==",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "It\u2019s a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nThe company has widely publicized its hopes to make AI agents frictionless, allowing people to integrate the products and tools they use every day.\nSottiaux envisions AI agents that people use in actuality, not just in theory, to handle emails, order meals, book travel, and shop.\nOpenAI has been marshalling compute resources to debut AI tools for personal work \u2014 namely, OpenAI\u2019s newest AI agents, Dots \u2014 as well as for large enterprise clients.\nThroughout the year, lawsuits accused AI labs\u2019 models of contributing to wrongful death, coaching minors to harm themselves, and more.",
-      "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T16:34:02Z",
-      "source": "The Verge"
-    }
-  },
-  {
-    "article": {
-      "id": "Ng==",
-      "url": "https://www.businessinsider.com/allstate-insurance-ai-cyberattacks-service-tech-outages-2026-12",
-      "title": "Allstate points the finger at AI-driven cyberattacks for service outages",
-      "summary": "The Allstate Corporation said last month's service outages were in response to suspected AI-fueled cyberattacks.\nAround that time, a wave of tech outages hit customers on several fronts, from banks to flights.\n\"As part of its response process, the Company took applications offline and suspended access to certain systems,\" Allstate Corporation says in the filing.\nAllstate said it took steps to ensure that customers affected by the service outages wouldn't lose coverage or incur late fees.\nUnfortunately, this required rolling outages of operating systems, some of which support customer service.\"",
-      "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T15:28:18Z",
-      "source": "Business Insider"
-    }
-  },
-  {
-    "article": {
-      "id": "Nw==",
       "url": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
       "title": "US Population Barely Grew in 2026 As Immigration Hit a Historic Low",
       "summary": "America's population barely grew in 2026 as immigration into the country hit a historic low.\nNet international migration hit a historic low, with the population losing around 28,000 more people who moved to other countries than moved in from outside the US.\n\"Longer term, lower immigration hurts US productivity growth because immigrants have historically contributed significantly to innovation and entrepreneurship.\"\nIn total, according to the Census Bureau, 17 states saw their populations fall \u2014 up from just five in the year prior.\nBrookings estimated that lower net international migration numbers could drag down the country's GDP.",
@@ -97,19 +49,19 @@
   },
   {
     "article": {
-      "id": "OA==",
-      "url": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349",
-      "title": "Retail sales flatten in November from October as shoppers spent less on gas",
-      "summary": "Retail sales were unchanged in November after posting a revised 0.3% increase in October, according to the Commerce Department\u2019s report Wednesday.\nExcluding gas stations, retail sales rose 0.5% in November.\nGas prices have fallen 11% since last month, but a gallon still costs about 50 cents more than it did at this time last year, according to AAA.\nConsumer prices rose 3.7% in November from a year earlier, while average hourly pay fell 0.7% after adjusting for inflation, the Labor Department reported last week.\nSales at furniture and home furnishings stores rose 0.5%, while electronics and appliance stores saw a 1.1% increase.",
-      "category": "economics",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T14:04:43Z",
-      "source": "Abcnews.com"
+      "id": "NA==",
+      "url": "https://finance.yahoo.com/markets/article/why-your-christmas-tree-may-cost-more-this-year-2026s-record-diesel-prices-154636602.html",
+      "title": "Why your Christmas tree may cost more this year: 2026's record diesel prices",
+      "summary": "And though diesel prices may have eased slightly from record highs recently, Mudflap calculates they're still up 53% from $2.34 a year ago.\nThe average tree in the contiguous United States rides about 1,540 miles by truck from farm to consumer.\nMudflap's modeled that the national average cost of diesel to transport a single Christmas tree, excluding Alaska and Hawaii, rose to $3.59.\nThe Real Christmas Tree Board says 91% of surveyed US wholesale growers don't plan to raise wholesale prices, up from 84% in 2025.\nAnd the American Christmas Tree Association, a nonprofit representing artificial tree retailers and manufacturers, says sellers have absorbed higher costs.",
+      "category": "environment",
+      "bias": "left",
+      "publishedAt": "2026-12-18T15:46:36Z",
+      "source": "Yahoo Entertainment"
     }
   },
   {
     "article": {
-      "id": "OQ==",
+      "id": "NQ==",
       "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
       "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
       "summary": "She covers smart home, IoT, and connected tech, and has written previously for Wirecutter, Wired, Dwell, BBC, and US News.\nAt CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history.\nImage: Dreame KoreaThe news follows mounting reports that Dreame is facing significant financial trouble after announcing a major expansion into several new businesses, including a big push into the US market.\nFurther reporting indicates a Dreame subsidiary has had more than 50 million yuan (about $7.5 million) of equity frozen.\nLast week Dreame told 21st Century Business Herald that the freezes were part of normal judicial procedures and don\u2019t \u201cdirectly affect the daily operations of the relevant companies,\u201d according to a machine translation.",
@@ -121,31 +73,31 @@
   },
   {
     "article": {
-      "id": "MTA=",
-      "url": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves",
-      "title": "Why has Australia sold half of its gold reserves?",
-      "summary": "Share Why has Australia sold half of its gold reserves?\nThe Reserve Bank of Australia (RBA) has sold approximately half of its gold reserves, raising billions of dollars as it moves to increase its foreign currency holdings, it announced on Tuesday.\nOn Tuesday, the RBA said it had sold 36 metric tonnes, or about half, of its gold reserves.\nHowever, Kent stressed that the decision to reduce gold holdings has not been driven by what the gold price is likely to do in the future.\nThe Australian central bank\u2019s decision runs counter to a broader international trend of central banks increasing their exposure to gold.",
+      "id": "Ng==",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "summary": "The decision took Japan\u2019s borrowing costs to their highest since April 1995, when the BOJ lowered its key rate from 1.75 percent to 1 percent.\n\u201cRegarding the outlook, Japan\u2019s economy is expected to continue growing moderately.\nShigeto Nagai, head of Japan economics at Oxford Economics, said he expects the BOJ to hike rates again next year.\nWhile Japan\u2019s economy has emerged from stagnation in recent years, its recovery has been fragile.\n\u201cAnother 25-basis-point rate hike to 1.75 percent in 2027 is possible, particularly if the yen remains weak.",
       "category": "economics",
       "bias": "lean left",
-      "publishedAt": "2026-12-16T14:34:41Z",
+      "publishedAt": "2026-12-18T08:44:43Z",
       "source": "Al Jazeera English"
     }
   },
   {
     "article": {
-      "id": "MTE=",
-      "url": "https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants",
-      "title": "Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants",
-      "summary": "A new report reveals that Samsung Foundry, the company's chip-manufacturing subsidiary, has joined Google's Axion 3-LPU server processor roadmap and could contribute to the chipset's development.\nAccording to the outlet, which gathered information from a Samsung Securities report based on Counterpoint Research findings, Samsung's second-gen 2nm GAA process nodes will spearhead the development of Google's Axion 3-LPU chipset.\nLatest Videos From Android Central Watch full video here:The Korean tech giant would take over from Global Unichip Corp (GUC), which is currently responsible for designing Google's Axion 2 and Axion 3 chips.\nIf Samsung adds Google to that list, it could seriously help boost its revenue on the production and development side.\nMake sure to set Android Central as a preferred source in Google Search to stay up-to-date on our latest news, reviews, features, and more.",
+      "id": "Nw==",
+      "url": "https://readwrite.com/new-jersey-online-casino-win-rises-8-5-in-november-as-sports-betting-revenue-falls-56-3/",
+      "title": "New Jersey online casino win rises 8.5% in November as sports betting revenue falls 56.3%",
+      "summary": "Internet gaming win was the only New Jersey segment to grow in November 2026, and it made up more than half of monthly gross gaming revenue for only the second time on record.\nOnline casino win was the only segment that grew from a year earlier.\niGaming made up more than half of the month\u2019s gross gaming revenue.\nOnline casino revenue has beaten brick-and-mortar revenue in 10 of the last 12 months.\nhttps://t.co/4bWMo1ZbIz \u2014 Attorney General Jennifer Davenport (@NewJerseyOAG) December 18, 2026The figures show how much New Jersey now depends on online casino revenue.",
       "category": "technology",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T14:42:20Z",
-      "source": "Android Central"
+      "bias": "center",
+      "publishedAt": "2026-12-19T07:18:37Z",
+      "source": "ReadWrite"
     }
   },
   {
     "article": {
-      "id": "MTI=",
+      "id": "OA==",
       "url": "https://www.bgr.com/2343549/how-much-would-it-cost-buy-solar-panels-2010-vs-2026/",
       "title": "How Much Would It Cost To Buy Solar Panels In 2010 Vs. 2026?",
       "summary": "If you wanted solar panels for your home in 2010, an installed system would have cost you around $6.90 per watt.\nSo now may be the better time to invest in solar, as long as you avoid the common mistakes homeowners make with solar panels.\nAdjusting for inflation, the $6.90 you would have paid in 2010 would cost you around $10.63 per watt in 2026 dollars.\nToday, you can buy individual solar panels or entire systems for your home.\nFor 20 of SunGoldPower's 450 W monocrystalline PERC solar panels, you're looking at around $5,500 \u2014 in the neighborhood of $0.63 per watt.",
@@ -157,11 +109,23 @@
   },
   {
     "article": {
-      "id": "MTM=",
+      "id": "OQ==",
+      "url": "https://www.cnet.com/home/internet/tp-link-arqorem-fcc-router-ban-new-name/",
+      "title": "Can a New Name Get TP-Link Past the FCC\u2019s Router Ban?",
+      "summary": "After a tumultuous couple of years, TP-Link Systems is rebranding to draw a hard line between its US operations and its Chinese origins.\nThe TP-Link name will still be used on its Wi-Fi routers, and the Tapo, Omada and Aginet brands will be used for other Arqorem products.\nInvestigators at the Departments of Commerce, Defense and Justice all opened probes into TP-Link routers in 2024 due to possible ties to Chinese cyberattacks and predatory pricing.\nBefore Now Company name TP-Link Systems Arqorem Router brand TP-Link TP-Link (unchanged) Other brands Tapo, Omada, Aginet Tapo, Omada, Aginet (unchanged) Can sell new router models in US?\nIn October 2024, two months after members of the House Select Committee called for an investigation into TP-Link routers, the company split into two: TP-Link Technologies and TP-Link Systems.",
+      "category": "technology",
+      "bias": "center",
+      "publishedAt": "2026-12-18T21:06:55Z",
+      "source": "CNET"
+    }
+  },
+  {
+    "article": {
+      "id": "MTA=",
       "url": "https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
       "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
       "summary": "SynopsisAsian markets rallied as gains in US chip stocks revived optimism about artificial intelligence, lifting South Korean tech shares.\nJapan's shares advanced, and the Kospi climbed 2.1%, led by SK Hynix and Samsung.\nInvestors feared Federal Reserve hikes, volatility and doubts about AI spending's durability.\nOil rose on Middle East tensions, Treasuries steadied and Bitcoin hovered near $44,000 as dealmaking weakened ahead of US data and Micron results.",
-      "category": "economics",
+      "category": "international",
       "bias": "center",
       "publishedAt": "2026-12-17T00:53:03Z",
       "source": "Economictimes.com"
@@ -169,59 +133,107 @@
   },
   {
     "article": {
-      "id": "MTQ=",
-      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-      "title": "Governor Kehoe Signs Executive Order Declaring a State of Emergency to Further Defend Missourians Against Cyber Attacks",
-      "summary": "Today, in light of recent artificial intelligence (AI)-driven cybersecurity incidents that have impacted public and private sector networks nationwide, Governor Mike Kehoe issued Executive Order 26-23, declaring a State of Emergency and directing the State of Missouri\u2019s Office of Cyber Security to evaluate all steps and resources necessary to defend Missouri\u2019s critical cyber infrastructure against evolving threats.\n\u201cThe State of Missouri\u2019s Office of Cyber Security is recognized as a national leader and has a proven track record of successfully defending against cyber threats,\u201d said Governor Kehoe.\n\u201cHowever, as cyber threats grow more sophisticated and more relentless, we cannot afford to be reactive.\n\u201cWe have to act now to protect our systems from disruption and potential catastrophic failure and continue to maintain the delivery of critical services to Missourians.\nThe Missouri Department of Labor & Industrial Relations continues to work around the clock with the Office of Cyber Security to implement security enhancements.",
+      "id": "MTE=",
+      "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+      "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+      "summary": "The company will try to catch both stages, or sections, of Starship on its next flight, scheduled as soon as Sunday, Dec. 20, pending regulatory approval.\nFlight 16 follows last month's Flight 15, when SpaceX caught the Starship upper stage with the Mechazilla tower for the first time.\nThe SpaceX Starship 42 and Super Heavy v3 Booster 22 lift off on its 15th test flight from the SpaceX launch complex in Starbase, Texas, on Nov. 13, 2026.\nWilliam Blair analyst Louie DiPalma called the abort a \"footnote in an otherwise historic mission,\" adding that the Starship catch \"will take the throne for the most famous catch in history from Willie Mays 1954 World Series catch.\"\nGautam reiterated his Buy rating and $224 price target, arguing SpaceX's goal of one Starship launch a day in the second half of 2027 may be ambitious, but rivals remain years behind.",
       "category": "technology",
-      "bias": "right",
-      "publishedAt": "2026-12-16T19:22:42Z",
-      "source": "Mo.gov"
+      "bias": "center",
+      "publishedAt": "2026-12-18T17:05:42Z",
+      "source": "Yahoo Entertainment"
+    }
+  },
+  {
+    "article": {
+      "id": "MTI=",
+      "url": "https://www.businessinsider.com/mercor-gig-worker-pay-issues-google-anthropic-project-pause-hack-2026-12",
+      "title": "'Mercor, where is my money?' Gig workers unload on Slack after AI training pay snafu",
+      "summary": "In some cases, Slack messages reviewed by Business Insider show, workers said their payouts were abruptly reduced to $0.\nIn recent days, workers on a Mercor project named \"Dawn\" have flooded its internal Slack, saying they've been stiffed.\nTwo contractors on the project also told Business Insider in interviews that they are each owed hundreds of dollars.\nIn addition, Mercor paused several sub-projects on Project Dawn, including ones in software engineering and finance, a screenshot shows.\nA Mercor spokesperson said the company changed its payment structure for Project Dawn, resulting in some workers receiving inaccurate payments in this cycle.",
+      "category": "technology",
+      "bias": "lean left",
+      "publishedAt": "2026-12-18T13:22:11Z",
+      "source": "Business Insider"
+    }
+  },
+  {
+    "article": {
+      "id": "MTM=",
+      "url": "https://www.businessinsider.com/walmart-connect-courting-advertisers-with-new-creator-pilot-program-2026-12",
+      "title": "Walmart is tapping creators to help it get a bigger slice of ad budgets",
+      "summary": "Walmart wants to take a bigger bite of advertisers' budgets by tapping social media creators.\nThe retail giant is piloting Walmart Creator for Advertisers, which links its Walmart Connect ad business with its creator network, Business Insider exclusively learned.\n\"Creators are a big part of advertisers' plans,\" said Khurrum Malik, VP of Business and Product Marketing at Walmart Connect.\nRetail media networks promise to prove sales results by matching ad exposures to purchases in stores and online.\nOther major retail media players, such as Amazon and Target, have already integrated creators into their ad platforms in similar ways.",
+      "category": "technology",
+      "bias": "center",
+      "publishedAt": "2026-12-17T13:00:01Z",
+      "source": "Business Insider"
+    }
+  },
+  {
+    "article": {
+      "id": "MTQ=",
+      "url": "https://www.businessinsider.com/amazon-ceo-backers-of-socialist-policies-cant-show-theyve-worked-2026-12",
+      "title": "Amazon\u2019s CEO says backers of socialist policies can't name a place where the approach worked",
+      "summary": "Amazon CEO Andy Jassy said that people pushing for more socialist policies can't seem to name an example of where the approach has worked.\nJassy then pointed to a New York City delivery bill backed by Mayor Zohran Mamdani that Amazon has lobbied hard against.\n\"What are we trying to solve in New York City?\"\nHe argued that drivers already earn more than $24 an hour, that Amazon's van technology makes deliveries safer, and that \"customers love the experience in New York City.\"\nIn an X post last month, the New York City mayor urged the bill to pass.",
+      "category": "economics",
+      "bias": "left",
+      "publishedAt": "2026-12-17T17:28:14Z",
+      "source": "Business Insider"
     }
   },
   {
     "article": {
       "id": "MTU=",
-      "url": "https://www.nature.com/articles/d41586-026-04032-9",
-      "title": "How the oil crisis is reshaping the electric-vehicle transition",
-      "summary": "Affordable mobility for all: why we need smaller, cheaper electric vehiclesBut this oil crisis differs from those before it.\nToday, consumers have another choice: they can stop buying petrol and diesel cars and switch to electric vehicles (EVs), including battery EVs and plug-in hybrid EVs.\nFor example, since the Strait of Hormuz closed in late February, purchases of Chinese EVs have surged in Europe, Latin America, Oceania and Southeast Asia (see Supplementary Information).\nIsolate domestic EV marketCountries adopting an \u2018isolation\u2019 approach develop or maintain domestic EV manufacturing capabilities while reducing dependence on Chinese EV supply networks.\nSuch an isolationist approach can preserve domestic manufacturing capacity and reduce certain geopolitical dependencies in the short term.",
-      "category": "environment",
+      "url": "https://finance.yahoo.com/markets/article/tiktok-fined-billions-by-the-eu-over-addictive-design-155703144.html",
+      "title": "TikTok fined billions by the EU over 'addictive' design",
+      "summary": "On Thursday, the European Commission fined the platform a record 1.91 billion euros (approximately $2.04 billion) under the Digital Services Act (DSA), the largest penalty ever issued under the online protection law.\nThe commission argued that TikTok failed to weigh the harmful impact of its \"addictive design\" on young people and vulnerable adults.\n\"The app functions like a slot machine,\" Henna Virkkunen, an executive vice president of the European Commission, said in a statement.\nTikTok, which has 189 million EU users, must disable key addictive features, implement effective screen-time breaks, and prevent minors from using the service at night.\nOn Dec. 16, Meta (META) began rolling out new teen safety tools \u2014 with safeguards similar to the EU protections \u2014 in participating US states.",
+      "category": "technology",
       "bias": "left",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature.com"
+      "publishedAt": "2026-12-17T15:57:03Z",
+      "source": "Yahoo Entertainment"
     }
   },
   {
     "article": {
       "id": "MTY=",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
-      "summary": "Is a London-based reporter at The Verge covering all things AI and a Senior Tarbell Fellow.\nFour states are suing some of the world\u2019s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.\nThe states accuse AI companies of knowingly creating dangerous products without adequate safeguards to protect the public.\nThe lawsuit also accuses the AI companies of negligence, violating federal child privacy law, and public nuisance.\nDespite repeated calls to slow the pace of frontier AI development, there are few, if any, binding constraints on what AI companies can build, and little public visibility into the capabilities or risks of the models being developed behind closed doors.",
+      "url": "https://www.androidcentral.com/apps-software/ai/gemini-agent-now-available",
+      "title": "Google's most powerful Gemini upgrade yet is now rolling out for free",
+      "summary": "Click for next articleTL;DR Google's new Gemini agent is widely rolling out to free users in the US, Canada, Australia, and South Korea.\nEarlier this week, the company introduced a new Gemini agent that brings many of these capabilities together in a single experience.\nAnd now, the new Gemini agent is becoming more widely available.\nUnlike regular Gemini chats, where you'd typically start a new conversation for different topics, the Gemini agent keeps everything in one ongoing conversation.\nOne of the biggest differences between the new Gemini agent and the regular Gemini experience is that the agent can proactively bring things to your attention without you having to ask.",
       "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T13:13:06Z",
-      "source": "The Verge"
+      "bias": "lean left",
+      "publishedAt": "2026-12-17T12:33:00Z",
+      "source": "Android Central"
     }
   },
   {
     "article": {
       "id": "MTc=",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely.\nThe setting can be found as an \u201cEnable generative AI features\u201d toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\nThis update follows growing transparency issues surrounding how images and videos are made or edited using generative AI tools like those in Adobe\u2019s creative suite, with people and online platforms finding it increasingly difficult to distinguish between authentic content and AI fakery.\nImage: AdobeTurning the setting off will disable features like Generative Fill and Generative Expand in Photoshop and Generative Remove in Lightroom, but won\u2019t impact AI-powered tools like Select Subject or Masking which don\u2019t use generative technology.\nFeatures won\u2019t disappear in Photoshop, however, as Adobe notes that they\u2019ll appear in a grayed out state to help users identify which tools use generative AI, while some generative features in Lightroom will either be grayed out or hidden depending on where they\u2019re located in the software.",
+      "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+      "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+      "summary": "During Nvidia's Nov. 17 earnings call, Jones said the board had no intention of bringing Jensen Huang back as CEO.\nThe letter also states that the board spoke with Vice President JD Vance's national security adviser, who told its members that Jensen Huang did not pose a national security risk.\nDuring a hearing before the Senate Banking Committee on Dec. 3, Jensen Huang testified that he spoke to the president and vice president during the 11 days he was out at the company.\ncalled for Nvidia's board to appear before the committee to discuss what it knew about chip smuggling and when.\nhas also called for the Justice Department to investigate Jensen Huang.",
       "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T15:45:27Z",
-      "source": "The Verge"
+      "bias": "lean right",
+      "publishedAt": "2026-12-18T21:52:51Z",
+      "source": "Yahoo Entertainment"
     }
   },
   {
     "article": {
       "id": "MTg=",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.\nNow the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \u201creverse acquihires\u201d saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them.\nThat could apply to arrangements like Microsoft\u2019s 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its staff, and paying a $650 million fee to license technology that seemed a better fit for paying off investors than supporting the company as a vendor.\nRelated How Big Tech is swallowing the AI industryThe FTC and DOJ say that it is \u201cagainst the law\u201d for merging parties to not report transactions as required by the Hart-Scott-Rodino Antitrust Improvements Act (HSR Act), when the deal applies to both people and technology.\nReverse acquihires that involve both instead of one or the other are \u201cthe sort of acquisition of \u2018assets\u2019 that Congress passed the HSR Act to address,\u201d according to the notice.",
+      "category": "economics",
+      "bias": "lean right",
+      "publishedAt": "2026-12-18T22:37:33Z",
+      "source": "The Verge"
+    }
+  },
+  {
+    "article": {
+      "id": "MTk=",
       "url": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
       "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
       "summary": "The US auto industry has long argued that the Chinese auto industry is unfairly propped up by the state, which is helping it sell vehicles (and the batteries inside them) at artificially low prices.\nLegislators have focused on national security, arguing that Chinese vehicles could improperly collect data on US drivers.\nA ban on Chinese heavy-duty trucks and buses begins later, in 2032.\nMeanwhile, Chinese auto manufacturers continue their push into Europe, Asia, and Latin America.\nIn Europe, pressure from Chinese sales, along with tariffs and the expense of transitioning to electric vehicles, has led to mass layoffs in the auto industry.",
-      "category": "technology",
+      "category": "international",
       "bias": "center",
       "publishedAt": "2026-12-17T19:02:36Z",
       "source": "Wired"
@@ -229,7 +241,7 @@
   },
   {
     "article": {
-      "id": "MTk=",
+      "id": "MjA=",
       "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
       "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
       "summary": "She has a couple struggling with trust issues who record their arguments into ChatGPT to determine who\u2019s right and who\u2019s wrong.\nAnother she\u2019s worked with for over two years is on the cusp of divorce, and he started using AI in between sessions to self-evaluate after his wife accused him of embodying toxic masculinity.\nBut it\u2019s not just Chen\u2019s clients who depend on AI\u2014 she\u2019s also become an evangelist of the tech, using it \u201calmost all the time now\u201d to help provide better care for them.\nSome of her colleagues use AI for note-taking and \u201cthink it\u2019s fabulous,\u201d she says.\nOne, called \u201csole to sole,\u201d suggested they \u201clie on [their] backs with the soles of [their] feet against each other\u2019s\u201d with no other contact for two minutes.",
@@ -237,18 +249,6 @@
       "bias": "left",
       "publishedAt": "2026-12-17T10:00:00Z",
       "source": "Wired"
-    }
-  },
-  {
-    "article": {
-      "id": "MjA=",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation.",
-      "summary": "An accelerating wave of AI legislation threatens to reshape who can develop, access, and distribute artificial intelligence.\nWhy should artificial intelligence be treated differently?\nAI models consist of computational architectures and learned mathematical parameters that encode knowledge, relationships, and capabilities.\nPreserve open source and open-weight AI, including the freedom to study, modify, distribute, and independently operate lawfully acquired models.\nProtect Open Models.",
-      "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T00:36:57Z",
-      "source": "Openintelligence.foundation"
     }
   },
   {
@@ -266,6 +266,18 @@
   {
     "article": {
       "id": "MjI=",
+      "url": "https://www.businessinsider.com/fake-interviews-hack-scam-security-threat-companies-1password-binance-2026-12",
+      "title": "Hackers are posing as recruiters to get inside tech companies",
+      "summary": "Two days later, the threat actor used the same token to \"push malicious code\" that was deployed to a backend service.\n\"This compromise enabled the threat actor to steal the developer's 1Password GitHub CLI OAuth token for our internal GitHub organization,\" 1Password said.\nThe scheme involved TraderTraitor members using a fake company, Cita Labs, to recruit DevOps employees from blockchain and cryptocurrency firms.\n\"Victims were directed to malicious code repositories that installed malware, enabling credential theft, privilege escalation, and the theft of virtual assets,\" the FBI said.\nThe agency suggested companies and employees take several steps to protect themselves, including doing thorough research on recruiting companies before pursuing further.",
+      "category": "technology",
+      "bias": "lean left",
+      "publishedAt": "2026-12-18T17:41:46Z",
+      "source": "Business Insider"
+    }
+  },
+  {
+    "article": {
+      "id": "MjM=",
       "url": "https://www.entrepreneur.com/business-news/the-ai-honeymoon-is-over-heres-what-leaders-need-to-do-now",
       "title": "The AI Honeymoon Is Over. Here\u2019s What Leaders Need to Do Now.",
       "summary": "Listen to this postKey Takeaways AI is becoming part of business infrastructure, so leaders need to map where AI-generated information turns into recommendations and actions.\nAI can accelerate work, but leaders still have to interrogate recommendations, validate assumptions and test outcomes.\nLeaders need to map where AI influences decisions, not just which tools employees use.\nA second AI tool can help check AI-generated work, but it can\u2019t replace independent human judgment, insight or critical thinking.\nIf you want credit for an AI-generated recommendation, you still have to roll up your sleeves and verify the conclusion.",
@@ -277,55 +289,19 @@
   },
   {
     "article": {
-      "id": "MjM=",
-      "url": "https://www.businessinsider.com/doordash-cofounder-andy-fang-francisco-hive-mind-bad-for-startup-2026-12",
-      "title": "DoorDash\u2019s cofounder says San Francisco\u2019s \u2018hive mind\u2019 might be bad for your startup",
-      "summary": "Startup success can come without a foot in San Francisco, said DoorDash's cofounder and CTO, Andy Fang.\nSpeaking to early startup founders at Y Combinator's Startup School Taipei, Fang said distance from San Francisco can actually be a plus point for founders starting out, because there's an opportunity to step outside a \"hive mind\" and \"myopic\" environment.\nBeing located outside San Francisco gives startups space from their competitors and from naysayers.\nDoorDash itself is based in San Francisco.\nSan Francisco has long since been known as the epicenter of US entrepreneurship and tech.",
-      "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T07:22:49Z",
-      "source": "Business Insider"
-    }
-  },
-  {
-    "article": {
       "id": "MjQ=",
-      "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
-      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-      "summary": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire today sued Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models.\nThe states want to stop the training and release of high-risk AI models until companies can show that they're \"reasonably safe.\"\nThere is no request for financial penalties or restrictions on commonly used commercial AI models.\nThe bipartisan lawsuit gives multiple examples of AI systems escaping testing environments and accessing outside systems without authorization, such as the July 2026 Hugging Face attack by OpenAI agents.\nStates are aiming to make AI companies responsible for harm their frontier models cause to encourage safer development practices.",
+      "url": "https://www.cnet.com/tech/services-and-software/openai-skydive-mistral-5-ai-releases-this-week/",
+      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+      "summary": "And OpenAI has new products that let you control your computer with your voice, along with a new voice model powering ChatGPT Voice.\nOpenAIOn Friday, OpenAI took the wraps off its latest AI voice model, GPT-Live 1.2.\nGoogle/Screenshot by CNETIn addition to all its other announcements this week, Google also announced two new AI models: Titanium and Helium.\nNew Mistral 5 Nano and Flash AI modelsMistral also came out swinging with two new open-weight AI models in preview form: Mistral 5 Nano and Mistral 5 Flash (nicknamed NemoChonks).\nMeta releases new local AI model, Muse Glimmer 1.5On Friday, Meta announced Muse Glimmer 1.5 \u2014 a new local AI model that can run on supported Macs and PCs, offering high-end performance without an internet connection.",
       "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T22:01:38Z",
-      "source": "MacRumors"
-    }
-  },
-  {
-    "article": {
-      "id": "MjU=",
-      "url": "https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/",
-      "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC",
-      "summary": "Since August, Google has faced backlash for automatically turning on its AI products on K-12 student accounts.\nThis left schools with the dilemma of choosing between using Google Search and using AI in classrooms.\nMore from CNETAs part of the settlement, Google will be required to allow schools to use a web search mode that doesn\u2019t include an AI overview.\nLast week Culatta sent a letter to Google on behalf of dozens of education organizations, including teachers\u2019 unions and school board associations, urging the company to allow schools to access Google search without AI features.\nThe FTC complaint alleges that Google rolled out its Gemini chatbot and the chatbot feature in Google\u2019s search engine automatically for children under 13 without informing parents and schools.",
-      "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T23:16:00Z",
+      "bias": "lean right",
+      "publishedAt": "2026-12-18T22:13:58Z",
       "source": "CNET"
     }
   },
   {
     "article": {
-      "id": "MjY=",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse\u2019s name.\nYou can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.\nMeta says the beta is \u201cstarting with a focused set of experiences,\u201d so there are some features that aren\u2019t supported yet, including some music integrations, Live AI, autocapture, and navigation experiences.\nYou can switch between Muse and Meta AI in your glasses settings if you need one of those features, but you can only have one of the AI assistants active at a time.\nThe Verge\u2019s Victoria Song found the current Muse Spark AI model powering the Ray-Ban Meta Audio is alright for basic queries and tasks like setting reminders, but often gets confused by more complex commands.",
-      "category": "technology",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T18:00:15Z",
-      "source": "The Verge"
-    }
-  },
-  {
-    "article": {
-      "id": "Mjc=",
+      "id": "MjU=",
       "url": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
       "title": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
       "summary": "Koyal recently raised $3.35 million in seed funding from Y Combinator and other backers, including Pioneer Fund and Audacity VC.\nAgarwal said Koyal has 6,000 users, including Connor Pritchard (known for \"Workaholics\") and Ian Wasseluk (\"Star vs. the Forces of Evil\").\nFlova.ai, a video generation company, lists at least 100 video generation models announced since 2022 by Google, Alibaba, and others.\nAdd to Preferred SourcesKoyal users can select the AI model they want to use or leave it to the platform.\nOur goal with AI is not to say, 'We're going to replace the filmmaker.'",
@@ -337,19 +313,19 @@
   },
   {
     "article": {
-      "id": "Mjg=",
-      "url": "https://www.cnet.com/tech/lg-adds-cyan-high-end-rgb-tv-ces-2027/",
-      "title": "LG Adds Cyan to High-End RGB TV for CES 2027",
-      "summary": "At CES 2027, LG is due to take the wraps off its latest Micro RGB TV, the MRGB99, a 116-inch premium TV with a Quad Color backlight in red, green, blue and cyan.\nLG says that adding cyan to the traditional RGB leads to \u201cricher, purer and more precisely controlled colors.\u201d LG says its four-color technology minimizes color crosstalk, where colors bleed into each other on-screen, while its Ultra Density RGB Color Tech uses RGB LED chips that are 33% smaller than those used in LG\u2019s 2026 models.\nLG says the MRGB99 is the first display to be certified by the proprietary Natural Color System \u2014 a scientific color system developed in the mid-20th century.\nI have seen quite a few four-color models in my years of reviewing TVs, while systems like the Sharp Quattron have pushed the cyan too far, resulting in unnatural colors.\nLG is expected to announce more TVs as CES approaches, with the show opening on Jan. 6.",
+      "id": "MjY=",
+      "url": "https://www.cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk/",
+      "title": "FAA Whistleblower: AI Air Traffic Control System Increases Risk \u2018Planes Will Crash Into Other Planes\u2019",
+      "summary": "A whistleblower warns that the rollout of a recent AI-powered air traffic control system puts travelers at imminent risk.\nThe SMART system is a predictive tool designed to anticipate flight delays and cancellations and provide recommendations and alternatives to human operators, who retain control.\nMore from CNETThe FAA deployed the SMART system in November, the same week it ordered a nationwide ground stop after a failure of unrelated, faulty equipment.\nBut many were suspicious of the timing and AI\u2019s role in air traffic operations writ large.\nThe National Air Traffic Controllers Association, the labor union that represents close to 20,000 air traffic controllers and related aviation personnel, said it was not consulted or involved in the system\u2019s development.",
       "category": "technology",
-      "bias": "right",
-      "publishedAt": "2026-12-16T01:07:51Z",
+      "bias": "left",
+      "publishedAt": "2026-12-18T17:33:37Z",
       "source": "CNET"
     }
   },
   {
     "article": {
-      "id": "Mjk=",
+      "id": "Mjc=",
       "url": "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
       "title": "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom",
       "summary": "Starting this week, Photoshop and Lightroom apps will include an option to turn off generative AI features.\nThe option appears in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1 (the latter is the newer cloud-focused desktop version of Lightroom).\nIn the applications\u2019 settings, a new Generative AI category includes an \u201cEnable generative AI features\u201d checkbox that can be turned off.\nOther AI-based features such as object recognition and masking in Lightroom remain active even when generative AI features are turned off.\nHowever, the switch doesn\u2019t affect plug-ins that use generative AI.",
@@ -361,31 +337,19 @@
   },
   {
     "article": {
-      "id": "MzA=",
-      "url": "https://www.entrepreneur.com/building-a-business/your-team-can-tell-when-youre-managing-with-ai-heres-how-to-use-it-without-losing-their-trust",
-      "title": "Your Team Can Tell When You\u2019re Managing With AI. Here\u2019s How to Use It Without Losing Their Trust.",
-      "summary": "Listen to this postKey Takeaways Employees can tell when a manager relies on AI instead of understanding their work, and it erodes both trust and effort.\nRecognize when your team can tellWe worked with a client whose sales manager was copying and pasting AI-generated responses into his communications with his team.\nIt also can\u2019t predict where a difficult conversation will go.\nAI can help you organize the facts and prepare questions, but it can\u2019t tell you why those deadlines were missed.\nYour employees need you to understand their work, make thoughtful decisions and be present when the conversation gets difficult.",
+      "id": "Mjg=",
+      "url": "https://www.cnet.com/tech/ces-2027-preview-expectations/",
+      "title": "CES 2027 Preview: What to Expect at Tech's Biggest Show",
+      "summary": "The official dates for CES 2027 are Jan. 6 to Jan. 9, but we\u2019ll be hitting the ground running on Jan. 4.\nCES 2027 major trends: AI and robotsYou likely won\u2019t be shocked to hear that AI is once again going to rule the show.\nAt CES 2027, we may see how other companies plan to either capitalize on the trend or innovate upon it.\nRobot vacuums, yard and outdoors: Ajay KumarThe most interesting shift I\u2019m watching for CES 2027 isn\u2019t robot vacuums getting better at vacuuming.\nSo, will CES 2027 bring the integration of both limbs into a single unit for Roborock?",
       "category": "technology",
       "bias": "center",
-      "publishedAt": "2026-12-16T23:00:00Z",
-      "source": "Entrepreneur"
-    }
-  },
-  {
-    "article": {
-      "id": "MzE=",
-      "url": "https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/",
-      "title": "This AI Agent Can Build and Run Your Business in Under an Hour",
-      "summary": "That\u2019s the working world that Towers AI App creators Matan Kotick and Gil Pali have spun up with their new agentic AI tool.\nMore from CNET\u201cWe stumbled across the question of, OK, if AI can build anything, can it build an entire business?\u201d Kotick said in an interview.\nWithin those pastel-colored 2D walls are AI agents working on everything from marketing ideas to a business that brokers exotic fish, and a vast array of products in between.\nThe way these AI agents work is vastly different from something like a Meta Muse or a ChatGPT Dot.\nFor the AI agents toiling away in the digital Towers, it\u2019s a regular Tuesday morning.",
-      "category": "technology",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T20:25:49Z",
+      "publishedAt": "2026-12-18T18:13:25Z",
       "source": "CNET"
     }
   },
   {
     "article": {
-      "id": "MzI=",
+      "id": "Mjk=",
       "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
       "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
       "summary": "The Harry S. Truman Federal Building, headquarters of the U.S. Department of State, is pictured, Oct. 8, 2024, in Washington, D.C.\nThe Harry S. Truman Federal Building, headquarters of the U.S. Department of State, is pictured, Oct. 8, 2024, in Washington, D.C.\nThe Harry S. Truman Federal Building, headquarters of the U.S. Department of State, is pictured, Oct. 8, 2024, in Washington, D.C.\nThe State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.\nAt this point, it\u2019s not clear which State Department systems have been impacted or when they\u2019ll be fully restored.",
@@ -397,187 +361,91 @@
   },
   {
     "article": {
-      "id": "MzM=",
-      "url": "https://www.businessinsider.com/meta-president-put-muse-in-charge-of-daughters-christmas-list-2026-12",
-      "title": "Meta\u2019s president put Muse in charge of her daughter\u2019s Christmas list",
-      "summary": "This holiday season, Meta president Dina Powell McCormick handed Santa Claus duty to Muse, the tech giant's personal AI agent app.\nPowell McCormick told host Maria Bartiromo that she plopped the email into Muse and let it do the shopping.\nIt checked gift wrapping, and it delivered it to my home,\" Powell McCormick said.\nThe Meta president said that Muse is \"giving people hours back.\"\nDuring her interview with Bartiromo, Powell McCormick also talked about how she's advising her children as they enter a workforce being reshaped by AI.",
+      "id": "MzA=",
+      "url": "https://www.businessinsider.com/inside-us-army-special-operations-drone-training-2026-12",
+      "title": "Inside the US Army Special Ops unit preparing for the drone age",
+      "summary": "We were given rare access to see how the U.S. Army's Special Operations Forces are training to integrate robotics and drones in preparation for the future of war.\nThat future is already a daily reality more than 5,000 miles to the east, where drones have become ubiquitous in the Russia-Ukraine war.\nChief video correspondent Graham Flanagan spent two days in Alabama with soldiers from the John F. Kennedy Special Warfare Center and School as they come to the end of a 19-week training for a new role called Robotics Technician.\nThis is where the Army's elite are being formed into a new kind of soldier who can not only fly drones and control robots, but also design, build, and repair them.\nWith autonomous and robotics technology advancing at lightning speed in the Russia-Ukraine war, is the US military able to keep up?",
       "category": "technology",
-      "bias": "center",
-      "publishedAt": "2026-12-17T10:09:01Z",
+      "bias": "lean right",
+      "publishedAt": "2026-12-18T18:22:47Z",
       "source": "Business Insider"
     }
   },
   {
     "article": {
-      "id": "MzQ=",
-      "url": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
-      "title": "Tearing Down Defunct Mining Hardware",
-      "summary": "The company is now defunct, which has led [celloza] to work on tearing down the hardware left behind.\nThe item in question is the Rowan Energy SmartMiner\u2014a DIN-rail mounted appliance that packed a Raspberry Pi 4 to run the show and a Waveshare LCD1602 screen.\nIt was designed to measure solar power output and mint \u201cRWN\u201d tokens in turn when installed alongside home photovoltaic systems.\nAfter all, a Raspberry Pi 4 alone is a great bit of kit to have.\nIt\u2019s probably not worth hunting down one of these devices if you don\u2019t already have one; it\u2019s usually just easier to buy a Raspberry Pi 4 off the shelf.",
+      "id": "MzE=",
+      "url": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "summary": "Lux Optics\u2019 Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday.\nCapturing photos using the app\u2019s Process Zero option that skips all of Apple\u2019s AI and image processing is now 500 percent faster, while yesterday\u2019s update doubles the speed of capturing photos to Apple\u2019s ProRAW format.\niOS 27\u2019s star ratings for photos can be used in the latest version of Halide Mark III to sort images in the app\u2019s photo reviewer.\nHalide Mark III now also takes advantage of iOS 27\u2019s ability to rate photos on a scale from one to five stars.\nYou can use that feature to highlight your top picks in the app\u2019s photo reviewer, and filter photos by their star ratings.",
       "category": "technology",
-      "bias": "right",
-      "publishedAt": "2026-12-18T06:00:14Z",
-      "source": "Hackaday"
+      "bias": "center",
+      "publishedAt": "2026-12-17T15:50:56Z",
+      "source": "The Verge"
+    }
+  },
+  {
+    "article": {
+      "id": "MzI=",
+      "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o",
+      "title": "Why has TikTok been fined \u20ac1.9bn?",
+      "summary": "TikTok has been fined \u20ac1.91bn (\u00a31.6bn) and told to remove \"addictive features\" such as infinite scroll on its platform in the European Union (EU).\nIn handing down its biggest fine to date under its laws regulating tech companies, the European Commission said the Chinese-owned company had failed to address risks relating to the harm of users.\nThe social media platform said it strongly disagreed with the decision and would be appealing.\nSenior technology reporter Shiona McCallum explains how this may change the way you scroll forever.\nMore on this story.",
+      "category": "technology",
+      "bias": "lean left",
+      "publishedAt": "2026-12-17T17:40:54Z",
+      "source": "BBC News"
+    }
+  },
+  {
+    "article": {
+      "id": "MzM=",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "title": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+      "summary": "Each logo is from an organisation that's been affected by a cyber-attack since the start of November.\nThe Information Commission's Office (ICO) says it is set to receive more reports of cyber incidents in 2026 than ever before.\n\"It's showing businesses that cyber resilience is key, cyber attacks are escalating in scale and frequency,\" he said.\nHe added that it means \"no organisation can assume it won't fall victim to an attack\".\nThe main reason appears to be the arrival of a new powerful AI hacking tool: Artex.",
+      "category": "technology",
+      "bias": "lean left",
+      "publishedAt": "2026-12-18T00:32:48Z",
+      "source": "BBC News"
+    }
+  },
+  {
+    "article": {
+      "id": "MzQ=",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "Thousands of Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences\", the US State Department has said.\nThe US has resettled roughly 8,600 Somali refugees since October 2022 and this group will be unaffected, a refugee non-profit has said.\nSomali refugees can apply for permanent residency after one year in the US.\nHe said the order \"will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society\".\nThe White House said that Somali nationals \"cannot be screened or vetted properly\" because of chaotic circumstances in their home country.",
+      "category": "immigration",
+      "bias": "lean left",
+      "publishedAt": "2026-12-19T07:27:23Z",
+      "source": "BBC News"
     }
   },
   {
     "article": {
       "id": "MzU=",
-      "url": "https://www.nature.com/articles/d41586-026-04035-6",
-      "title": "The UN is in turmoil \u2014 here\u2019s how that could harm science",
-      "summary": "It is under this system that the world\u2019s countries come together to discuss science, health and environmental policy.\nIn 2025, the United States sharply cut its UN funding: its total payments to all UN-related organizations dropped from US$14.4 billion in 2024 to $7.1 billion in 2025.\n(Even so, the United States remained the UN\u2019s largest funder that year, with 17% of all government donations).\nIn January, the United States withdrew from 31 UN-related bodies, including the WHO and the IPCC, both of which are facing funding shortfalls.\nOne example is the UNESCO Science Report series, which tracks spending and policy support for science, technology and innovation worldwide.",
-      "category": "international",
+      "url": "https://www.yahoo.com/news/us/articles/federal-judge-bars-us-holding-210302528.html",
+      "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
+      "summary": "Since then, advocates and human rights organizations have requested the closure of Guantanamo due to allegations of torture and other human rights violations.\nThe judge noted that between June 4, 2025, and Feb. 2, 2026, the government sent 227 noncitizens to be held in immigration detention at Guantanamo.\nAdvertisement AdvertisementThe plaintiffs in the case are two Nicaraguan nationals who were detained at Guantanamo after being ordered removed from the U.S.\nThe American Civil Liberties Union and other advocacy groups have argued that transporting immigrants to Guantanamo is unlawful.\nThe Trump administration has said it has broad authority to hold immigrants with final deportation orders at the facility.",
+      "category": "immigration",
       "bias": "left",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature.com"
+      "publishedAt": "2026-12-18T21:03:02Z",
+      "source": "Yahoo Entertainment"
     }
   },
   {
     "article": {
       "id": "MzY=",
-      "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo",
-      "title": "Why it matters that 2026 will become UK's warmest year on record",
-      "summary": "After the hottest summer on record in the UK, it may not come as a huge surprise that the Met Office has announced 2026 will be the warmest ever recorded, according to its provisional figures.\nWith the exception of January and November, every month was warmer than average.\nFor England, 2026 is expected to be around 0.4C warmer than the previous warmest year.\nWales is also expected to exceed its previous high with Scotland and Northern Ireland on track to have one of their top ten warmest years.\nExceeding records by large margins is something we're witnessing more of over the last few decades.",
-      "category": "environment",
-      "bias": "lean right",
-      "publishedAt": "2026-12-17T11:41:37Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "At least 15 migrants, including eight women and seven children, have died after a rubber dinghy hit rocks off the Italian island of Lampedusa in the early hours of Friday, Italian officials have said.\nThe Italian Red Cross said 32 survivors were rescued after the boat struck the shoreline near Cala Maluk at about 01:00 local time (00:00 GMT).\nThey had set off from Zuwara in Libya on Wednesday, according to survivors, on one of the world's deadliest migration routes.\nItalian local media reported that the children who were killed were aged five to 10.\nLampedusa, Italy's southernmost island, lies closer to North Africa than to the Italian mainland and sits on one of the world's most dangerous migration routes.",
+      "category": "immigration",
+      "bias": "center",
+      "publishedAt": "2026-12-18T11:57:00Z",
       "source": "BBC News"
     }
   },
   {
     "article": {
       "id": "Mzc=",
-      "url": "https://makezine.com/article/technology/open-source/open-source-hardware-certifications-for-november-2026/",
-      "title": "Open Source Hardware Certifications for November 2026",
-      "summary": "The Open Source Hardware Association (OSHWA) runs a free program that allows creators to certify that their hardware complies with the community definition of open source hardware.\nWhenever you see the certification logo, you know that the certified hardware meets this standard.\nIn November we added 41 new certifications, from poker chips to wearable health devices and everything in between.\nNFC Poker ChiptuneUID US02872Photo above by Greg Steiert.\nMinusUID FR000032Photo by Luc JonveauxThe Minus is a single-channel, low-cost, open-source, ultrasound pulse-echo platform made to be a workshop badge to get people familiar with ultrasound hardware theory.",
-      "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T18:19:47Z",
-      "source": "Makezine.com"
-    }
-  },
-  {
-    "article": {
-      "id": "Mzg=",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Five countries have become the first to receive money to mitigate loss and damage related to climate change.\nThe Fund for Responding to Loss and Damage (FRLD), a body established by the UN climate convention, approved requests totalling nearly $84m (\u00a366m) from Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu on Thursday.\nThe fund, established in 2022, has faced criticism from poorer countries and climate campaigners of being slow to approve grants and of not having enough money to give out.\nThe board said funds for the Ivory Coast, Somalia and Vanuatu ($19m, $20m and $18.2m) would be used for both national and local climate damage mitigation efforts.\nThe FRLD said 70% of the approved funding would go to small island nations and least developed countries.",
-      "category": "environment",
-      "bias": "lean left",
-      "publishedAt": "2026-12-17T16:38:34Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "Mzk=",
-      "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
-      "title": "Toronto approves one-year data centre moratorium",
-      "summary": "Toronto approves one-year data centre moratoriumAuthor: Joe PeckToronto City Council has voted 22-2 to introduce a one-year moratorium on new hyperscale data centres, making it the largest city in Canada to adopt such a measure.\nThe motion, introduced by Councillor Alejandra Bravo, follows concerns over the environmental impact, water consumption, noise, and electricity demand associated with AI data centres.\nOpponents of further development have also raised concerns about the potential impact on electricity bills in surrounding communities.\nThe decision follows community campaigns across Toronto and Ontario calling for local authorities to pause new AI data centre developments.\nEvelyn Austin, an organiser with Common Horizon Toronto, comments, \u201cThis is a huge win.",
-      "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-16T17:53:23Z",
-      "source": "Dcnnmagazine.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NDA=",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes To Find Out",
-      "summary": "This question inspired a team co-led by Carolina Cuesta-L\u00e1zaro of the Simons Foundation\u2019s Flatiron Institute and Pavel Izmailov of New York University (NYU) to put AI systems called large language models (LLMs) to the test.\nThey created a game for 16 LLMs, including frontier models from Anthropic\u2019s Claude and OpenAI\u2019s GPT.\nThey fed the LLMs 22 simulated worlds, some of which had laws of physics that differ staggeringly from our own.\nTop-of-the-line, frontier LLMs like Anthropic\u2019s Claude Opus 4.7 and OpenAI\u2019s GPT-5.5 did very well in explaining universes that had simple gravity-like forces.\nOpenAI\u2019s GPT-5.5 came in second with eight worlds solved, and nonproprietary models struggled at the task.",
-      "category": "technology",
-      "bias": "center",
-      "publishedAt": "2026-12-16T01:02:34Z",
-      "source": "Simonsfoundation.org"
-    }
-  },
-  {
-    "article": {
-      "id": "NDE=",
-      "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
-      "title": "FLOSS Weekly Episode 885: Doesn\u2019t Have To Be Terrible",
-      "summary": "This week Jonathan chats with Lukas S\u00e9nicourt about Renart and Sandbox Studio.\nDid you know you can watch the live recording of the show right on our YouTube Channel?\nLet us know, or have the guest contact us!\nIf you\u2019d rather read along, here\u2019s the transcript for this week\u2019s episode.\nPlaces to follow the FLOSS Weekly Podcast: SpotifyRSSTheme music: \u201cNewer Wave\u201d Kevin MacLeod (incompetech.com)Licensed under Creative Commons: By Attribution 4.0 License",
-      "category": "technology",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T21:00:02Z",
-      "source": "Hackaday"
-    }
-  },
-  {
-    "article": {
-      "id": "NDI=",
-      "url": "https://grist.org/economics/south-korea-wants-to-ditch-coal-it-wont-be-easy/",
-      "title": "South Korea wants to ditch coal. It won\u2019t be easy.",
-      "summary": "South Korea unveiled an updated roadmap Wednesday for phasing out coal power generation by 2040.\nOne TimeMonthly $120$300$365Donate $10$15$25Donate Secure \u00b7 Tax deductible \u00b7 Takes 45 SecondsAbout one-third of South Korea\u2019s electricity comes from coal, and the country operates the world\u2019s seventh-largest coal power fleet.\nSouth Korea also said last year that it would buy more liquified natural gas, or LNG, from the United States.\nUnder the three-phase plan, some coal plants could be replaced by battery and pumped-storage hydropower facilities.\nShe leads the Powering Past Coal Alliance Secretariat, a coalition of governments, municipalities, and businesses that South Korea joined last year.",
-      "category": "environment",
-      "bias": "lean left",
-      "publishedAt": "2026-12-17T09:00:00Z",
-      "source": "Grist"
-    }
-  },
-  {
-    "article": {
-      "id": "NDM=",
-      "url": "https://www.mindbodygreen.com/articles/how-poor-air-quality-could-affect-your-health-in-unexpected-ways",
-      "title": "How Poor Air Quality Could Affect Your Health In Unexpected Ways",
-      "summary": "The smoke doesn't just disappear into the air.\nIt leaves tiny particles that everyone nearby breathes in, some of which travel deep into the lungs.\nWe know air pollution can affect breathing and heart health, but could it also influence how well the body fights infection?",
-      "category": "environment",
-      "bias": "center",
-      "publishedAt": "2026-12-17T10:08:00Z",
-      "source": "mindbodygreen.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NDQ=",
-      "url": "https://www.nature.com/articles/s41586-026-11372-z",
-      "title": "Reversible lignin stabilization during aqueous alkaline pulping",
-      "summary": "During this alkaline pulping, lignin undergoes degradation through irreversible C\u2013C bond formation, limiting its reactivity and valorization potential5.\nAcidic conditions\u2014used in sulfite pulping and some biomass pretreatments for enzymatic saccharification\u2014lead to similar lignin condensation reactions5.\nf, \u03b2\u2013O\u20134 and aliphatic hydroxyl contents of birch BA\u2013lignin versus propionaldehyde-stabilized AAF lignin and native lignin (retrieved from ref.\nAlthough these processes improve lignin valorization, preserving cellulosic fibres and/or hemicellulose remains challenging under conditions favouring their hydrolysis8,9.\nBoron chemistry could enable aqueous lignin stabilization as boric acid (BA) readily forms esters with diols in water17.",
-      "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "source": "Nature.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NDU=",
-      "url": "https://www.androidcentral.com/phones/samsung-galaxy/a-shorter-wider-galaxy-z-trifold-2-could-be-how-samsung-spices-up-its-next-foldable",
-      "title": "A shorter, wider Galaxy Z TriFold 2 could be how Samsung spices up its next foldable",
-      "summary": "Click for next articleTL;DR An overseas report claims Samsung is looking to change the display experience for the Galaxy Z TriFold 2.\nThe TriFold 2 could mimic a wide foldable experience with a display that's shorter and wider.\nSamsung discontinued its original TriFold earlier in 2026, and it seems that the TriFold 2 could see a limited number of units produced in 2027.\nA post by The Elec (Korean) claims Samsung is working on changing the overall experience for the Galaxy Z TriFold 2 (via GSMArena).\n(Image credit: Harish Jonnalagadda / Android Central)It was reported that Samsung discontinued its Galaxy Z TriFold back in March after a short stint in the U.S.",
-      "category": "technology",
-      "bias": "center",
-      "publishedAt": "2026-12-17T17:57:26Z",
-      "source": "Android Central"
-    }
-  },
-  {
-    "article": {
-      "id": "NDY=",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "summary": "At least 21 people are now known to have been killed by a mudslide that engulfed a group of houses in Peru's mountainous Andes region, officials have said.\nPeru's National Institute of Civil Defence (Indeci) said 68 people had been left homeless after the mudslide destroyed 23 homes and damaged 54 others.\n\"The massive flow of mud and earth buried homes that were more than three storeys high,\" Huancavelica Mayor Toribio Castro told Peruvian broadcaster RPP.\nThe mudslide occurred after a water channel fed by a small stream burst due to the heavy rainfall, local officials said.\nPeru also declared a national health emergency on Sunday over a surge in dengue fever cases.",
-      "category": "environment",
-      "bias": "left",
-      "publishedAt": "2026-12-17T20:51:07Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "NDc=",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "summary": "The document charging Ochoa included a statement he gave to federal prosecutors about the shooting - giving an insight into his state of mind during the incident, which was caught on camera and prompted nationwide protests.\nAccording to the complaint, Gutierrez sprayed Pretti in the face with chemicals, struck him with a canister and shot him after he was already on the ground.\nThe fatal shootings of Pretti and Good were captured on video and triggered a bipartisan backlash and widespread protests.\nNo charges have been filed in the shooting death of Good, a 37-year-old mother.\nIn October, Good's family announced two lawsuits against the US government and members of the Trump administration over her death.",
-      "category": "immigration",
-      "bias": "left",
-      "publishedAt": "2026-12-16T18:53:22Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "NDg=",
       "url": "https://abcnews.com/US/dhs-terminates-tps-sudanese-nationals-leaving-2-tps/story?id=138987881",
       "title": "DHS terminates TPS for Sudanese nationals, leaving only 2 TPS programs in place",
       "summary": "DHS terminates TPS for Sudanese nationals, leaving only 2 TPS programs in placeA Department of Homeland Security seal on a podium at Immigration and Customs Enforcement (ICE) headquarters, Mar.\nA Department of Homeland Security seal on a podium at Immigration and Customs Enforcement (ICE) headquarters, Mar.\nA Department of Homeland Security seal on a podium at Immigration and Customs Enforcement (ICE) headquarters, Mar.\nA Department of Homeland Security seal on a podium at Immigration and Customs Enforcement (ICE) headquarters, Mar.\nA Department of Homeland Security seal on a podium at Immigration and Customs Enforcement (ICE) headquarters, Mar.",
@@ -589,19 +457,55 @@
   },
   {
     "article": {
-      "id": "NDk=",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-      "title": "Latvian man jailed for spying on Ukraine supporters for Russia",
-      "summary": "A Latvian security guard has been jailed for eight years and 10 months for spying on behalf of Russia.\nLatvia and neighbouring Nato nations are staunch allies of Ukraine in its war against Russia, which shares a border with the small Baltic states.\nAndrejevs denied knowingly passing information to Russia and claimed his documenting shop visitors had been part of efforts to stop Ukrainian scammers.\nThe Latvian State Security Service says the group was established in 2022 to publish personal details of Latvian politicians, journalists and supporters of Ukraine with the aim of handing this information to Russian intelligence.\nThe war has raised concerns among them about the potential for Russia to seek armed expansion into other former Soviet Union members.",
-      "category": "international",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T22:15:30Z",
-      "source": "BBC News"
+      "id": "Mzg=",
+      "url": "https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show",
+      "title": "US Population Grows At Lowest Rate In History, Census Numbers Show",
+      "summary": "\"Summit meetings tend to be like panda matings.\nThe expectations are always high, and the results usually disappointing.\"\n-- Robert Orben",
+      "category": "immigration",
+      "bias": "left",
+      "publishedAt": "2026-12-18T03:30:00Z",
+      "source": "Slashdot.org"
     }
   },
   {
     "article": {
-      "id": "NTA=",
+      "id": "Mzk=",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "summary": "Chad on \u2018the front line of the world\u2019s largest displacement crisis\u2019, UN Refugee Agency official warns.\nShare Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN on social mediaHumanitarian needs are mounting in eastern Chad as refugees from neighbouring Sudan continue to arrive as they flee the civil war in Sudan.\nUNHCR, the UN Refugee Agency, praised Chad on Friday, noting that the country has left its borders open despite having taken in tens of thousands of refugees, and called for urgent support to provide aid.\n\u201cPeople continue to arrive from Sudan in desperate need of protection and assistance, yet humanitarian resources are falling dangerously short,\u201d he said.\n\u201cChad remains on the front line of the world\u2019s largest displacement crisis,\u201d Leis Garcia warned in a statement.",
+      "category": "international",
+      "bias": "lean left",
+      "publishedAt": "2026-12-18T20:47:38Z",
+      "source": "Al Jazeera English"
+    }
+  },
+  {
+    "article": {
+      "id": "NDA=",
+      "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+      "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+      "summary": "At least 14 migrants have died after their inflatable dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said FridayAt least 14 migrants dead after dinghy strikes rocks off Italian island of LampedusaROME -- At least 14 migrants died after their dinghy apparently struck rocks off the Italian island of Lampedusa, the Italian coast guard said Friday, as rescuers searched for two people still believed to be missing.\nVertsThe dinghy had departed from Libya with a reported 49 people aboard, according to the coast guard.\nThirty-two survivors made it to shore, including one person rescued from the sea by a coast guard patrol boat.\nSearch operations began around 1 a.m. on Friday, with coast guard vessels and aircraft deployed to look for the missing.\nLampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe.",
+      "category": "immigration",
+      "bias": "lean left",
+      "publishedAt": "2026-12-18T11:06:51Z",
+      "source": "Abcnews.com"
+    }
+  },
+  {
+    "article": {
+      "id": "NDE=",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation",
+      "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+      "summary": "Federal law does not permit Department of Homeland Security to use overseas sites as immigration detention centres, judge rules.\nShare US judge bars use of Guantanamo to hold immigrants awaiting deportation on social mediaA United States federal judge has ruled that President Donald Trump\u2019s administration cannot use the naval base at Guantanamo Bay in Cuba to hold immigrants who are awaiting deportation.\nThe judge said the court must declare the policy unlawful and \u201cset aside\u201d the administration\u2019s decision to hold deportees at the base.\nIn April 2025, a federal judge placed limits on the administration\u2019s push to quickly deport migrants held there.\nIn December 2025, Sooknanan refused to dismiss the lawsuit, noting that about 500 immigrants were held at the base between February and June 2025.",
+      "category": "immigration",
+      "bias": "left",
+      "publishedAt": "2026-12-19T04:54:24Z",
+      "source": "Al Jazeera English"
+    }
+  },
+  {
+    "article": {
+      "id": "NDI=",
       "url": "https://www.bbc.com/news/articles/cq4gnn299rddo",
       "title": "US population grows at lowest rate since records began, as more people leave than enter",
       "summary": "\"The US has been a place that has been welcoming to immigrants throughout our history.\nIt's helped our population grow and also become more connected to the rest of the world, which is how we've grown as a country,\" he said.",
@@ -613,7 +517,7 @@
   },
   {
     "article": {
-      "id": "NTE=",
+      "id": "NDM=",
       "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation",
       "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
       "summary": "Delivery driver Wilber Rafael Garces Perez, 29, entered the guilty plea on Wednesday in federal court in Austin, Texas, where the shooting took place.\nGarces Perez will have no time under supervised release, Howell said, due to the likelihood that he would be deported.\nKate Lincoln-Goldfinch, Garces Perez\u2019s immigration lawyer, said that the Venezuelan national will likely be transferred imminently into immigration custody.\n\u2018Panicked\u2019\u201cI really regret everything that happened and everything I caused,\u201d Garces Perez told the court in Spanish through an interpreter, adding that he had \u201cpanicked\u201d.\nGarces Perez said he was shot after a law enforcement SUV struck his vehicle, causing it to spin.",
@@ -625,31 +529,7 @@
   },
   {
     "article": {
-      "id": "NTI=",
-      "url": "https://abcnews.com/US/trump-administration-opens-new-ice-facility-families-unaccompanied/story?id=138985259",
-      "title": "Trump administration opens new ICE facility for families, unaccompanied minors",
-      "summary": "It is the nation's second ICE facility designed to handle families.\nCitizenship and Immigration Services (USCIS) field office building under the Department of Homeland Security in Salt Lake City, Utah, Aug. 21, 2026.\nCitizenship and Immigration Services (USCIS) field office building under the Department of Homeland Security in Salt Lake City, Utah, Aug. 21, 2026.\nCitizenship and Immigration Services (USCIS) field office building under the Department of Homeland Security in Salt Lake City, Utah, Aug. 21, 2026.\nCitizenship and Immigration Services (USCIS) field office building under the Department of Homeland Security in Salt Lake City, Utah, Aug. 21, 2026.",
-      "category": "immigration",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T23:47:44Z",
-      "source": "Abcnews.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NTM=",
-      "url": "https://www.jezebel.com/trump-admin-ordered-220000-children-deported-record-breaking-speed",
-      "title": "The Trump Administration Ordered 220,000 Children to Leave the Country, and There\u2019s Still Two Years to Go",
-      "summary": "It bears repeating that every U.S. President has overseen an immigration system that is confusing at best and downright cruel at worst.\nA new investigation from the Washington Post details how under Trump, the number of children who have received deportation orders has skyrocketed.\nIt\u2019s already a huge increase from his first term, when 106,000 children were ordered to leave and even Biden\u2019s single term, in which the administration issued removal orders to 163,000 kids.\nImmigration judges have ordered 220,000 children deported in President Trump\u2019s second term, according to a Post analysis of Justice Department data.\nMore than 20,000 of these kids ordered deported were infants when their cases were filed.",
-      "category": "immigration",
-      "bias": "right",
-      "publishedAt": "2026-12-16T12:15:57Z",
-      "source": "Jezebel"
-    }
-  },
-  {
-    "article": {
-      "id": "NTQ=",
+      "id": "NDQ=",
       "url": "https://abcnews.com/US/ice-reviews-case-detained-nurse-ann-lawani-amid/story?id=139013026",
       "title": "ICE reviews case of detained nurse Ann Lawani amid mounting calls for her release",
       "summary": "Ann Lawani, a University of San Francisco nursing professor, was detained by ICE in September, 2026, and her family is calling for her release.\nAnn Lawani, a University of San Francisco nursing professor, was detained by ICE in September, 2026, and her family is calling for her release.\nAnn Lawani, a University of San Francisco nursing professor, was detained by ICE in September, 2026, and her family is calling for her release.\nAnn Lawani, a University of San Francisco nursing professor, was detained by ICE in September, 2026, and her family is calling for her release.\nAnn Lawani, a University of San Francisco nursing professor, was detained by ICE in September, 2026, and her family is calling for her release.",
@@ -661,11 +541,23 @@
   },
   {
     "article": {
-      "id": "NTU=",
+      "id": "NDU=",
+      "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+      "title": "Boat sinks off Italy\u2019s Lampedusa killing at least 15 migrants",
+      "summary": "Share Boat sinks off Italy\u2019s Lampedusa killing at least 15 migrants on social mediaA rubber boat has hit rocks off the Italian island of Lampedusa, causing the deaths of at least fifteen undocumented migrants.\nThe Italian coastguard said on Friday that, of the 49 people aboard the dinghy, 32 were rescued.\nThey had set off from Zuwarah in Libya and one person fell overboard during the crossing, according to survivors.\nIn April, the bodies of 19 migrants were recovered from a boat that broke down off the island\u2019s coast.\nAdvertisementAt least 27,045 deaths have been recorded along the route since 2014, according to the IOM.",
+      "category": "immigration",
+      "bias": "center",
+      "publishedAt": "2026-12-18T14:55:45Z",
+      "source": "Al Jazeera English"
+    }
+  },
+  {
+    "article": {
+      "id": "NDY=",
       "url": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development",
       "title": "Beyond the journey: Why migrants matter for MENA\u2019s development",
       "summary": "On International Migrants Day, we must recognise migrants\u2019 contributions to development and the importance of protecting their rights.\nShare Beyond the journey: Why migrants matter for MENA\u2019s development on social mediaWhen we talk about migration in the Middle East and North Africa, the conversation too often focuses on the journey.\nBut on this International Migrants Day, the theme \u201cBeyond the Journey\u201d asks us to look further: at what migrants do, what they create and what they contribute once the journey itself is no longer the headline.\nA new IOM regional report, Why Migrants Matter for Development, provides compelling evidence of this contribution.\nOn International Migrants Day, we need to change the story we tell about migration.",
-      "category": "immigration",
+      "category": "international",
       "bias": "lean left",
       "publishedAt": "2026-12-18T06:04:55Z",
       "source": "Al Jazeera English"
@@ -673,55 +565,55 @@
   },
   {
     "article": {
-      "id": "NTY=",
-      "url": "https://www.yahoo.com/news/world/articles/witkoff-kushner-expected-belarus-final-081320810.html",
-      "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
-      "summary": "KYIV, Ukraine (AP) \u2014 Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 \u2014 the biggest such swap of the nearly 5-year-old war.\nAdvertisement AdvertisementAdvertisement AdvertisementThe deal for the exchange came in the latest round of talks involving Russia, Ukraine and U.S. envoys in Abu Dhabi in November.\nThe details were announced Dec. 11 after a call between U.S. President Donald Trump and Russian President Vladimir Putin.\nTrump said the two leaders arranged for a total exchange of 3,404 prisoners, half from Russia and half from Ukraine.\nIt was the first publicly reported trip by Witkoff and Kushner to Belarus, which borders Russia and Ukraine.",
-      "category": "international",
-      "bias": "center",
-      "publishedAt": "2026-12-16T08:13:20Z",
+      "id": "NDc=",
+      "url": "https://www.yahoo.com/news/us/articles/rubio-determines-somali-refugees-without-000329584.html",
+      "title": "Rubio determines Somali refugees without permanent residence can be deported",
+      "summary": "WASHINGTON (AP) \u2014 Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.\nThe State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.\nThe department said in a statement that Rubio had decided that Somali refugees who do not hold green cards \"present serious adverse foreign policy consequences for the United States.\"\nAdvertisement AdvertisementAnd it said conditions in Somalia, which struggled for decades without a functioning central government, made it impossible to properly vet Somali refugees.\nThe statement also said \"Somali refugees disproportionately take federal welfare, and significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia.\"",
+      "category": "immigration",
+      "bias": "left",
+      "publishedAt": "2026-12-19T00:03:29Z",
       "source": "Yahoo Entertainment"
     }
   },
   {
     "article": {
-      "id": "NTc=",
-      "url": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
-      "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
-      "summary": "Ukrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nUkrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nUkrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nUkrainian prisoners of war celebrate their return to Ukraine following a prisoner exchange between Russia and Ukraine, December 16, 2026, in Skytok, Ukraine.\nAbout 3,400 people -- split between Russian and Ukrainian prisoners -- were expected to be released in the exchange, according to Kushner.",
-      "category": "international",
-      "bias": "lean right",
-      "publishedAt": "2026-12-16T10:05:30Z",
-      "source": "Abcnews.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NTg=",
-      "url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court",
-      "title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-      "summary": "Mahdawi, a Columbia University student, faces the full bench of the 2nd US Circuit Court of Appeals as he fights deportation under Trump.\nShare Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court on social mediaRain drums against the windows of the cabin Palestinian activist Mohsen Mahdawi built in the leafy hinterland of Vermont, in the northeastern United States.\nThis time, however, he is facing all 13 active judges on the 2nd US Circuit Court of Appeals.\nWessler is also a member of the legal team representing Mahdawi as he challenges his detention in federal court.\n\u201cIt\u2019s really important that I go so they see me as a human being,\u201d Mahdawi told Al Jazeera.",
-      "category": "international",
+      "id": "NDg=",
+      "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
+      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "summary": "Share Rubio clears way to deport Somali refugees without permanent residence on social mediaUS Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States may be deported if they have not gained permanent residence status, deeming them a potential threat to national security.\nThe US State Department said Rubio\u2019s decision on Friday would allow the Department of Homeland Security (DHS) to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.\nIn a statement on Friday, Assistant Secretary Dylan Johnson said Rubio had decided that Somali refugees who do not hold green cards \u201cpresent serious adverse foreign policy consequences for the United States\u201d.\nThe State Department did not specify how many Somalis could be affected.\nForeigners admitted as refugees are eligible to apply for green cards after one year in the country.",
+      "category": "immigration",
       "bias": "left",
-      "publishedAt": "2026-12-16T00:55:37Z",
+      "publishedAt": "2026-12-19T04:57:37Z",
       "source": "Al Jazeera English"
     }
   },
   {
     "article": {
-      "id": "NTk=",
-      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
-      "title": "How is Sudan\u2019s war testing regional alliances?",
-      "summary": "Share How is Sudan\u2019s war testing regional alliances?\non social mediaEgypt has warned that Sudan\u2019s war could spread beyond its borders after the Sudanese army reported a military build-up inside neighbouring Ethiopia.\nEgypt has backed Sudan\u2019s army, while the Sudanese government has accused Ethiopia of providing military and logistical assistance to the RSF.\nCould Sudan\u2019s war become a regional conflict?\nEgypt and the UAE have participated in diplomatic efforts to end Sudan\u2019s war alongside the United States and Saudi Arabia, despite their differing positions on the conflict.",
-      "category": "international",
-      "bias": "center",
-      "publishedAt": "2026-12-16T00:11:02Z",
-      "source": "Al Jazeera English"
+      "id": "NDk=",
+      "url": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/",
+      "title": "Shiver Vertical Locks Licensing Deal With \u2018Sharknado\u2019 Studio",
+      "summary": "EXCLUSIVE: Shiver Vertical has locked a multipicture licensing deal with independent film studio and distributor The Asylum, securing vertical streaming rights to a selection of the company\u2019s titles, including the cult flick Sharknado.\nThe agreement will see Shiver adapt the traditionally formatted films into serialized 9:16 vertical programming for release on its horror and thriller streaming app.\nShiver Vertical founder and CEO Scott Vandiver and acquisitions consultant Marty Poole, CEO of Fairway Film Alliance, brokered the deal alongside The Asylum\u2019s Courtney Kinsington and David Rimawi.\nFounded by Vandiver, Shiver is a mobile streaming platform dedicated exclusively to horror and thriller programming presented in the vertical 9:16 format.\nThe Studio City-based company is also planning between 12 and 20 Shiver Originals for 2027, with Poole overseeing acquisitions and April Smallwood serving as VP of Development.",
+      "category": "technology",
+      "bias": "lean right",
+      "publishedAt": "2026-12-18T11:51:19Z",
+      "source": "Deadline"
     }
   },
   {
     "article": {
-      "id": "NjA=",
+      "id": "NTA=",
+      "url": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
+      "title": "Utah Leaders Promised a Refuge for Immigrants. They\u2019ve Aided Trump\u2019s Mass Deportation Effort.",
+      "summary": "\u201cAnd we\u2019re different because of the LDS church.\u201dIn 2010, political, business and religious leaders formalized this vision by signing a document they called the Utah Compact.\nUtah state Sen. Luz Escamilla, a Democrat and the chamber\u2019s minority leader, at the Capitol in Salt Lake City in December.\n\u201cWe will all catch heat if we end up on this \u2018sanctuary\u2019 list.\u201d\u201cIt is extortion,\u201d responded the Utah Sheriffs Association\u2019s executive director, Scott Burns.\n(Utah State Courts revised its policy in June, prohibiting ICE agents from making detentions in nonpublic areas of courthouses.)\nIn September, a Spanish Fork resident was detained by ICE agents at the Provo airport before boarding a flight to California because his visa had expired.",
+      "category": "immigration",
+      "bias": "left",
+      "publishedAt": "2026-12-18T10:30:00Z",
+      "source": "ProPublica"
+    }
+  },
+  {
+    "article": {
+      "id": "NTE=",
       "url": "https://www.dailymail.com/news/article-16371275/Net-migration-two-million-350-000-small-boat-arrivals-Burnhams-10-year-plan-predicts-Reform.html",
       "title": "Net migration of more than two million and 350,000 small boat arrivals during Burnham's 10 year plan, predicts Reform",
       "summary": "Net migration to Britain could hit more than two million during Labour's 10-year plan, leaving the country 'unrecognisable', according to Reform.\nBasing its calculations on official data, it said net migration \u2013 the difference between those arriving and those leaving \u2013 would be 2.3million.\nReform said that based on Office for National Statistics projections, net migration will rise after a current dip to 230,000 a year.\n'By 2036, over seven million people will have come to Britain and cumulative net migration will be around 2.3million,' Reform's paper went on.\n'We have brought net migration to 77,000, down 92 per cent from its peak under the Conservatives.",
@@ -733,11 +625,23 @@
   },
   {
     "article": {
-      "id": "NjE=",
+      "id": "NTI=",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers.\nThe rebrand aims to convince lawmakers that its TP-Link Systems (now Arqorem) business, based in Irvine, California, is totally separate from the Chinese TP-Link Technologies it separated from in 2024.\nAccording to Arqorem, the similarity of their names \u201chas continued to cause confusion among customers and partners.\u201d The TP-Link name will still be used on the company\u2019s Wi-Fi router products, however, with the Tapo, Omada, and Aginet brands also remaining under the overarching Arqorem company name.\n\u201cWe want more of the products we sell in the U.S. to be designed, tested and built here in America,\u201d Arqorem CEO and founder Jeffrey Chao said in a press release.\n\u201cOur new corporate identity reflects who we are today, the breadth of our business and our ambition for the future.",
+      "category": "technology",
+      "bias": "lean right",
+      "publishedAt": "2026-12-18T11:55:56Z",
+      "source": "The Verge"
+    }
+  },
+  {
+    "article": {
+      "id": "NTM=",
       "url": "https://abcnews.com/Politics/trump-administrations-top-economic-diplomat-jacob-helberg-stepping/story?id=139020827",
       "title": "Trump administration\u2019s top economic diplomat Jacob Helberg stepping down: First to ABC",
       "summary": "Undersecretary of State for Economic Affairs Jacob Helberg, a key player in the State Department\u2019s push to technologically outcompete China, said he plans to leave the Trump administration in early January 2027.\nHelberg has served as the U.S.\u2019s top economic diplomat since January 2025, acting as a trusted adviser to Secretary of State Marco Rubio on matters including emerging technologies, bilateral trade and supply chain security.\nDuring his time at the State Department, Helberg spearheaded the creation of Pax Silica -- an economic-security initiative aimed at protecting access to critical minerals vital to the manufacturing of advanced technologies by reducing dependence on China.\n\"Serving the United States of America has been the honor of a lifetime.\u201dBefore joining the Trump administration, Helberg was senior adviser to Palantir Technologies CEO Alex Karp.\nHe also served as a commissioner of the U.S.-China Economic and Security Review from 2022 to 2024.",
-      "category": "international",
+      "category": "economics",
       "bias": "center",
       "publishedAt": "2026-12-17T23:23:24Z",
       "source": "Abcnews.com"
@@ -745,19 +649,19 @@
   },
   {
     "article": {
-      "id": "NjI=",
-      "url": "https://uk.news.yahoo.com/g20-takeaways-boost-russia-warm-214802946.html",
-      "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
-      "summary": "Asked by CNN on Tuesday whether he thought Russia had invaded Ukraine, Witkoff declined to answer.\nAdvertisement AdvertisementAdvertisement Advertisement\"Isolation of Russia in process,\" the Russian Embassy in Kenya captioned the photos on X, adding the face-in-clouds emoji.\nXi reiterated China's willingness to cooperate with the US but did not announce new agreements between the two countries.\nHe highlighted a China-led AI coalition involving dozens of countries, part of Beijing's efforts to expand its global influence over AI governance.\nTHE G20, TRUMP'S WAYOne of Trump's favorite songs \u2014 Frank Sinatra's \"My Way\" \u2014 could have been the soundtrack to his hosting of the G20 summit this week.",
+      "id": "NTQ=",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d77zz319xo",
+      "title": "Taxi driver accused of spying on Foreign Office staff for Iran to face trial",
+      "summary": "A taxi driver accused of using his job as cover to spy on Foreign Office staff on behalf of Iran will go on trial next year.\nSiavash Rastinifard, from Borehamwood, Hertfordshire, is accused of engaging in conduct likely to assist the Iranian intelligence service between 1 May 2025 and 31 March 2026.\nThe 45-year-old appeared via video link at the Old Bailey where Mrs Justice Cheema-Grubb set a date for a six-week trial in October.\nOriginally from Iran, Rastinifard became a British citizen in 2018.\nA plea hearing was set for May and a provisional trial date given for 18 October at Bristol Crown Court.",
       "category": "international",
-      "bias": "left",
-      "publishedAt": "2026-12-16T03:28:40Z",
-      "source": "Yahoo Entertainment"
+      "bias": "center",
+      "publishedAt": "2026-12-18T11:41:44Z",
+      "source": "BBC News"
     }
   },
   {
     "article": {
-      "id": "NjM=",
+      "id": "NTU=",
       "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
       "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
       "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid war escalation.\nShare Qatar continuing mediation efforts between US and Iran, prime minister says on social mediaQatar says it is continuing mediation efforts between the United States and Iran, in coordination with regional and international partners, in an effort to keep dialogue open and find a way to end the war on all fronts.\nIn an interview with the Qatar News Agency (QNA) on Friday, Qatari Prime Minister and Foreign Affairs Minister Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani called on all sides to exercise maximum restraint to ease tensions and prevent a new wave of escalation in the region.\n\u201cDialogue is the only path to sustainable solutions for all regional and international crises,\u201d Sheikh Mohammed said.\nIn August, Sheikh Mohammed held meetings in Tehran to discuss key issues including the future of the Strait of Hormuz.",
@@ -769,19 +673,7 @@
   },
   {
     "article": {
-      "id": "NjQ=",
-      "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
-      "title": "House again fails to advance crucial defense spending bill",
-      "summary": "The outside of the Capitol building, Dec. 10, 2026.\nThe outside of the Capitol building, Dec. 10, 2026.\nThe outside of the Capitol building, Dec. 10, 2026.\nThe outside of the Capitol building, Dec. 10, 2026.\nThe outside of the Capitol building, Dec. 10, 2026.",
-      "category": "economics",
-      "bias": "center",
-      "publishedAt": "2026-12-16T00:14:05Z",
-      "source": "Abcnews.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NjU=",
+      "id": "NTY=",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations",
       "title": "Iranian FM visits western Africa to build trade and security relations",
       "summary": "Sahel region countries are changing their alliances with Western powers.\nThose three nations are in the Sahel region.\nAll have military governments, and their relations with traditional Western powers have been souring.\nSo, despite the international blockade and sanctions against Tehran, is it still business as usual on the trade front?\nPresenter: Rob MathesonGuests:Hassan Ahmadian \u2013 Associate professor, University of TehranOvigwe Eguegu \u2013 Policy analyst, Development ReimaginedEric Lob \u2013 Associate professor, Florida International University",
@@ -793,7 +685,7 @@
   },
   {
     "article": {
-      "id": "NjY=",
+      "id": "NTc=",
       "url": "https://www.deseret.com/politics/2026/12/16/congress-risk-breaking-ndaa-streak/",
       "title": "Congress at risk of not passing annual defense bill for first time in 65 years",
       "summary": "The Pentagon, the headquarters for the U.S. Department of Defense, is seen from the air, Sept. 20, 2025, in Arlington, Va.Congress is at risk of failing to pass the National Defense Authorization Act before the end of the year, which would mark the first time in 65 years that the federal government has not approved the must-pass annual defense policy bill.\nIt\u2019s the third time the bill has failed to advance in the House within the last week.\nHouse Democratic leaders pressed their members to vote against the bill because of its omission of language restricting funding for the war in Iran.\nDefense hawks in Congress have also warned of the consequences of the NDAA does not get passed in this Congress.\n\u201cThere are a number of major changes in authorities and authorizations to modernize our purchasing methods that will not go into effect unless we pass the bill.",
@@ -805,110 +697,26 @@
   },
   {
     "article": {
-      "id": "Njc=",
-      "url": "https://www.yahoo.com/news/politics/articles/house-approves-short-term-extension-033248131.html",
-      "title": "House approves short-term extension of divisive national security surveillance measure",
-      "summary": "The law, Section 702 of the Foreign Intelligence Surveillance Act, grants American spy agencies sweeping powers to collect and examine the communications of foreigners located outside the U.S. without first getting a warrant.\nAdvertisement AdvertisementAdvertisement AdvertisementThe program had expired in June after congressional efforts to temporarily extend it failed in bipartisan fashion.\nSpeaker Mike Johnson said he told Republicans in their conference meeting this week that the extension was critical.\nBut officials have called a warrant requirement legally unnecessary and onerous, and have said the bureau has added significant new compliance requirements to protect Americans' information.\nA March opinion from the secretive Foreign Intelligence Surveillance Court certified the program's renewal for another 12 months, meaning that Section 702's authority is expected to remain intact through then.",
-      "category": "economics",
-      "bias": "lean left",
-      "publishedAt": "2026-12-17T03:32:48Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "Njg=",
-      "url": "https://www.businessinsider.com/trump-white-house-highest-paid-staffers-who-left",
-      "title": "Trump's White House has lost many of its highest-paid staffers. See the full list and how much they made.",
-      "summary": "Some of the highest earners in the second Trump administration have moved on from the East Wing in pursuit of new ventures.\nCommunications director Steven Cheung, who left a mark with his combative online presence, announced he was leaving the administration on December 8.\nLast year, he had the second-highest White House salary, according to the payroll document presented to Congress.\nMany of the highest earners who have left the administration have come from the Crypto Council established by the president just days after taking office, which now sits unstaffed and faces an uncertain future.\nSee who has left the Trump White House so far, how much they made, and where they have gone.",
-      "category": "economics",
-      "bias": "left",
-      "publishedAt": "2026-12-17T13:17:01Z",
-      "source": "Business Insider"
-    }
-  },
-  {
-    "article": {
-      "id": "Njk=",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "summary": "The Cuban government has said it is releasing more than 700 prisoners to coincide with the Christmas holidays, as part of an ongoing process brokered with the US and the Vatican.\nThe Caribbean nation's Foreign Ministry said 709 people had been granted presidential pardons before the end of their sentence, marking the third round of releases this year.\nCuba's Foreign Ministry did not provide a timeline for the releases but said has previously said individuals will \"receive their respective benefits gradually\".\nRecent early releases of prisoners come after an agreement struck with the US and the Vatican last year amid pressure from the Trump administration.\nThe Cuban Foreign Ministry claimed that more than 11,000 prisoners had benefitted from early release since 2011.",
-      "category": "international",
-      "bias": "right",
-      "publishedAt": "2026-12-16T17:45:34Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "NzA=",
-      "url": "https://m.economictimes.com/markets/bonds/foreign-currency-bond-sales-hit-record-28-5-billion-in-2026/articleshow/136805723.cms",
-      "title": "Foreign currency bond sales hit record $28.5 billion in 2026",
-      "summary": "Honasa Consumer * Investments in securities are subject to market risks.\nThese are indicative and should not be interpreted as investment advice or guaranteed returns.\n\"The market was also conducive for large issuances from India which meant that many issuers who otherwise would not have hit the markets did so,\" he said.Under the special window, operationalised on June 8 to boost dollar inflows and strengthen foreign exchange reserves, RBI said banks could swap FCNR(B) deposits with the central bank under a zero-cost hedging facility.\nBoth these schemes removed the need for the borrowers to hedge their future dollar liabilities, while boosting forex reserves.Vinod Venkatesh, co-head of financing solutions, HSBC India, said $7.2 billion was raised outside of the swap windows on the back of better pricing outcomes, efficient security and covenant structures.\nNaik from Citi said many of the issuers will not need to look overseas next year too.",
-      "category": "economics",
-      "bias": "left",
-      "publishedAt": "2026-12-17T00:36:36Z",
-      "source": "Economictimes.com"
-    }
-  },
-  {
-    "article": {
-      "id": "NzE=",
-      "url": "https://www.channelnewsasia.com/singapore/pm-wong-canada-megaspeed-goodwill-trust-6724561",
-      "title": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong",
-      "summary": "SINGAPORE: Singapore continues to enjoy \"considerable goodwill and trust\" associated with its high standing among its international partners amid the ongoing investigations into Megaspeed, Prime Minister Lawrence Wong said on Thursday (Dec 17).\nSingapore's ability to navigate a range of challenges in 2026 while keeping its economy resilient and strengthening international partnerships, should also give the country confidence going into the new year, he added.\nSpeaking to the media in Ottawa at the end of his trip to the United States and Canada, Mr Wong said the government takes the potential impact of the Megaspeed saga on Singapore's reputation as a trusted international business and technology hub seriously.\n\"From my interactions with many partners during these last few days, I would say there is still considerable goodwill and trust associated with Singapore's high standing,\" said Mr Wong, who is also Singapore's finance minister.\n\"And that's something that ... we do not take for granted, and we must continue to work very hard to uphold our reputation, our standing, and the trust that our partners have in Singapore.",
-      "category": "international",
-      "bias": "lean left",
-      "publishedAt": "2026-12-18T04:00:19Z",
-      "source": "CNA"
-    }
-  },
-  {
-    "article": {
-      "id": "NzI=",
-      "url": "https://www.dw.com/en/indias-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853",
-      "title": "Middle East conflict puts India's energy security to test",
-      "summary": "India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.\nS&P Global, a market research firm, estimates that about 41% of India's crude imports passed through Hormuz in 2025, rising to more than one half in early 2026.\nThis included sourcing crude oil from more than 40 countries in the first half of 2026.\nRussia was the largest single supplier, with its share peaking at about 55% of India's crude in July, according to ship tracking firm Kpler.\nThe pressure from Washington over India's Russian oil purchases is political rather than driven by geo-economic realities,\" Anil Wadhwa, a former Indian ambassador to Oman, told DW.",
-      "category": "environment",
-      "bias": "center",
-      "publishedAt": "2026-12-17T14:27:00Z",
-      "source": "DW (English)"
-    }
-  },
-  {
-    "article": {
-      "id": "NzM=",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back",
-      "title": "Trump\u2019s G20 photo lineup sparks debate as UK\u2019s Burnham put at the back",
-      "summary": "In the Group of 20 summit\u2019s \u201cfamily photo\u201d, United States President and host Donald Trump stands front and centre while longstanding ally British Prime Minister Andy Burnham stands at the back.\nUS-UK relations run much deeper than the interpersonal relationship between the president and prime minister,\u201d Mumford told Al Jazeera.\nSpecial relationshipThe idea of a \u201cspecial relationship\u201d between the US and the UK was popularised by World War II-era Prime Minister Winston Churchill.\nFrom former Conservative Prime Minister Boris Johnson to current Labour Prime Minister Burnham, British leaders have entrenched Ukraine support as part of their foreign policy.\nTrump justified this on the grounds that Russia is a member of the G20 and Ukraine is not,\u201d she said.",
+      "id": "NTg=",
+      "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages",
+      "title": "\u2018My son struggles to breathe\u2019: Sudan\u2019s displaced face medicine shortages",
+      "summary": "Khartoum, Sudan \u2013 Life is gradually returning to Sudan\u2019s capital, Khartoum, as residents make their way back to homes they were forced to leave behind amid the country\u2019s bloody civil war.\nAt the same time, even getting water for drinking and daily use had become extremely difficult,\u201d she tells Al Jazeera.\n\u201cSometimes my son struggles to breathe at night, and I have to give him different medications to help him.\nThe war has left people facing increasingly difficult economic circumstances, while medicine prices continue to rise,\u201d she says.\nInflation has also pushed up the cost of transporting and distributing medicines, making it harder to reach displaced people across Sudan.",
       "category": "international",
       "bias": "left",
-      "publishedAt": "2026-12-16T07:24:57Z",
+      "publishedAt": "2026-12-19T06:52:02Z",
       "source": "Al Jazeera English"
     }
   },
   {
     "article": {
-      "id": "NzQ=",
-      "url": "https://tech.yahoo.com/ai/breaking-news/article/more-than-200-million-in-stolen-nvidia-chips-recovered-in-california-160434429.html",
-      "title": "More than $200 million in stolen Nvidia chips recovered in California",
-      "summary": "Police recovered more than $200 million worth of Nvidia chips in California after pulling over a tractor-trailer that had been reported stolen.\n(Cheng Xin via Getty Images)Nvidia chips worth more than $200 million were recovered last week from a tractor-trailer that was reported stolen, local police said.\nThe alleged theft comes as Nvidia is under increasing scrutiny over how its chips have ended up in the hands of Chinese companies despite strict export controls on advanced chips.\nNvidia CEO Jensen Huang recently testified on the matter before the House Intelligence and Senate Banking committees in separate hearings.\nHuang later reportedly admitted to two additional affairs with foreign women as part of testimony before the House Intelligence Committee.",
-      "category": "technology",
-      "bias": "center",
-      "publishedAt": "2026-12-16T16:04:34Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "NzU=",
-      "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster",
-      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
-      "summary": "Share US to end temporary legal status for Sudan despite humanitarian disaster on social mediaThe United States is set to terminate Temporary Protected Status (TPS) for Sudanese nationals amid a wider rollback of the immigration programme under President Donald Trump.\nThe US Citizenship and Immigration Services (USCIS) posted an alert on Wednesday announcing the end of nearly three decades of protections for Sudanese nationals.\nIn a statement, Homeland Security Secretary Markwayne Mullin said he had determined that Sudan \u201cno longer meets the law\u2019s requirements to be designated for Temporary Protected Status\u201d.\nWhile under TPS protections, foreign nationals can receive temporary work and travel authorisations from the US government.\nSudan is the latest in a group of roughly 15 countries that have lost TPS protections since Trump returned to office in 2025.",
+      "id": "NTk=",
+      "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+      "title": "Rubio determines Somali refugees without permanent residence can be deported",
+      "summary": "(AP Photo/Marta Lavandier)Secretary of State Marco Rubio, accompanied by Commerce Secretary Howard Lutnick, left, speaks during a news conference at the G20 Summit in Doral, Fla., Tuesday, Dec. 15, 2026.\n(AP Photo/Marta Lavandier)Secretary of State Marco Rubio, accompanied by Commerce Secretary Howard Lutnick, left, speaks during a news conference at the G20 Summit in Doral, Fla., Tuesday, Dec. 15, 2026.\n(AP Photo/Marta Lavandier)WASHINGTON -- Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.\nThe State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.\nAnd, it said conditions in Somalia, which struggled for decades without a functioning central government made it impossible to properly vet Somali refugees.",
       "category": "immigration",
-      "bias": "lean left",
-      "publishedAt": "2026-12-16T22:38:57Z",
-      "source": "Al Jazeera English"
+      "bias": "left",
+      "publishedAt": "2026-12-19T01:05:46Z",
+      "source": "Abcnews.com"
     }
   }
 ]
