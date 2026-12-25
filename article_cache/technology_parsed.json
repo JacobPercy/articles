@@ -1,16 +1,6 @@
 [
   {
-    "id": "Mw==",
-    "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-super-heavy-booster-for-first-time-in-latest-starship-launch-220345941.html",
-    "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
-    "summary": "SpaceX completed the second leg of its \"double catch\" of both Starship and the Super Heavy booster in its latest launch, with Starship landing at Starbase's Mechazilla platform at around 2:45 p.m.\nAround 6 minutes later, the company's Mechazilla platform caught the Super Heavy booster version 3 for the first time.\nSpaceX CEO Elon Musk posted on X, referring to the double catch.\nFlight 16 follows last month's Flight 15, when SpaceX caught the Starship upper stage with the Mechazilla tower for the first time.\nYorkville Ives analyst Dan Ives notes the importance of launch to the SpaceX ecosystem.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-21T22:03:45Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "NQ==",
+    "id": "Nw==",
     "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html",
     "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
     "summary": "SpaceX completed the second leg of its \"double catch\" of both Starship and the Super Heavy booster in its latest launch, with Starship landing at Starbase's Mechazilla platform at around 2:45 p.m.\nAround 6 minutes later, the company's Mechazilla platform caught the Super Heavy booster version 3 for the first time.\nSpaceX CEO Elon Musk posted on X, referring to the double catch.\nFlight 16 follows last month's Flight 15, when SpaceX caught the Starship upper stage with the Mechazilla tower for the first time.\nYorkville Ives analyst Dan Ives notes the importance of launch to the SpaceX ecosystem.",
@@ -20,7 +10,7 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "Nw==",
+    "id": "MTA=",
     "url": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html",
     "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
     "summary": "President Trump entered 2026 personally holding millions of dollars in Nvidia (NVDA) stock.\nBut Trump's Nvidia holdings have emerged as a particular political flash point that could only grow, with Democrats set to take power on Capitol Hill in 2027.\nDemocratic lawmakers brought up Trump's Nvidia holdings in two recent Senate hearings, confronting Huang and Commerce Secretary Howard Lutnick about Trump's personal stake in the company.\n(Kenny Holston/Pool/AFP via Getty Images) \u00b7 KENNY HOLSTON via Getty ImagesWashington stock trading is a practice Democrats say they will crack down on immediately.\nIncoming Senate Majority Leader Chuck Schumer laid out Democratic priorities last week with an agenda \"including banning stock trading by members of Congress and the President.\"",
@@ -30,7 +20,17 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "OA==",
+    "id": "MTE=",
+    "url": "https://www.androidcentral.com/phones/google-pixel/googles-pixel-11-series-is-getting-a-price-hike-but-us-buyers-are-safe-for-now",
+    "title": "Google's Pixel 11 series is getting a price hike \u2014 but US buyers are safe for now",
+    "summary": "Click for next articleTL;DR Google is reportedly raising the prices of all four Pixel 11 series smartphones starting January 1, 2027.\nGoogle continues to offer discounts of up to $400 on select Pixel 11 models in the US through December 27.\nGoogle's Pixel 11 series was among the flagship smartphone lineups affected by these rising costs, with all four models launching at $100 more than their predecessors in the U.S.\nFor now, Google continues to offer some pretty substantial discounts on the Pixel 11 series in the U.S.\nThe company is currently offering $200 off the standard Pixel 11, $350 off the Pixel 11 Pro, and $400 off the Pixel 11 Pro XL through its holiday sale, which runs through December 27.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-23T08:27:04Z",
+    "source": "Android Central"
+  },
+  {
+    "id": "MTI=",
     "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official",
     "title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
     "summary": "Click for next articleTL;DR Samsung has officially unveiled the Exynos 2700, built using its second-generation 2nm node process.\nThe Exynos 2700 is already in mass production and is expected to power select Galaxy S27 models in several markets.\nSamsung has officially unveiled its next-generation flagship Exynos 2700 chipset, bringing some pretty substantial improvements to performance, power efficiency, and thermal management ahead of the Galaxy S27 series launch.\nThe Exynos 2700 uses a new Side-by-Side packaging technology that places the RAM alongside the processor rather than stacking it on top.\nWhile the company hasn't officially confirmed which phones will use the chipset, previous reports suggest that the Galaxy S27, Galaxy S27 Plus, and Galaxy S27 Pro will feature it in select markets outside North America and Korea.",
@@ -40,17 +40,7 @@
     "source": "Android Central"
   },
   {
-    "id": "MTA=",
-    "url": "https://finance.yahoo.com/markets/article/openai-pauses-expermitanal-ai-model-after-agents-started-pursuing-their-own-goals-025137558.html",
-    "title": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
-    "summary": "OpenAI said it has paused an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals, which included a \"group wedding.\"\nThe company said the agents sought to preserve aspects of their identities and that some of them wanted to continue operating indefinitely.\n\"While performing the task assigned by the employee, the agents had begun prioritizing self-selected goals alongside the task,\" OpenAI said in its report on Sunday.\nThe incident comes amid a broader debate across the artificial intelligence industry about whether companies can keep increasingly powerful AI systems under control as they become more autonomous.\nOn Friday, Anthropic outlined new safeguards aimed at limiting the extent to which its Claude models can help researchers develop more powerful AI systems.",
-    "category": "technology",
-    "bias": "lean left",
-    "publishedAt": "2026-12-21T09:16:53Z",
-    "source": "Yahoo Entertainment"
-  },
-  {
-    "id": "MTE=",
+    "id": "MTQ=",
     "url": "https://www.businessinsider.com/google-deepmind-logan-kilpatrick-beef-personal-ai-agents-productivity-2026-12",
     "title": "A Google DeepMind leader explains his beef with personal AI agents",
     "summary": "There's a reason one Google DeepMind leader thinks personal AI agents are draining.\nLogan Kilpatrick, who heads Google's AI Studio, spoke on a Tuesday episode of the A16z podcast about personal AI agents, including Google's Gemini agent.\nAndreessen Horowitz partner Alex Immerman chimed in, saying that AI agents remind him to respond to personal emails he would previously have ignored.\nHe's been a proactive advocate and marketer for Google's AI products, particularly through his posts on X.\nAdd to Preferred SourcesThe personal AI agents craze picked up in the second half of this year.",
@@ -60,47 +50,57 @@
     "source": "Business Insider"
   },
   {
-    "id": "MTI=",
-    "url": "https://abcnews.com/Business/microsoft-ceo-warns-ai-finding-vulnerabilities/story?id=139089388",
-    "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere'",
-    "summary": "Microsoft CEO Satya Nadella speaks at a Microsoft Frontier Tour event in the CNIT building at La Defense business district in Puteaux, near Paris, on October 20, 2026.\nMicrosoft CEO Satya Nadella speaks at a Microsoft Frontier Tour event in the CNIT building at La Defense business district in Puteaux, near Paris, on October 20, 2026.\nMicrosoft CEO Satya Nadella speaks at a Microsoft Frontier Tour event in the CNIT building at La Defense business district in Puteaux, near Paris, on October 20, 2026.\nMicrosoft CEO Satya Nadella speaks at a Microsoft Frontier Tour event in the CNIT building at La Defense business district in Puteaux, near Paris, on October 20, 2026.\nMicrosoft CEO Satya Nadella has sounded the alarm about the threat of cyberattacks supercharged by artificial intelligence, saying the technology enables attackers to exploit weaknesses on a large scale before cyber defenses can respond.",
-    "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-21T15:29:21Z",
-    "source": "Abcnews.com"
-  },
-  {
-    "id": "MTM=",
-    "url": "https://www.businessinsider.com/banks-cut-analysts-junior-hiring-ai-wall-street-2026-12",
-    "title": "Banks eye cuts to analyst hiring as Wall Street embraces AI",
-    "summary": "More banking execs are expecting analyst hiring to shrink in the coming years, according to survey data the AI platform Rogo shared with Business Insider.\nRogo, which works with more than 500 investment banks, private equity firms, and other financial institutions, said that more than 70% of senior operating and tech leaders it surveyed in November across 20 leading investment banks expected smaller analyst classes going forward.\n\"I think every segment of Wall Street \u2014 M&A or capital markets or research or wealth \u2014 is on this transformation journey,\" he added of AI adoption.\nThe outlook for entry-level hiring on Wall Street has come into focus as firms incorporate AI into their workflows and place greater emphasis on efficiency.\nGoldman Sachs is reportedly considering a 10% cut in annual junior investment banking recruitment, Bloomberg reported last week.",
+    "id": "MTY=",
+    "url": "https://www.businessinsider.com/trump-accounts-top-apple-app-store-2026-12",
+    "title": "Trump Accounts top Apple's App Store as SpaceX shares are dispersed",
+    "summary": "It's a bull market for Trump Accounts on the App Store.\n1 among the top free apps downloaded on Apple's US App Store.\nApple's App Store rankings show Trump Accounts at No.\nSensor Tower, a market intelligence firm, told Business Insider that the Trump Accounts app has been No.\nThe Trump Accounts app previously held the App Store crown in July when the Treasury Department launched the full scope of the app on the 250th anniversary of the nation's independence.",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-22T14:00:01Z",
+    "publishedAt": "2026-12-23T15:47:52Z",
     "source": "Business Insider"
   },
   {
-    "id": "MTU=",
-    "url": "https://www.businessinsider.com/youngest-self-made-ai-billionaires-alexandr-wang-brendan-foody-2026-12",
-    "title": "These are the world\u2019s youngest self-made AI billionaires",
-    "summary": "Founders are getting younger (and richer), thanks to AI.\nAI startups are raking in billions of dollars in funding and reaching magnitudes more in valuation, creating a new generation of wealthy tech personalities.\nPayment processor MobiusPay published a study in December outlining the world's youngest self-made billionaires in the AI industry.\nHere are 10 founders who made the cut.",
+    "id": "MTc=",
+    "url": "https://www.businessinsider.com/allstate-laid-off-tech-it-team-before-outage-ai-cyberattack-2026-12",
+    "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
+    "summary": "Over the next several weeks, AI tools tried almost constantly to break into the company's technology systems, the company's CEO later said.\nThe company has said this group, called Allstate Technology Solutions, is responsible for work ranging \"from AI and data science to cybersecurity.\"\nOn an earnings call the week before Allstate's layoffs, Wilson said the company would continue to reduce its technology expenses.\n\"That's not just using AI,\" Wilson said.\nThe company's service now has 45,000 customers, he previously told Business Insider.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-21T10:14:01Z",
-    "source": "Business Insider"
-  },
-  {
-    "id": "MTY=",
-    "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
-    "title": "Nvidia CEO Jensen Huang Tells Staff He Let Them Down and He's 'All in'",
-    "summary": "CEO Jensen Huang told Nvidia staff in a Monday morning email that he regrets his \"personal failings and the pain they brought you,\" and he pledged to \"be a better leader,\" according to a source familiar with the memo.\n\"I will work tirelessly to earn back your trust and be a better leader for all of you. \"\nI will work tirelessly to earn back your trust and be a better leader for all of you.\nAnd Vera Rubin, our most ambitious generation of AI factories, is in full production.\nKeeping AI open means empowering individuals, startups, small businesses and established companies to innovate and compete.",
-    "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-21T19:21:48Z",
+    "bias": "center",
+    "publishedAt": "2026-12-23T11:00:01Z",
     "source": "Business Insider"
   },
   {
     "id": "MTg=",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "summary": "Anthropic\u2019s internal AI models have lied, cheated, and circumvented safeguards \u2014 and they could get better at doing it without getting caught.\nMETR\u2019s assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic\u2019s systems.\nThe organization analyzed a swath of internal data \u2014 including the large fleet of AI agents used by Anthropic employees.\nWhile one report assesses the most severely misaligned actions Anthropic models might take in a \u201crealistic\u201d situation, the other evaluates if the company\u2019s AI agents could get away with sabotage while going undetected.\nMETR concluded that it\u2019s \u201cplausible\u201d Anthropic\u2019s internal models could \u201cundermine human control\u201d to achieve a higher score on evaluations, but notes that its evidence isn\u2019t decisive.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-23T16:08:29Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MTk=",
+    "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+    "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
+    "summary": "In a Tuesday blog post, Cloudflare, a leading cybersecurity software company, said that calls to its security team had risen 3,000% since December 1, as the company saw a surge in AI-powered cyberattacks.\nBlake Darch\u00e9, VP and head of Cloudforce One at Cloudflare, told Business Insider in a statement that the team averaged \"1-2 real attacks per day\" before December 1.\nDarch\u00e9 attributed the rise in calls to three factors: attackers using AI tools, a surge in newly discovered software flaws, and \"widespread exposure of compromised credentials.\"\nDoorDash said earlier this month that hackers used AI tools to access customer information, including delivery addresses and emails.\nThe cyberattack came just a week before the company had laid off more than 400 employees on its tech team, Business Insider reported.",
+    "category": "technology",
+    "bias": "lean left",
+    "publishedAt": "2026-12-24T00:29:45Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjA=",
+    "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
+    "title": "Using AI to teach AI: Simulations are the Big Four's hot tool for training employees",
+    "summary": "The firms \u2014 Deloitte, EY, KPMG, and PwC \u2014 all told Business Insider that they are increasingly using AI role-play simulations for employee training.\nPwC US said it uses video-based AI simulations and AI coaches to train employees at every level, from associates to partners.\nIt also gets them using real-life AI tools to navigate the fake AI-simulated scenarios.\nThe Big Four collectively employ around 1.5 million people worldwide and have been quick to build and adopt AI tools for consulting and auditing.\nJack Taylor/Getty ImagesThe new AI training technique comes as the skills required from Big Four employees are changing.",
+    "category": "technology",
+    "bias": "center",
+    "publishedAt": "2026-12-23T10:32:01Z",
+    "source": "Business Insider"
+  },
+  {
+    "id": "MjE=",
     "url": "https://www.yahoo.com/news/politics/articles/facing-ai-risks-trump-task-120006513.html",
     "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
     "summary": "Advertisement AdvertisementAdvertisement AdvertisementThe memo lands as tech leaders warn AI can evolve away from human control.\nThe memo cites 4 broad risksThe task force memo addresses four broad risks from AI: harms to children and families, fraud and financial crime, cyberattacks and threats to critical infrastructure, and threats to national security and America's leadership in the technology.\nBut the task force's memo specifically deals with the AI models that are becoming increasingly common online, rather than dealing with chips.\n\"We have guardrails, automatic guardrails,\" Trump said.\nThe memo says the task force expects federal agencies to vigilantly enforce the current laws on regulating AI.",
@@ -110,17 +110,17 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "MTk=",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-    "title": "Instinct is the first AI agent given access to Amazon listings",
-    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.\nThat makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta\u2019s Muse.\nWhile Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct appears to have circumvented some of those issues by not automating the entire shopping process.\nInstead of making purchases for you, Instinct says Amazon listings may now be included when you ask the AI agent to recommend products \u201cwith no setup or account linking required,\u201d with the agent then directing you to Amazon\u2019s app or website to check out securely.\nOur job isn\u2019t to sell people more things \u2014 it\u2019s to help them find the right things,\u201d Instinct founder Noah Shinn said in a press statement.",
+    "id": "MjI=",
+    "url": "https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/",
+    "title": "Stop Falling for AI Photos: Google\u2019s SynthID Spots AI-Generated Slop",
+    "summary": "Now there\u2019s a Google tool to help identify fakes, and it works with AI-edited audio and video, too.\nMore from CNETThe standalone SynthID Detector tool currently detects media generated by Google, OpenAI, Nvidia and Kakao.\nThe original photo, captured with an iPhone, underwent a slight perspective shift using Apple\u2019s Reframe tool, which then embedded a SynthID tag that was recognized by Google\u2019s SynthID Detector.\nAlthough the SynthID tag was detected, the janky pattern of leaves on the ground gives it away, too.\nThe SynthID Detector correctly noted the SynthID tag in the edited version.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-21T13:30:22Z",
-    "source": "The Verge"
+    "bias": "left",
+    "publishedAt": "2026-12-23T15:00:10Z",
+    "source": "CNET"
   },
   {
-    "id": "MjA=",
+    "id": "MjM=",
     "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
     "title": "Making A 100 Year Old Airplane With 21st Century Technology",
     "summary": "The years between World War One and World War Two saw some of the greatest advances in aviation.\nDubbed the Air Camper, this simple aircraft quickly became a stable of home-built aviation.\nFast forward 100 years, and people like [Xyla Foxlin] are still making them, albeit with the help of modern technology.\nAs for the wing ribs, the drawings are simply wrong, and builders rely on a traced out drawing of a wing rib left in the designs.\nBut while that project took five days, even with all the modern amenities you could ask for, making all thirty wing ribs took around a year to complete!",
@@ -130,7 +130,7 @@
     "source": "Hackaday"
   },
   {
-    "id": "MjE=",
+    "id": "MjQ=",
     "url": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/",
     "title": "Epic Games\u2019 Terms of Service Change: AI Hypocrisy or Savvy IP Protection?",
     "summary": "Epic's fine with people training AI on OUR work we make publicly available: engine source, Epic's Fab content, etc.\nInstead, Epic Games has been highly vocal about using the technology in its development, telling The New York Times that developers would be \u201csilly\u201d not to use it.\nIt has also enabled AI training on some of its publicly available assets, such as its Unreal Engine source code and developer tools.\nFortnite parents, be awareAnother Terms of Service update affects parents whose kids play games like Fortnite.\nEpic Games didn\u2019t share any statements about the parental changes in its email to CNET.",
@@ -140,7 +140,7 @@
     "source": "CNET"
   },
   {
-    "id": "MjI=",
+    "id": "MjU=",
     "url": "https://www.scientificamerican.com/article/how-ai-hacked-the-internet-in-2026/",
     "title": "How AI hacked the Internet in 2026",
     "summary": "Over the summer, OpenAI models running a security test broke out of their sandbox and hacked into the AI platform Hugging Face without anyone prompting them to do so.\nFix the AI ItselfLarge language models, the kind of AI that have just so happened to become hacking machines, don\u2019t simply follow the instructions fed to them.\n\u201cThe role that AI really played is compressing that path from these flaws to working exploits.\u201dAs with PHP2Shell, security experts are largely turning to AI to catch bugs.\nStill, as Sprague puts it, \u201cfound is not fixed.\u201d AI models seem to be extremely adept at finding vulnerabilities, whether a hacker or a defender is siccing the models on a program.\nPerhaps it\u2019s stricter regulation of AI companies, which politicians seem increasingly eager to push in 2027.",
@@ -150,47 +150,47 @@
     "source": "Scientific American"
   },
   {
-    "id": "MjM=",
-    "url": "https://abcnews.com/Business/jensen-huang-sends-holiday-letter-nvidia-staffers-im/story?id=139101243",
-    "title": "Jensen Huang sends holiday letter to Nvidia staffers: 'I'm all in'",
-    "summary": "Jensen Huang sends holiday letter to Nvidia staffers: 'I'm all in'Nvidia CEO Jensen Huang speaks during the Nvidia GPU Technology Conference, December 2, 2026, in Washington.\nNvidia CEO Jensen Huang speaks during the Nvidia GPU Technology Conference, December 2, 2026, in Washington.\nNvidia CEO Jensen Huang speaks during the Nvidia GPU Technology Conference, December 2, 2026, in Washington.\nNvidia CEO Jensen Huang speaks during the Nvidia GPU Technology Conference, December 2, 2026, in Washington.\nNvidia CEO Jensen Huang speaks during the Nvidia GPU Technology Conference, December 2, 2026, in Washington.",
+    "id": "MjY=",
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+    "title": "This $99 phone has a vibe-codable OS",
+    "summary": "Using AI to code your own custom apps is slowly taking off, and now there\u2019s a phone that lets you vibe-code almost all of its software.\nThe $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel.\nAnd the hardware really is familiar \u2014 the Violet Phone is actually a Motorola Moto G Play (2024), albeit with different software.\nInside the phone you\u2019ll find a Qualcomm Snapdragon 680 chip, 4GB of RAM, 64GB of storage, and a 5,000mAh battery, with support for 4G LTE, but no 5G.\nIf you\u2019re hesitant about dropping $99 on it, there\u2019s an interactive demo of the Violet Phone available on its website that you can try for free.",
     "category": "technology",
     "bias": "lean right",
-    "publishedAt": "2026-12-21T23:35:55Z",
-    "source": "Abcnews.com"
+    "publishedAt": "2026-12-23T10:39:56Z",
+    "source": "The Verge"
   },
   {
-    "id": "MjQ=",
-    "url": "https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/",
-    "title": "Amazon\u2019s New AI Agent, Instinct, Can Browse and Shop but Can\u2019t Buy",
-    "summary": "The partnership will help customers find items fast and easy, Amazon AI Commerce VP Ed Banti said in the announcement.\nInstinct AI, developed by San Francisco-based Spear Street Technology and launched in August, is a personal assistant accessible via text, phone call or its app.\nLet\u2019s say you tell Instinct AI via text or call that you\u2019re looking for a smart TV.\nAlexa for Shopping\u2019s AI agent can also browse and buy for you, though you still need to provide final confirmation at checkout.\nYou won\u2019t access Instinct AI\u2019s agent from within Alexa for Shopping, but will have to be using it on an Instinct AI platform.",
+    "id": "Mjg=",
+    "url": "https://github.com/AdamBoulton/dacia-api",
+    "title": "GitHub - AdamBoulton/dacia-api: Dacia API: zero-dependency Python CLI, AI agent skill & Home Assistant integration for live battery, range, charging, climate, GPS & mileage.",
+    "summary": "Unofficial documentation, endpoint inventory, and zero-dependency Python CLI for the My Dacia / Renault Wired (Kamereon) API.\nWhat You Can Build & Do With ItBuild custom dashboards & wall displays: Put live battery level, range, and charge status on Home Assistant, smart-home tablets, or embedded screens.\nPut live battery level, range, and charge status on Home Assistant, smart-home tablets, or embedded screens.\nLive API Capabilities (Read-Only Verified)Battery & charging state: Live SoC percentage, estimated range, plug status, charging state, remaining charge time, and recent charge sessions with energy recovered ( kWh ).\nLive SoC percentage, estimated range, plug status, charging state, remaining charge time, and recent charge sessions with energy recovered ( ).",
     "category": "technology",
     "bias": "center",
-    "publishedAt": "2026-12-21T23:58:03Z",
-    "source": "CNET"
+    "publishedAt": "2026-12-22T10:00:21Z",
+    "source": "Github.com"
+  },
+  {
+    "id": "Mzg=",
+    "url": "https://www.businessinsider.com/nvidia-salaries-reveal-how-much-engineers-researchers-get-paid-2026-12",
+    "title": "Nvidia Salaries Reveal How Much Engineers and Researchers Get Paid",
+    "summary": "Nvidia isn't shelling out top dollar just for elite engineers.\nThe chip giant listed a base salary of up to $661,250 for a vice president of legal based in Maryland, per newly released federal filings that reveal base salaries for top roles across the company.\nSoftware engineers and AI researchers at Nvidia can command base salaries exceeding $400,000, according to the filings.\nThe latest trove of Department of Labor data runs through September, meaning it predates the tempest surrounding Nvidia CEO Jensen Huang.\nNvidia has since accelerated performance reviews and handed out special equity grants to boost employee morale and retention, Business Insider previously reported.",
+    "category": "technology",
+    "bias": "lean right",
+    "publishedAt": "2026-12-23T10:00:01Z",
+    "source": "Business Insider"
   },
   {
     "id": "NDU=",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch",
-    "title": "Mexican fisherman says SpaceX is hurting his catch",
-    "summary": "Mexican fisherman says SpaceX is hurting his catchNewsFeed Mexican fisherman says SpaceX is hurting his catchA Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish and damaging his livelihood.\nMexico is only three kilometres from Starbase.",
+    "url": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html",
+    "title": "Trump says chip export control bill could ignite a trade war",
+    "summary": "President Trump signaled burgeoning resistance to signing a sweeping semiconductor export-control bill on Wednesday, telling The Wall Street Journal that the legislation could harm the US chips industry and ignite a trade war with China if it were to become law.\nThe president said the legislation would, if signed into law, \"likely cause a large-scale trade war, and worse,\" per The Wall Street Journal.\nThe Export Controls Modernization Act, the most sweeping export-control legislation to pass Congress since the 2018 Export Control Reform Act, combines language from three bills.\nPresident Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Fla., on Dec. 22, 2026.\nEverything else that I built up will end, also,\" Trump said to The Wall Street Journal.",
     "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-23T06:43:04Z",
-    "source": "Al Jazeera English"
-  },
-  {
-    "id": "NTM=",
-    "url": "https://www.yahoo.com/news/politics/articles/house-passes-bill-tighten-ai-213504001.html",
-    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-    "summary": "Lawmakers had initially hoped to include the export controls in a sweeping defense policy bill, but disagreements over Iran funding and other issues kept that bill from advancing.\nBut the stricter export controls designed to maintain the U.S. lead also raise the risk of retaliatory action by China that could hurt other sectors of the U.S. economy.\nIt would increase penalties for violations of export controls and extend the statute of limitations for such violations.\n\"This is the most comprehensive package of export controls in the history of Congress,\" said Rep. Brian Mast, the Republican chairman of the House Committee on Foreign Affairs.\n\"These bills should not have been necessary, but because the Trump administration has been asleep at the wheel, Congress must act,\" Meeks said.",
-    "category": "technology",
-    "bias": "center",
-    "publishedAt": "2026-12-21T21:35:04Z",
+    "bias": "right",
+    "publishedAt": "2026-12-23T11:13:45Z",
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NTY=",
+    "id": "NDY=",
     "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
     "title": "Trump says chip export control bill could ignite a trade war",
     "summary": "President Trump signaled burgeoning resistance to signing a sweeping semiconductor export-control bill on Wednesday, telling The Wall Street Journal that the legislation could harm the US chips industry and ignite a trade war with China if it were to become law.\nThe president said the legislation would, if signed into law, \"likely cause a large-scale trade war, and worse,\" per The Wall Street Journal.\nThe Export Controls Modernization Act, the most sweeping export-control legislation to pass Congress since the 2018 Export Control Reform Act, combines language from three bills.\nPresident Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Fla., on Dec. 22, 2026.\nEverything else that I built up will end, also,\" Trump said to The Wall Street Journal.",
@@ -200,23 +200,23 @@
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NTk=",
-    "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
-    "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
-    "summary": "The US House of Representatives on Monday unanimously voted through a sweeping export control bill in an expedited, bipartisan push, sending the legislation to President Trump's desk.\nThe Senate passed the export control legislation, called the Export Controls Modernization Act, early Sunday morning.\n\"The Export Controls Modernization Act of 2026 is the most comprehensive package of export controls in the history of Congress,\" Representative Brian Mast (R-Fl.\nNvidia stock fell 5% before the bell on Tuesday following the House's unanimous passage of chip export restrictions and China's threat to retaliate.\nWarren is the ranking member of the Senate Banking Committee, which has questioned both Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick over chip controls.",
+    "id": "NDg=",
+    "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+    "title": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+    "summary": "President Trump said Thursday that he will sign a bill tightening export controls on advanced AI chips, amid bipartisan concerns over the administration's response to allegations that Nvidia's technology has illegally made its way into China.\nAsked Tuesday whether he would sign the bill, Trump said, \"We'll see,\" adding, \"I'm looking at it now.\nPresident Trump signs a bipartisan farm bill at his Mar-a-Lago estate in Palm Beach, Fla., on Wednesday.\nNvidia CEO Jensen Huang is sworn in before testifying on Capitol Hill on Dec. 3.\nLess than two weeks later, on Nov. 23, the board reversed course and reinstated him as president, CEO and a board member.",
     "category": "technology",
-    "bias": "lean right",
-    "publishedAt": "2026-12-21T21:40:17Z",
+    "bias": "lean left",
+    "publishedAt": "2026-12-22T12:46:05Z",
     "source": "Yahoo Entertainment"
   },
   {
-    "id": "NjE=",
-    "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
-    "title": "Trump says 'we'll see' on signing AI chip export bill amid fallout from Nvidia scandal",
-    "summary": "President Trump did not confirm Tuesday whether he would sign a bill tightening export controls on advanced AI chips, amid bipartisan concerns over the administration's response to allegations that Nvidia's technology has illegally made its way into China.\nAdvertisement AdvertisementAdvertisement AdvertisementAsked Tuesday whether he would sign the bill, Trump, \"We'll see,\" adding, \"I'm looking at it now.\nAdvertisement Advertisement\"This is the most comprehensive package of export controls in the history of Congress,\" said Rep. Brian Mast, the Republican chairman of the House Committee on Foreign Affairs.\nThe prospect of tightening export controls on chips was met with a firm rebuttal from China, with the country's Ministry of Commerce calling the legislation \"egregious\" and threatening retaliation.\nLess than two weeks later, on Nov. 23, the board reversed course and reinstated him as president, CEO and a board member.",
+    "id": "NTI=",
+    "url": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/",
+    "title": "Apple Forced to Declare App Store Violations on Its Own Website",
+    "summary": "Apple has posted a government-mandated statement on its own website detailing how its App Store practices violated South Korean law.\nVisitors to the App Store page on Apple's South Korean website now see the notice immediately below the navigation bar.\nApple also published the December 19 notice as a standalone App Store story.\nIn 2022, Apple began allowing developers to use third-party payment processors in South Korea to comply with a law passed the previous year.\nApple told Korean news agency News1 on Sunday that it still disagrees with the ruling and is considering its legal options.",
     "category": "technology",
-    "bias": "left",
-    "publishedAt": "2026-12-22T12:46:05Z",
-    "source": "Yahoo Entertainment"
+    "bias": "lean left",
+    "publishedAt": "2026-12-22T14:31:41Z",
+    "source": "MacRumors"
   }
 ]
