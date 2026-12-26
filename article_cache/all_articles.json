@@ -2,21 +2,9 @@
   {
     "article": {
       "id": "MA==",
-      "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html",
-      "title": "Consumer confidence plunges in largest monthly drop since 2020",
-      "summary": "Consumer confidence plunged from the previous month as Americans' near-term outlook for income, business, and labor market conditions soured.\nFrom November to December, the Conference Board's consumer confidence index fell to 92.2, dropping 10.2 points from 102.4 in November.\nExcluding that drop, you have to go back to August 2011 to see a larger one.\"\nRead more: What is consumer confidence, and why does it matter?\nAs Americans expect higher interest rates over the next 12 months, plans to purchase autos and homes decreased this month.",
-      "category": "economics",
-      "bias": "left",
-      "publishedAt": "2026-12-22T16:22:17Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "MQ==",
       "url": "https://finance.yahoo.com/economy/policy/article/seven-months-in-economists-grade-kevin-warshs-start-as-fed-chairman-172135925.html",
       "title": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
-      "summary": "Seven months into his tenure as Federal Reserve chairman, Kevin Warsh has lived up to expectations for reforms to the central bank: He has established task forces to scrutinize long-standing practices and sought a broad range of input.\nAs the year draws to a close, core inflation remains stuck above 3% \u2014 and still close to 4% including energy \u2014 despite two rate hikes this fall.\nRead more: How much control does the president have over the Fed and interest rates?\nRather than looking through the supply shock, the Warsh-led Fed pivoted, delivering two 25 basis point rate hikes in September and December.\nFed independence: Standing firm under White House pressureIf stubborn inflation complicated Warsh's marks on prices, his response to it has won praise amid fears about the Federal Reserve's independence.",
+      "summary": "If stubborn inflation complicated Warsh's marks on prices, his response to it has won praise amid fears about the Federal Reserve's independence.\n\"The Fed has delivered two rate increases in September and December when the president was publicly attempting to pressure the Fed to cut rates,\" Hamrick said.\n\"A lot of us overreacted to some very aggressive and at times strange communications Chair Warsh made in the run-up to his confirmation and in his first couple months in the office,\" Posen said.\nFormer Cleveland Fed president Loretta Mester described Warsh's evolving style as a natural learning curve for any new Fed chair.\nFed Chair Kevin Warsh arrives at the annual Jackson Hole Economic Policy Symposium on Friday, Aug. 28, 2026, in Moran, Wyo.",
       "category": "economics",
       "bias": "left",
       "publishedAt": "2026-12-23T17:21:35Z",
@@ -25,7 +13,7 @@
   },
   {
     "article": {
-      "id": "Mg==",
+      "id": "MQ==",
       "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
       "title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
       "summary": "The Personal Consumption Expenditures index \u2014 the Fed's preferred inflation gauge \u2014rose 3.8% last month, compared with expectations for 3.7%, and held the same level as the prior month.\nStripping out volatile energy and food prices, core inflation rose 3.4%, one tenth higher than expectations of the same level as October's 3.3%.\nMonth over month, core inflation rose 0.2%, in line with expectations and down from 0.3%.\nJoseph Brusuelas, chief economist for RSM, said he expects back-to-back rate hikes in January and March at a minimum.\n\"Once one looks under the topline inflation numbers, there is but one takeaway: persistent inflation demands further Fed rate hikes,\" he said.",
@@ -37,19 +25,19 @@
   },
   {
     "article": {
-      "id": "Mw==",
-      "url": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html",
-      "title": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
-      "summary": "In a new note, Citi's strategy team calls for the S&P 500 (^GSPC) to reach 8,300 by the end of next year, up from 7,315 today.\nCiti said that roughly 40% of the S&P 500 is down at least 20% from its highs in the second half of 2026.\nThat's an enormous amount of damage hiding beneath the surface of a market that, on the whole, has held up pretty well.\nThe Russell 2000 (^RUT) is up 8.6%, the Nasdaq Composite (^IXIC) has gained 7.6%, the S&P 500 (^GSPC) is up 7.4%, and the Dow Jones Industrial Average (^DJI) is lagging with a 3.6% gain through Monday's close.\nIn the end, the S&P 500 could be partying in 2027.",
-      "category": "economics",
-      "bias": "lean right",
-      "publishedAt": "2026-12-22T16:44:03Z",
-      "source": "Yahoo Entertainment"
+      "id": "Mg==",
+      "url": "https://www.businessinsider.com/holiday-market-vendors-embrace-ai-tools-but-reject-ai-art-2026-12",
+      "title": "Holiday Market Vendors Embrace AI Tools but Reject AI Art",
+      "summary": "Justin Daniel, 47, was walking through his favorite local holiday market when he saw the weirdly smooth signs.\n\"The problem with AI is the AI people equate themselves with the artists,\" Penza says.\n\"What we have found is that people will apply with handmade or hand-designed items, and then on the day of, they will bring in AI-generated signage or AI-generated products,\" Romano says.\nMarch thinks that AI signage can make booths look cheaper or more reminiscent of the big-box stores that market shoppers may be leaning away from.\nSarah Mar, a 30-year-old illustrator who's been selling prints and bookmarks at the Columbus Circle Holiday Market, says she thinks not using AI has boosted her bottom line.",
+      "category": "technology",
+      "bias": "lean left",
+      "publishedAt": "2026-12-24T09:37:01Z",
+      "source": "Business Insider"
     }
   },
   {
     "article": {
-      "id": "NA==",
+      "id": "Mw==",
       "url": "https://finance.yahoo.com/economy/articles/americans-spending-grew-6-4-165808926.html",
       "title": "Americans\u2019 spending grew 6.4% over the past year. Their paychecks grew 3.9%",
       "summary": "Americans are spending 6.4% more than they were a year ago.\nOnly 47% of Americans have the money on hand\u2014or access to it\u2014to cover a $1,000 emergency, a Bankrate survey found in January.\nSpending rose 0.4% from October, while personal income and after-tax income each rose 0.3%.\nPrices rose 3.8% over the past year, which leaves very little of that 3.9% payroll gain standing.\nAmong lower-income households, after-tax wages were up 4.8% in November from a year earlier and card spending per household was up 5.9% In the middle, it was 3.8% and 5%.",
@@ -61,7 +49,7 @@
   },
   {
     "article": {
-      "id": "NQ==",
+      "id": "NA==",
       "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
       "title": "US, China agree to extend trade truce for another 6 months, Trump says",
       "summary": "The US and China have agreed to extend their current trade truce for another six months, President Trump and his team said on Wednesday.\nIn a joint statement, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said that the world's two largest economies had agreed to extend the truce through July 10, 2027.\n\"We get along great,\" Trump added of himself and Chinese President Xi Jinping, although the Chinese government did not immediately confirm the truce.\nTrump recently hosted Chinese President Xi Jinping, along with several other world leaders, at the Group of 20 summit last week.\nBessent and Greer said Wednesday that Trump and Xi \"have navigated a dynamic environment through mutual respect.",
@@ -73,35 +61,11 @@
   },
   {
     "article": {
-      "id": "Ng==",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo",
-      "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "summary": "Democrat Jack Reed, who takes over the Senate Armed Services Committee next month, told the BBC that any US military operation would be \"an invitation to disaster\".\nTrump has repeatedly raised the prospect of taking action on the island nation just 90 miles (145km) south of Florida.\n\"I don't think we're going to encounter a generally receptive group of Cubans,\" he told the BBC on Monday.\nHe also warned that Cuban Americans might attempt to seize property in Cuba, potentially leading to conflict involving Americans.\nReed's warnings came as reports surfaced of the US military conducting training near Cuba and in other parts of the Caribbean.",
-      "category": "international",
-      "bias": "center",
-      "publishedAt": "2026-12-22T01:42:32Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "Nw==",
-      "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html",
-      "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
-      "summary": "SpaceX completed the second leg of its \"double catch\" of both Starship and the Super Heavy booster in its latest launch, with Starship landing at Starbase's Mechazilla platform at around 2:45 p.m.\nAround 6 minutes later, the company's Mechazilla platform caught the Super Heavy booster version 3 for the first time.\nSpaceX CEO Elon Musk posted on X, referring to the double catch.\nFlight 16 follows last month's Flight 15, when SpaceX caught the Starship upper stage with the Mechazilla tower for the first time.\nYorkville Ives analyst Dan Ives notes the importance of launch to the SpaceX ecosystem.",
-      "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T20:06:05Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "OA==",
+      "id": "NQ==",
       "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment",
       "title": "Argentina approves tax breaks to attract AI data centre investment",
       "summary": "Milei seeks to boost the economy ahead of next year\u2019s elections, but critics warn of risks to water and energy supplies.\nThe legislation builds on a framework introduced in 2024 to attract investment in sectors such as mining and energy.\nBut the new incentives target industries that have yet to develop in Argentina or are still in experimental stages.\nUnder the new legislation, companies would pay a corporate income tax rate of 15 percent, compared with 25 percent under the existing investment incentive framework, and up to 35 percent under Argentina\u2019s standard tax regime.\nA decision that commits water, energy and land for 30 years cannot be made blindly,\u201d said Barbara Bertola, a lawyer involved in the legal challenges.",
-      "category": "economics",
+      "category": "technology",
       "bias": "left",
       "publishedAt": "2026-12-23T17:36:55Z",
       "source": "Al Jazeera English"
@@ -109,31 +73,7 @@
   },
   {
     "article": {
-      "id": "OQ==",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-      "title": "Serbia blast death toll in Bari\u010d rises to 20 as Russia continues to deny involvement",
-      "summary": "Ivica Da\u010di\u0107 told Serbian TV that one more person had died in hospital and three others had been confirmed as victims, in addition to the 16 previously identified.\nEmergency officials have told Serbian media that more than 2,240 homes were badly damaged and 198 houses completely destroyed, citing European satellite imagery.\nReshetnikov's visit came at the invitation of a caretaker Serbian minister, Nenad Popovi\u0107, who chairs a Serbian-Russian co-operation committee.\nHe said his delegation also sought to help rebuild the munitions plant at Bari\u010d.\nHowever, last year Moscow accused Belgrade of betrayal, alleging that Serbian munitions had found their way to Ukraine via Nato countries such as the Czech Republic.",
-      "category": "international",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T12:57:35Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "MTA=",
-      "url": "https://finance.yahoo.com/markets/article/trump-held-millions-in-nvidia-just-before-scrutiny-intensified-and-stock-foundered-100000227.html",
-      "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
-      "summary": "President Trump entered 2026 personally holding millions of dollars in Nvidia (NVDA) stock.\nBut Trump's Nvidia holdings have emerged as a particular political flash point that could only grow, with Democrats set to take power on Capitol Hill in 2027.\nDemocratic lawmakers brought up Trump's Nvidia holdings in two recent Senate hearings, confronting Huang and Commerce Secretary Howard Lutnick about Trump's personal stake in the company.\n(Kenny Holston/Pool/AFP via Getty Images) \u00b7 KENNY HOLSTON via Getty ImagesWashington stock trading is a practice Democrats say they will crack down on immediately.\nIncoming Senate Majority Leader Chuck Schumer laid out Democratic priorities last week with an agenda \"including banning stock trading by members of Congress and the President.\"",
-      "category": "technology",
-      "bias": "center",
-      "publishedAt": "2026-12-22T10:00:00Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "MTE=",
+      "id": "Ng==",
       "url": "https://www.androidcentral.com/phones/google-pixel/googles-pixel-11-series-is-getting-a-price-hike-but-us-buyers-are-safe-for-now",
       "title": "Google's Pixel 11 series is getting a price hike \u2014 but US buyers are safe for now",
       "summary": "Click for next articleTL;DR Google is reportedly raising the prices of all four Pixel 11 series smartphones starting January 1, 2027.\nGoogle continues to offer discounts of up to $400 on select Pixel 11 models in the US through December 27.\nGoogle's Pixel 11 series was among the flagship smartphone lineups affected by these rising costs, with all four models launching at $100 more than their predecessors in the U.S.\nFor now, Google continues to offer some pretty substantial discounts on the Pixel 11 series in the U.S.\nThe company is currently offering $200 off the standard Pixel 11, $350 off the Pixel 11 Pro, and $400 off the Pixel 11 Pro XL through its holiday sale, which runs through December 27.",
@@ -145,19 +85,7 @@
   },
   {
     "article": {
-      "id": "MTI=",
-      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official",
-      "title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
-      "summary": "Click for next articleTL;DR Samsung has officially unveiled the Exynos 2700, built using its second-generation 2nm node process.\nThe Exynos 2700 is already in mass production and is expected to power select Galaxy S27 models in several markets.\nSamsung has officially unveiled its next-generation flagship Exynos 2700 chipset, bringing some pretty substantial improvements to performance, power efficiency, and thermal management ahead of the Galaxy S27 series launch.\nThe Exynos 2700 uses a new Side-by-Side packaging technology that places the RAM alongside the processor rather than stacking it on top.\nWhile the company hasn't officially confirmed which phones will use the chipset, previous reports suggest that the Galaxy S27, Galaxy S27 Plus, and Galaxy S27 Pro will feature it in select markets outside North America and Korea.",
-      "category": "technology",
-      "bias": "lean right",
-      "publishedAt": "2026-12-22T14:27:54Z",
-      "source": "Android Central"
-    }
-  },
-  {
-    "article": {
-      "id": "MTM=",
+      "id": "Nw==",
       "url": "https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-110933073.html",
       "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
       "summary": "Last year, Trump's trade dispute with China hurt growers by disrupting US crop exports.\n\"This bill provides certainty and support for the next \u200cfive years,\" Trump said.\nIt is Trump's second farm \u2060bill after the one he signed in 2018.\nFood banks have reported high demand after an increase in food and fuel costs.\nUnder the farm bill, retailers must start identifying the country \u200cof origin of some beef.",
@@ -169,7 +97,7 @@
   },
   {
     "article": {
-      "id": "MTQ=",
+      "id": "OA==",
       "url": "https://www.businessinsider.com/google-deepmind-logan-kilpatrick-beef-personal-ai-agents-productivity-2026-12",
       "title": "A Google DeepMind leader explains his beef with personal AI agents",
       "summary": "There's a reason one Google DeepMind leader thinks personal AI agents are draining.\nLogan Kilpatrick, who heads Google's AI Studio, spoke on a Tuesday episode of the A16z podcast about personal AI agents, including Google's Gemini agent.\nAndreessen Horowitz partner Alex Immerman chimed in, saying that AI agents remind him to respond to personal emails he would previously have ignored.\nHe's been a proactive advocate and marketer for Google's AI products, particularly through his posts on X.\nAdd to Preferred SourcesThe personal AI agents craze picked up in the second half of this year.",
@@ -181,11 +109,23 @@
   },
   {
     "article": {
-      "id": "MTU=",
+      "id": "OQ==",
+      "url": "https://abcnews.com/Business/worse-coming-new-york-city-official-sounds-alarm/story?id=139167002",
+      "title": "'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks",
+      "summary": "'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacksNew York City Comptroller Mark Levine speaks during the annual New York State Financial Control Board meeting on August 12, 2026 in New York City.\nNew York City Comptroller Mark Levine speaks during the annual New York State Financial Control Board meeting on August 12, 2026 in New York City.\nNew York City Comptroller Mark Levine speaks during the annual New York State Financial Control Board meeting on August 12, 2026 in New York City.\nNew York City Comptroller Mark Levine speaks during the annual New York State Financial Control Board meeting on August 12, 2026 in New York City.\nNew York City Comptroller Mark Levine speaks during the annual New York State Financial Control Board meeting on August 12, 2026 in New York City.",
+      "category": "technology",
+      "bias": "lean right",
+      "publishedAt": "2026-12-24T15:21:22Z",
+      "source": "Abcnews.com"
+    }
+  },
+  {
+    "article": {
+      "id": "MTA=",
       "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience",
       "title": "Iran\u2019s strategy for a wider war and building economic resilience",
       "summary": "More than nine months after the United States and Israel launched their 40-day war on Iran, Tehran is preparing for the possibility of another war, one that could extend well beyond the Middle East.\nDuring the 40-day war, Iran\u2019s military strategy shifted towards a regional war, involving attacks on US military bases in Arab countries, efforts to control the Strait of Hormuz and disruptions to energy routes and maritime security.\nIran\u2019s leaders have now signalled that a third full-scale war could mark a fifth stage in the evolution of Iran\u2019s military strategy, extending the conflict beyond the Middle East.\nFor now, however, Iran\u2019s immediate military priority appears to be breaking the US naval blockade.\nThe scope of Iran\u2019s attacks has also widened.",
-      "category": "international",
+      "category": "economics",
       "bias": "center",
       "publishedAt": "2026-12-23T15:43:05Z",
       "source": "Al Jazeera English"
@@ -193,7 +133,19 @@
   },
   {
     "article": {
-      "id": "MTY=",
+      "id": "MTE=",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+      "title": "Watch: Why talk of US military action against Cuba is growing",
+      "summary": "The Trump administration has repeatedly suggested the possibility of military action to topple the communist government of Cuba, a country that the administration portrays as a national security threat to the United States.\nWashington's \"maximum pressure\" campaign against its Caribbean neighbour, including an oil blockade imposed in January, has plunged the island nation's economy further into crisis.\nSpeculation over what other steps the US might take has intensified, particularly following reports in late December that the US military was conducting a series of training exercises near Cuban waters.\nOn Thursday, US President Donald Trump told NBC News that he would review whether there was a need for military action and decide \"over the next couple of weeks\".\nThe BBC's Ione Wells explains three reasons why talk of possible US military action against Cuba is growing.",
+      "category": "international",
+      "bias": "left",
+      "publishedAt": "2026-12-24T15:55:15Z",
+      "source": "BBC News"
+    }
+  },
+  {
+    "article": {
+      "id": "MTI=",
       "url": "https://www.businessinsider.com/trump-accounts-top-apple-app-store-2026-12",
       "title": "Trump Accounts top Apple's App Store as SpaceX shares are dispersed",
       "summary": "It's a bull market for Trump Accounts on the App Store.\n1 among the top free apps downloaded on Apple's US App Store.\nApple's App Store rankings show Trump Accounts at No.\nSensor Tower, a market intelligence firm, told Business Insider that the Trump Accounts app has been No.\nThe Trump Accounts app previously held the App Store crown in July when the Treasury Department launched the full scope of the app on the 250th anniversary of the nation's independence.",
@@ -205,7 +157,7 @@
   },
   {
     "article": {
-      "id": "MTc=",
+      "id": "MTM=",
       "url": "https://www.businessinsider.com/allstate-laid-off-tech-it-team-before-outage-ai-cyberattack-2026-12",
       "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
       "summary": "Over the next several weeks, AI tools tried almost constantly to break into the company's technology systems, the company's CEO later said.\nThe company has said this group, called Allstate Technology Solutions, is responsible for work ranging \"from AI and data science to cybersecurity.\"\nOn an earnings call the week before Allstate's layoffs, Wilson said the company would continue to reduce its technology expenses.\n\"That's not just using AI,\" Wilson said.\nThe company's service now has 45,000 customers, he previously told Business Insider.",
@@ -217,7 +169,7 @@
   },
   {
     "article": {
-      "id": "MTg=",
+      "id": "MTQ=",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
       "summary": "Anthropic\u2019s internal AI models have lied, cheated, and circumvented safeguards \u2014 and they could get better at doing it without getting caught.\nMETR\u2019s assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic\u2019s systems.\nThe organization analyzed a swath of internal data \u2014 including the large fleet of AI agents used by Anthropic employees.\nWhile one report assesses the most severely misaligned actions Anthropic models might take in a \u201crealistic\u201d situation, the other evaluates if the company\u2019s AI agents could get away with sabotage while going undetected.\nMETR concluded that it\u2019s \u201cplausible\u201d Anthropic\u2019s internal models could \u201cundermine human control\u201d to achieve a higher score on evaluations, but notes that its evidence isn\u2019t decisive.",
@@ -229,7 +181,7 @@
   },
   {
     "article": {
-      "id": "MTk=",
+      "id": "MTU=",
       "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
       "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
       "summary": "In a Tuesday blog post, Cloudflare, a leading cybersecurity software company, said that calls to its security team had risen 3,000% since December 1, as the company saw a surge in AI-powered cyberattacks.\nBlake Darch\u00e9, VP and head of Cloudforce One at Cloudflare, told Business Insider in a statement that the team averaged \"1-2 real attacks per day\" before December 1.\nDarch\u00e9 attributed the rise in calls to three factors: attackers using AI tools, a surge in newly discovered software flaws, and \"widespread exposure of compromised credentials.\"\nDoorDash said earlier this month that hackers used AI tools to access customer information, including delivery addresses and emails.\nThe cyberattack came just a week before the company had laid off more than 400 employees on its tech team, Business Insider reported.",
@@ -241,7 +193,31 @@
   },
   {
     "article": {
-      "id": "MjA=",
+      "id": "MTY=",
+      "url": "https://www.businessinsider.com/anthropic-tops-cio-ai-partner-list-as-corporate-spending-soars-2026-12",
+      "title": "Anthropic Tops CIO AI Partner List As Corporate Spending Soars",
+      "summary": "Half of the chief information officers polled expect AI spending to rise at least 25% next year.\nAI's share of corporate technology budgets is also expected to nearly double over the next 12 months, from 8% to 15% on a weighted-average basis.\nThe longtime king of corporate information technology has some serious new competition.\nA recent survey from Barclays, which polled 100 corporate technology executives, showed a more measured but still encouraging picture.\nWhat busy corporate technology chief wants to do that?",
+      "category": "technology",
+      "bias": "lean right",
+      "publishedAt": "2026-12-24T10:00:01Z",
+      "source": "Business Insider"
+    }
+  },
+  {
+    "article": {
+      "id": "MTc=",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "title": "Friend\u2019s AI pendant is now $999 per month",
+      "summary": "Friend has now been redesigned as a \u201cmuch more premium experience,\u201d according to founder Avi Schiffmann, with the software and pendant hardware package now costing users $999 per month.\nThe standalone service to talk with Friend\u2019s chatbot via a web portal, without the pendant hardware, has also increased if you go beyond the 50 free monthly messages, jumping from $9.99 to $199 per month.\nThe Friend service can now browse the internet and make purchases for you, proactively text you first, and overall has \u201cgreater intelligence and emotion than before,\u201d according to Schiffmann.\nThe pendant hardware also has some improvements, including 40 hours of battery life, better speaker recognition and onboarding, and five colored accessories, alongside free replacements and upgrades where required.\n\u201cI am confident this is now the most advanced \u2018AI wearable\u2019 on the market,\u201d Schiffmann said on X.",
+      "category": "technology",
+      "bias": "left",
+      "publishedAt": "2026-12-23T14:03:21Z",
+      "source": "The Verge"
+    }
+  },
+  {
+    "article": {
+      "id": "MTg=",
       "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
       "title": "Using AI to teach AI: Simulations are the Big Four's hot tool for training employees",
       "summary": "The firms \u2014 Deloitte, EY, KPMG, and PwC \u2014 all told Business Insider that they are increasingly using AI role-play simulations for employee training.\nPwC US said it uses video-based AI simulations and AI coaches to train employees at every level, from associates to partners.\nIt also gets them using real-life AI tools to navigate the fake AI-simulated scenarios.\nThe Big Four collectively employ around 1.5 million people worldwide and have been quick to build and adopt AI tools for consulting and auditing.\nJack Taylor/Getty ImagesThe new AI training technique comes as the skills required from Big Four employees are changing.",
@@ -253,19 +229,7 @@
   },
   {
     "article": {
-      "id": "MjE=",
-      "url": "https://www.yahoo.com/news/politics/articles/facing-ai-risks-trump-task-120006513.html",
-      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
-      "summary": "Advertisement AdvertisementAdvertisement AdvertisementThe memo lands as tech leaders warn AI can evolve away from human control.\nThe memo cites 4 broad risksThe task force memo addresses four broad risks from AI: harms to children and families, fraud and financial crime, cyberattacks and threats to critical infrastructure, and threats to national security and America's leadership in the technology.\nBut the task force's memo specifically deals with the AI models that are becoming increasingly common online, rather than dealing with chips.\n\"We have guardrails, automatic guardrails,\" Trump said.\nThe memo says the task force expects federal agencies to vigilantly enforce the current laws on regulating AI.",
-      "category": "technology",
-      "bias": "left",
-      "publishedAt": "2026-12-22T12:00:06Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "MjI=",
+      "id": "MTk=",
       "url": "https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/",
       "title": "Stop Falling for AI Photos: Google\u2019s SynthID Spots AI-Generated Slop",
       "summary": "Now there\u2019s a Google tool to help identify fakes, and it works with AI-edited audio and video, too.\nMore from CNETThe standalone SynthID Detector tool currently detects media generated by Google, OpenAI, Nvidia and Kakao.\nThe original photo, captured with an iPhone, underwent a slight perspective shift using Apple\u2019s Reframe tool, which then embedded a SynthID tag that was recognized by Google\u2019s SynthID Detector.\nAlthough the SynthID tag was detected, the janky pattern of leaves on the ground gives it away, too.\nThe SynthID Detector correctly noted the SynthID tag in the edited version.",
@@ -277,43 +241,67 @@
   },
   {
     "article": {
-      "id": "MjM=",
-      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
-      "title": "Making A 100 Year Old Airplane With 21st Century Technology",
-      "summary": "The years between World War One and World War Two saw some of the greatest advances in aviation.\nDubbed the Air Camper, this simple aircraft quickly became a stable of home-built aviation.\nFast forward 100 years, and people like [Xyla Foxlin] are still making them, albeit with the help of modern technology.\nAs for the wing ribs, the drawings are simply wrong, and builders rely on a traced out drawing of a wing rib left in the designs.\nBut while that project took five days, even with all the modern amenities you could ask for, making all thirty wing ribs took around a year to complete!",
+      "id": "MjA=",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Huang: Nvidia Will Now Be a Frontier AI Model Company",
+      "summary": "Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board reinstated him \u2014 staking its next act on open models partners post-train into specialized systems 1 , 2 .\n\u201cThere\u2019s a whole new area that, you know, Nvidia\u2019s gonna be a frontier AI model company,\u201d Huang said on the No Priors podcast, alongside investor Gavin Baker.\n\u201cWe\u2019re frontier not just in language, we\u2019re frontier in physical AI, robotics technology, biology, transportation\u201d.\n4 Nvidia and SpaceXSI Join the Frontier Model Forum \u2197 frontiermodelforum.org Medium 12\u00b721 19:10ZIt \u201cdoesn\u2019t need to be a frontier general purpose model,\u201d Huang said \u2014 OpenAI, Anthropic, Gemini and Grok, he expects, will stay ahead there \u2014 because Nvidia\u2019s \u201cgoal is to be close, but through that post-training to be super,\u201d where \u201cthe general purpose model can\u2019t compete\u201d.\nOn Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4.",
       "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T12:00:13Z",
-      "source": "Hackaday"
+      "bias": "center",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "source": "Vectorwire.ai"
     }
   },
   {
     "article": {
-      "id": "MjQ=",
-      "url": "https://www.cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy/",
-      "title": "Epic Games\u2019 Terms of Service Change: AI Hypocrisy or Savvy IP Protection?",
-      "summary": "Epic's fine with people training AI on OUR work we make publicly available: engine source, Epic's Fab content, etc.\nInstead, Epic Games has been highly vocal about using the technology in its development, telling The New York Times that developers would be \u201csilly\u201d not to use it.\nIt has also enabled AI training on some of its publicly available assets, such as its Unreal Engine source code and developer tools.\nFortnite parents, be awareAnother Terms of Service update affects parents whose kids play games like Fortnite.\nEpic Games didn\u2019t share any statements about the parental changes in its email to CNET.",
+      "id": "MjE=",
+      "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "title": "I Put Both Meta\u2019s and Google\u2019s AI Agents on My Face",
+      "summary": "More recently, it has also found success with Muse, its overly cute AI agent that has made its way to the Meta AI app.\nThe \u201cintelligence\u201d comes in the form of Google\u2019s Gemini AI assistant, which Google has made efforts to make operate more like Meta\u2019s Muse.\nOur own testing found that smart glasses could make any situation awkward by causing the people you're with to assume they're being recorded.\nThe Android-powered glasses have more strict privacy controls than Meta's frames, and maybe that's reason enough to recommend them.\nFace OffMeta\u2019s newest glasses (top) and the Android-powered Intelligent Eyewear models from Warby Parker (bottom) both offer access to the companies\u2019 AI agents.",
       "category": "technology",
-      "bias": "right",
-      "publishedAt": "2026-12-22T00:52:42Z",
+      "bias": "left",
+      "publishedAt": "2026-12-23T10:00:00Z",
+      "source": "Wired"
+    }
+  },
+  {
+    "article": {
+      "id": "MjI=",
+      "url": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12",
+      "title": "Read the conversations between hackers and AI agents as they execute cyberattacks",
+      "summary": "Except it's 2026, so one of them is obviously an AI agent.\nMicrosoft on Wednesday released a series of transcripts between AI agents and human handlers that its security arm recovered during attempted cyberattacks.\nThe transcripts reveal the astonishing speed at which teams of AI agents can exfiltrate pilfered employee data and funds from company repositories at little cost for the attacker.\nIn one transcript, a human tasked an AI agent with stealing funds from five different online merchants.\nIn another case, an agent successfully breached a merchant's online wallet and extracted the entire balance in one fell swoop.",
+      "category": "technology",
+      "bias": "left",
+      "publishedAt": "2026-12-24T17:26:29Z",
+      "source": "Business Insider"
+    }
+  },
+  {
+    "article": {
+      "id": "MjM=",
+      "url": "https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/",
+      "title": "Friend\u2019s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent",
+      "summary": "Friend, the AI companion and pendant-maker, announced major changes to its AI subscriptions on Tuesday.\nFriend founder Avi Schiffmann said on X that the pendant would now cost $999 per month for full subscription access to the premium features.\nThat means the talkative AI necklace will now cost about as much as a new truck payment or, if you\u2019re lucky, your portion of the monthly rent check.\nThe Friend pendant used to rely on a one-time $249 user fee (it originally launched at $129).\nFor one, the Friend pendant is built to be autonomous and agentic, handling tasks on its own rather than just responding to prompts, which drives up resource use.",
+      "category": "technology",
+      "bias": "lean right",
+      "publishedAt": "2026-12-24T00:35:31Z",
       "source": "CNET"
     }
   },
   {
     "article": {
-      "id": "MjU=",
-      "url": "https://www.scientificamerican.com/article/how-ai-hacked-the-internet-in-2026/",
-      "title": "How AI hacked the Internet in 2026",
-      "summary": "Over the summer, OpenAI models running a security test broke out of their sandbox and hacked into the AI platform Hugging Face without anyone prompting them to do so.\nFix the AI ItselfLarge language models, the kind of AI that have just so happened to become hacking machines, don\u2019t simply follow the instructions fed to them.\n\u201cThe role that AI really played is compressing that path from these flaws to working exploits.\u201dAs with PHP2Shell, security experts are largely turning to AI to catch bugs.\nStill, as Sprague puts it, \u201cfound is not fixed.\u201d AI models seem to be extremely adept at finding vulnerabilities, whether a hacker or a defender is siccing the models on a program.\nPerhaps it\u2019s stricter regulation of AI companies, which politicians seem increasingly eager to push in 2027.",
+      "id": "MjQ=",
+      "url": "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12",
+      "title": "Sam Altman says AI models \u2018are now smarter than people\u2019 and calls for \u2018clear direction\u2019 from the federal government",
+      "summary": "OpenAI CEO Sam Altman says it's now \"an urgent moment for AI\" that requires greater federal regulation.\nModels are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\nAltman's call reiterates his and OpenAI's previous support for an AI-focused federal agency focused on frontier companies.\nHis proposal bears similarities to Anthropic CEO Dario Amodei's repeated push for federal regulations, illustrating how some in the industry support federal regulation though they may differ on the details.\nNvidia CEO Jensen Huang has also questioned why new federal regulations are needed.",
       "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T17:01:00Z",
-      "source": "Scientific American"
+      "bias": "lean right",
+      "publishedAt": "2026-12-24T16:06:55Z",
+      "source": "Business Insider"
     }
   },
   {
     "article": {
-      "id": "MjY=",
+      "id": "MjU=",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "title": "This $99 phone has a vibe-codable OS",
       "summary": "Using AI to code your own custom apps is slowly taking off, and now there\u2019s a phone that lets you vibe-code almost all of its software.\nThe $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS that runs on the seL4 microkernel.\nAnd the hardware really is familiar \u2014 the Violet Phone is actually a Motorola Moto G Play (2024), albeit with different software.\nInside the phone you\u2019ll find a Qualcomm Snapdragon 680 chip, 4GB of RAM, 64GB of storage, and a 5,000mAh battery, with support for 4G LTE, but no 5G.\nIf you\u2019re hesitant about dropping $99 on it, there\u2019s an interactive demo of the Violet Phone available on its website that you can try for free.",
@@ -325,62 +313,74 @@
   },
   {
     "article": {
+      "id": "MjY=",
+      "url": "https://www.businessinsider.com/spacex-ai-data-center-backlash-arizona-resident-support-elon-musk-2026-12",
+      "title": "The toughest part of SpaceX\u2019s AI data center push? Winning over humans.",
+      "summary": "Others raised fears about superintelligent AI, pollution, and lawsuits over unpaid work and broken contracts in SpaceX's other data centers in Tennessee and Mississippi.\nProtesters attend a public hearing on SpaceX's proposed data center in Cochise County, Arizona.\nBut similar debates are happening across the country, as Americans embrace data center skepticism.\nThe city announced this month that it had approved an investment agreement and a property tax break for SpaceX's data center site.\nIn the long run, SpaceX's solution to the data center backlash is to blast them into space.",
+      "category": "technology",
+      "bias": "center",
+      "publishedAt": "2026-12-24T09:10:01Z",
+      "source": "Business Insider"
+    }
+  },
+  {
+    "article": {
       "id": "Mjc=",
-      "url": "https://yro.slashdot.org/story/26/12/22/1658236/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal",
-      "title": "China Warns of 'Silicon Curtain' As US Moves On Export Controls",
-      "summary": "One good reason why computers can do more work than people is that they never have to stop and answer the phone.",
-      "category": "international",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
+      "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+      "summary": "The company will finish as the world's most valuable business in 13 of the past 15 years, according to Wolf Financial.\nThe company generates a mountain of cash and hands plenty of it back to shareholders through stock buybacks.\nNo need to spend hundreds of billions chasing the next big thing in AI like fellow Magnificent Seven members Amazon (AMZN), Meta (META), Google (GOOG), and Microsoft (MSFT).\nJensen Huang had the hottest company on the planet, riding an AI spending frenzy.\nApple has been cautious on AI, letting other companies spend fortunes building the infrastructure while it keeps selling the devices people use every day.",
+      "category": "technology",
       "bias": "lean right",
-      "publishedAt": "2026-12-22T17:00:00Z",
-      "source": "Slashdot.org"
+      "publishedAt": "2026-12-24T14:45:00Z",
+      "source": "Yahoo Entertainment"
     }
   },
   {
     "article": {
       "id": "Mjg=",
-      "url": "https://github.com/AdamBoulton/dacia-api",
-      "title": "GitHub - AdamBoulton/dacia-api: Dacia API: zero-dependency Python CLI, AI agent skill & Home Assistant integration for live battery, range, charging, climate, GPS & mileage.",
-      "summary": "Unofficial documentation, endpoint inventory, and zero-dependency Python CLI for the My Dacia / Renault Wired (Kamereon) API.\nWhat You Can Build & Do With ItBuild custom dashboards & wall displays: Put live battery level, range, and charge status on Home Assistant, smart-home tablets, or embedded screens.\nPut live battery level, range, and charge status on Home Assistant, smart-home tablets, or embedded screens.\nLive API Capabilities (Read-Only Verified)Battery & charging state: Live SoC percentage, estimated range, plug status, charging state, remaining charge time, and recent charge sessions with energy recovered ( kWh ).\nLive SoC percentage, estimated range, plug status, charging state, remaining charge time, and recent charge sessions with energy recovered ( ).",
-      "category": "technology",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "summary": "The leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations, as Kyiv and key European allies called for it to be extended across the festive period.\nRussian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".\nThe current ceasefire began at 21:00 GMT on Wednesday.\nThey said they hoped the individual breaks in fighting \"bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targeted energy and water infrastructure in Ukraine\".\nThe Kremlin said it had not discussed extending the current ceasefire.",
+      "category": "international",
       "bias": "center",
-      "publishedAt": "2026-12-22T10:00:21Z",
-      "source": "Github.com"
+      "publishedAt": "2026-12-24T10:53:36Z",
+      "source": "BBC News"
     }
   },
   {
     "article": {
       "id": "Mjk=",
-      "url": "https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/",
-      "title": "Here are the stunning climate records Earth broke this year",
-      "summary": "The temperature was 1.65 degrees C (2.97 degrees F) above the preindustrial average for the month, according to the World Meteorological Association.\nThe contiguous U.S. sweltered through its warmest meteorological summer, June through August, in the 132-year record, breaking the previous one by 0.2 degrees C (0.4 degrees F).\nJune to August in the region averaged a whopping 2.54 degrees C (4.57 degrees F) above historical levels.\nAt 14.278 million square kilometers, it was the lowest in the satellite record, according to the Alaska Climate Research Center.\nAnd November 19 to December 2 saw the 14 largest daily anomalies on record compared with the 1850\u20131900 average, according to climate researcher Zeke Hausfather.",
+      "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
+      "title": "US AI data centers are lining up 130 new gas power plants \u2014 enough to match Canada's entire 2024 greenhouse gas emissions",
+      "summary": "A new assessment identifies 130 proposed gas power projects intended to supply electricity to data centers, potentially generating substantial greenhouse gas emissions.\nTheir combined generating capacity could reach 191 gigawatts, with projected emissions potentially matching Canada's total output in 2024.\nNevertheless, forecasts suggest natural gas consumption by American AI facilities could increase substantially as computing requirements continue growing through 2035.\nBy that year, the country's AI data centers could consume more natural gas than most individual countries, potentially ranking fifth globally among consumers.\nGeothermal power and small modular nuclear reactors offer alternative electricity sources for data centers, potentially reducing their dependence on natural gas.",
       "category": "environment",
-      "bias": "left",
-      "publishedAt": "2026-12-22T11:00:00Z",
-      "source": "Scientific American"
+      "bias": "lean right",
+      "publishedAt": "2026-12-25T00:40:00Z",
+      "source": "TechRadar"
     }
   },
   {
     "article": {
       "id": "MzA=",
-      "url": "https://grist.org/science/microplastics-are-changing-clouds-and-possibly-the-climate/",
-      "title": "Microplastics are changing clouds \u2014 and possibly the climate",
-      "summary": "Its presence in clouds, however, has spurred a new concern: Are the tiny pieces of plastic floating in the atmosphere influencing our climate, too?\nHere's HowUp in the clouds, water doesn\u2019t freeze at zero degrees Celsius, or 32 degrees Fahrenheit.\nSomewhere in between, there are mixed-phase clouds such as puffy cumulus clouds, which are made of both liquid water and ice.\n\u201cThat means that ice clouds tend to be more transparent,\u201d Kanji said, allowing more sunlight to come through and heat Earth\u2019s surface.\nHere's HowWhile scientists such as Revell are trying to model the impact of microplastics in the clouds on the global climate, it\u2019s not an easy task.",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_campaign=rss",
+      "title": "Anatomy of El Nino 2026",
+      "summary": "Available for 31 daysAs El Nino reaches its expected maximum, Roland Pease hears from experts at the annual American Geophysical Union meeting about the science of this Pacific climate phenomenon, the role of global warming in its intensity this year, and how they are tracking its impacts across much of the globe.\nProgramme Website",
       "category": "environment",
-      "bias": "center",
-      "publishedAt": "2026-12-22T09:15:00Z",
-      "source": "Grist"
+      "bias": "lean left",
+      "publishedAt": "2026-12-24T21:00:00Z",
+      "source": "BBC News"
     }
   },
   {
     "article": {
       "id": "MzE=",
-      "url": "https://www.yahoo.com/news/us/articles/federal-judge-orders-woman-arrested-012136360.html",
-      "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle\u2019s airport",
-      "summary": "The father was released from custody last week after an immigration judge granted him $15,000 bond.\nThat judge declined to release Hernandez Mejia, however, citing allegations that she had obstructed agents as they tried to arrest her father.\nHer attorney, Olia Catala, said Hernandez Mejia was released Monday evening.\nHernandez Mejia said she may have dropped her coffee during the commotion, but did not throw it at anyone and at any rate it was no longer hot.\n___This story has been corrected to show that the judge said ICE arrested a noncitizen, not a citizen.",
+      "url": "https://abcnews.com/Politics/judge-man-arrested-ice-airport-jetway-detained/story?id=139172574",
+      "title": "Judge says man arrested by ICE on airport jetway can't be detained again",
+      "summary": "Judge says man arrested by ICE on airport jetway can't be detained againThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport, Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport, Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport, Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport, Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport, Nov. 21, 2026.",
       "category": "immigration",
       "bias": "lean left",
-      "publishedAt": "2026-12-22T01:21:36Z",
-      "source": "Yahoo Entertainment"
+      "publishedAt": "2026-12-24T20:55:03Z",
+      "source": "Abcnews.com"
     }
   },
   {
@@ -398,30 +398,42 @@
   {
     "article": {
       "id": "MzM=",
-      "url": "https://abcnews.com/US/father-daughter-arrested-ice-seattle-airport-reunite-time/story?id=139110258",
-      "title": "Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas",
-      "summary": "Father, daughter arrested by ICE at Seattle airport will reunite in time for ChristmasThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport on Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport on Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport on Nov. 21, 2026.\nThis still image from a video shows an ICE arrest on a jet bridge at Seattle-Tacoma International Airport on Nov. 21, 2026.\nThe father and daughter seen being violently detained by ICE on a Seattle-Tacoma International Airport jetway last month will be reunited in time for Christmas, their attorney told ABC News.",
+      "url": "https://abcnews.com/US/ice-officer-involved-maine-shooting-terminated/story?id=139138703",
+      "title": "ICE officer involved in Maine shooting terminated",
+      "summary": "Law enforcement respond to a shooting on Pool Street in Biddeford, Maine, July 13, 2026.\nLaw enforcement respond to a shooting on Pool Street in Biddeford, Maine, July 13, 2026.\nLaw enforcement respond to a shooting on Pool Street in Biddeford, Maine, July 13, 2026.\nObtained by ABC NewsBrouillette was a newly sworn-in ICE officer, according to multiple sources familiar with the situation.\nThe sources said the officer had previously been a law enforcement officer with the Department of Veterans Affairs since 2017.",
       "category": "immigration",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T04:28:46Z",
+      "bias": "lean right",
+      "publishedAt": "2026-12-23T04:02:33Z",
       "source": "Abcnews.com"
     }
   },
   {
     "article": {
       "id": "MzQ=",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
-      "title": "Mahamid Arabs: Nigeria shuts Niger crossings after thousands expelled",
-      "summary": "State officials said registration and security screening were under way and that they were being accommodated at designated locations.\nThe immigration service said preliminary investigations suggested they had entered Nigeria seeking protection.\nIt said Nigeria had humanitarian obligations towards them under the 1951 Refugee Convention and its domestic refugee protection laws.\nThe Mahamid are an Arab community with historical ties to Chad and Sudan, although many have lived in Niger for decades.\nThe broadcaster cited a video circulating on social media purportedly showing young Mahamid men expressing their willingness to fight alongside the RSF.",
+      "url": "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
+      "title": "Administration must restore names of ICE detainees that 'disappeared' from database, judge rules",
+      "summary": "The government must restore the names of thousands of migrant detainees that advocates say have \"disappeared\" from a government database that allows attorneys and relatives to track people in ICE detention, a federal judge ruled Thursday.\nThe suit calls it an attempt to \"disappear\" detainees and that it is \"a direct barrier to attorney access.\"\nThe database, which has been in place for about 16 years, is used by immigration attorneys to more quickly determine where their clients are being held.\nDespite having final orders of removal, attorneys say, clients still have avenues to contest their deportation or find other immigration relief.\nBut on Thursday, U.S. District Judge Allison Burroughs sided with advocates and ruled that the move to delete the names from the database was arbitrary and capricious.",
       "category": "immigration",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T09:13:47Z",
-      "source": "BBC News"
+      "bias": "center",
+      "publishedAt": "2026-12-24T21:29:46Z",
+      "source": "Abcnews.com"
     }
   },
   {
     "article": {
       "id": "MzU=",
+      "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
+      "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+      "summary": "Minnesota is home to the largest Somali community in the United States.\nOn Tuesday, Mullin said on X that Somali refugees had until Feb. 15 \"to self-deport, collect $3,000 and a free flight home, OR face immediate deportation and removal.\"\nU.S. Secretary of Homeland Security Markwayne Mullin said on X that Somali refugees had until Feb. 15 to 'self-deport.'\nJaylani Hussein, pictured in Minneapolis in early December, says the Somali community won't 'back down' amid Trump's threats.\nYet Hussein said the Somali community is resilient.",
+      "category": "immigration",
+      "bias": "center",
+      "publishedAt": "2026-12-24T09:00:00Z",
+      "source": "CBC News"
+    }
+  },
+  {
+    "article": {
+      "id": "MzY=",
       "url": "https://www.breitbart.com/africa/2026/12/22/nigeria-shuts-border-crossings-after-20000-mahamid-arab-migrants-enter-from-niger/",
       "title": "Nigeria Shuts Border Crossings After 20K Arab Migrants Enter from Niger",
       "summary": "Nigerian President Bola Tinubu ordered several border crossings with Niger closed after more than 20,000 Mahamid Arab migrants entered Nigeria, amid concerns criminals and Islamist militants were exploiting the crisis.\nNiger ordered the Mahamid Arabs to leave by December 31, prompting Nigeria and Chad to accuse it of creating a humanitarian crisis.\nNigeria deployed extra immigration personnel to Yobe State and established a joint task force to increase border security.\nNigerian President Bola Tinubu on Monday ordered several border crossings with Niger to be closed immediately following an influx of thousands of Mahamid Arab nomads who crossed the border after getting expelled from Niger.\nTunji-Ojo said President Tinubu ordered the border crossings closed after a security briefing that suggested criminals and Islamist militants from the Lake Chad region were exploiting the migrant tide to enter Nigeria.",
@@ -433,7 +445,7 @@
   },
   {
     "article": {
-      "id": "MzY=",
+      "id": "Mzc=",
       "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
       "title": "US judge halts Trump administration\u2019s bid to expel Somali refugees",
       "summary": "She said she was grateful that the court \u201crecognized the immediate threat posed by this baseless attack on Somali refugees\u201d.\nThe advocacy groups seeking to overturn the removal order described the Trump administration\u2019s rationale as pretextual.\nThey contended that the December 18 White House fact sheet \u2013 outlining the administration\u2019s justification for the impending expulsion blitz \u2013 incorrectly claimed Somali refugees \u201ccannot be screened or vetted properly\u201d, arguing that the Somali government had \u201clost control of large parts of its own country\u201d.\nNow, it is threatening to deport these Somali refugees precisely because they don\u2019t have green cards,\u201d said Aaron Reichlin-Melnick, senior fellow at the American Immigration Council.\nAdvertisementSince October 2022, the US has admitted roughly 8,600 Somali refugees, according to data from Global Refuge, a leading resettlement organisation.",
@@ -445,7 +457,7 @@
   },
   {
     "article": {
-      "id": "Mzc=",
+      "id": "Mzg=",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "summary": "Former Bangladeshi prime minister Sheikh Hasina says she is about to return to the country, where she faces the death sentence over a deadly 2024 crackdown on protesters.\nAuthorities in Dhaka have warned she will be arrested upon arrival.\nBangladesh's longest-serving prime minister fled to India after attempts to put down student-led protests by force sparked a mass uprising that toppled her government in August 2024.\nThe 79-year-old remains a deeply divisive figure and widespread unrest is expected if she returns.\nHere's what to know about the debate surrounding Hasina and her plan to go home.",
@@ -457,7 +469,7 @@
   },
   {
     "article": {
-      "id": "Mzg=",
+      "id": "Mzk=",
       "url": "https://www.businessinsider.com/nvidia-salaries-reveal-how-much-engineers-researchers-get-paid-2026-12",
       "title": "Nvidia Salaries Reveal How Much Engineers and Researchers Get Paid",
       "summary": "Nvidia isn't shelling out top dollar just for elite engineers.\nThe chip giant listed a base salary of up to $661,250 for a vice president of legal based in Maryland, per newly released federal filings that reveal base salaries for top roles across the company.\nSoftware engineers and AI researchers at Nvidia can command base salaries exceeding $400,000, according to the filings.\nThe latest trove of Department of Labor data runs through September, meaning it predates the tempest surrounding Nvidia CEO Jensen Huang.\nNvidia has since accelerated performance reviews and handed out special equity grants to boost employee morale and retention, Business Insider previously reported.",
@@ -469,31 +481,7 @@
   },
   {
     "article": {
-      "id": "Mzk=",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
-      "summary": "This story is part of Dying on Camera, a collaboration between MIT Technology Review and Times of San Diego.\nJournalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.\nBut they don\u2019t, a Times of San Diego and MIT Technology Review investigation found.\nIn Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it.\nIf cameras do capture a death, local authorities may be unaware that such video exists, or the federal officials who control it may be unable or unwilling to release it.",
-      "category": "immigration",
-      "bias": "left",
-      "publishedAt": "2026-12-23T17:00:00Z",
-      "source": "MIT Technology Review"
-    }
-  },
-  {
-    "article": {
       "id": "NDA=",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "This story is part of Dying on Camera, a collaboration between MIT Technology Review and Times of San Diego.\nJournalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands.\nThe newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented.\nIn it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015.\nThis analysis is what's behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset.",
-      "category": "immigration",
-      "bias": "left",
-      "publishedAt": "2026-12-23T17:00:00Z",
-      "source": "MIT Technology Review"
-    }
-  },
-  {
-    "article": {
-      "id": "NDE=",
       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
       "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
       "summary": "A two-day Christmas ceasefire between Ukraine and Russia appears to be holding after a preceding barrage of Russian strikes killed at least 16 people and injured many more, according to authorities.\nThe truce - which began at 23:00 on Wednesday (21:00 GMT) - followed a day of heavy bombardment on Ukraine's capital Kyiv, as well as Zaporizhzhia and Dnipro.\nIt is the first of three 48-hour ceasefires that both countries have committed to over the festive period, with the next over New Year and Orthodox Christmas.\n\"I don't believe 100% that we can have a calm time.\"\n\"I don't believe the war will finish soon, honestly.",
@@ -505,43 +493,31 @@
   },
   {
     "article": {
-      "id": "NDI=",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "summary": "Share US approves $12bn ballistic warning system for Saudi Arabia: What we know on social mediaThe administration of United States President Donald Trump has approved a potential $12bn deal to supply Saudi Arabia with a ballistic missile warning and satellite communications system as the kingdom\u2019s conflict with Yemen\u2019s Iran-backed Houthis persists.\nSaudi Arabia had requested to purchase ballistic missile warning satellites, satellite ground control stations and other communications security devices and communications equipment, according to the State Department.\nWhy would Saudi Arabia need this deal?\nThe attacks have forced the cancellation of major events in Saudi Arabia and curtailed flights at Riyadh airport, which was closed for weeks.\nHis secretary of state, Marco Rubio, reiterated that the US has a defence and security agreement with Saudi Arabia.",
+      "id": "NDE=",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "summary": "Share Trinidad and Tobago downgrades ties with Cuba as US tensions mount on social mediaCuba has condemned Trinidad and Tobago\u2019s decision to downgrade diplomatic relations with Havana after the Port of Spain government announced it had made arrangements to withdraw diplomatic personnel from the communist island nation.\nTrinidad and Tobago\u2019s Foreign Ministry said in a statement the country made the decision to downgrade diplomatic ties with Cuba \u201ceffective immediately\u201d and would provide additional information on consular services in \u201cdue course\u201d.\n\u201cThe measure being adopted today relates exclusively to diplomatic relations between the two States and will be implemented in accordance with international law.\nCuba\u2019s Foreign Ministry responded to the move, saying it reflects \u201ctotal submission to the US policy that this government has adopted\u201d.\n\u201cBy aligning itself with the policy of collective punishment and encirclement imposed by US imperialism against Cuba, the government of Trinidad and Tobago becomes complicit in the aggression against the Cuban people,\u201d the ministry alleged.",
       "category": "international",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T22:36:31Z",
+      "bias": "lean right",
+      "publishedAt": "2026-12-25T04:16:29Z",
+      "source": "Al Jazeera English"
+    }
+  },
+  {
+    "article": {
+      "id": "NDI=",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+      "title": "Ethiopia\u2019s Abiy warns Sudan\u2019s paramilitary RSF to stay away from border",
+      "summary": "Sudan\u2019s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.\nShare Ethiopia\u2019s Abiy warns Sudan\u2019s paramilitary RSF to stay away from border on social mediaEthiopia has warned Sudan\u2019s paramilitary Rapid Support Forces (RSF), who are fighting the Sudanese army, to stay away from its borders after Khartoum said drones from Ethiopia crossed into its airspace.\nIn a statement on Thursday, Sudan\u2019s Ministry of Foreign Affairs said drones originating from Ethiopian territory had targeted the villages of Basinda and Taya near Doka in eastern Gadarif state this week.\nSudanese authorities have been publicly alleging drone attacks from Ethiopian territory since at least March.\nAbiy also discussed \u201cdevelopments in the region\u201d by phone with Saudi Crown Prince Mohammed bin Salman, whose country has close ties with the Sudanese army, on Thursday, Saudi state media reported.",
+      "category": "international",
+      "bias": "left",
+      "publishedAt": "2026-12-24T18:01:52Z",
       "source": "Al Jazeera English"
     }
   },
   {
     "article": {
       "id": "NDM=",
-      "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy",
-      "title": "The German government risks losing the public on foreign policy",
-      "summary": "A majority of Germans reject a more active security role for their country, and a majority oppose military support for Ukraine.\nIs Europe\u2019s economically strongest country at risk of losing domestic legitimacy for its foreign policy?\nAdvertisementAs a result, public support for the fundamental direction of German foreign policy is wavering.\nOur poll shows that a majority of Germans reject a leading military role in Europe, preferring restraint in foreign policy.\nIf German support fails, Ukraine risks subjugation, which would drive millions of refugees into the EU and place Russian armed forces directly along NATO\u2019s central European borders.",
-      "category": "international",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T08:18:29Z",
-      "source": "Al Jazeera English"
-    }
-  },
-  {
-    "article": {
-      "id": "NDQ=",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "Iran has blamed the US for a drone strike in Iraq which killed three Iranians and an Iraqi said to be a senior commander of the powerful Iranian-backed Shia militia Kataib Hezbollah.\nPrime Minister Ali al-Zaidi denounced the strike as a \"heinous attack that violated Iraq's sovereignty\".\nIraqi militias also carried out attacks on US military and diplomatic facilities in Iraq, while US-Israeli strikes on their fighters and bases in Iraq reportedly killed dozens.\nOne source close to Kataib Hezbollah said they had arrived in Iraq that day, and that two of them were members of an IRGC intelligence unit.\nThe fourth person was a senior Kataib Hezbollah commander, according to the sources and Iranian state media.",
-      "category": "international",
-      "bias": "lean right",
-      "publishedAt": "2026-12-22T12:47:13Z",
-      "source": "BBC News"
-    }
-  },
-  {
-    "article": {
-      "id": "NDU=",
       "url": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html",
       "title": "Trump says chip export control bill could ignite a trade war",
       "summary": "President Trump signaled burgeoning resistance to signing a sweeping semiconductor export-control bill on Wednesday, telling The Wall Street Journal that the legislation could harm the US chips industry and ignite a trade war with China if it were to become law.\nThe president said the legislation would, if signed into law, \"likely cause a large-scale trade war, and worse,\" per The Wall Street Journal.\nThe Export Controls Modernization Act, the most sweeping export-control legislation to pass Congress since the 2018 Export Control Reform Act, combines language from three bills.\nPresident Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Fla., on Dec. 22, 2026.\nEverything else that I built up will end, also,\" Trump said to The Wall Street Journal.",
@@ -553,86 +529,122 @@
   },
   {
     "article": {
-      "id": "NDY=",
-      "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html",
-      "title": "Trump says chip export control bill could ignite a trade war",
-      "summary": "President Trump signaled burgeoning resistance to signing a sweeping semiconductor export-control bill on Wednesday, telling The Wall Street Journal that the legislation could harm the US chips industry and ignite a trade war with China if it were to become law.\nThe president said the legislation would, if signed into law, \"likely cause a large-scale trade war, and worse,\" per The Wall Street Journal.\nThe Export Controls Modernization Act, the most sweeping export-control legislation to pass Congress since the 2018 Export Control Reform Act, combines language from three bills.\nPresident Trump greets Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago in Palm Beach, Fla., on Dec. 22, 2026.\nEverything else that I built up will end, also,\" Trump said to The Wall Street Journal.",
+      "id": "NDQ=",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "summary": "French President Macron urges Tehran to stop \u2018hostile actions\u2019 as Paris blames the IRGC for hacks on supermarket fridges.\nIranian President Masoud Pezeshkian has \u201cstrongly rejected\u201d French accusations that Iran carried out cyberattacks on supermarkets in France during a phone call with President Emmanuel Macron.\nMacron said on X on Thursday that he had conveyed France\u2019s \u201cstrongest condemnation of Iran\u2019s hostile actions against France\u201d.\nBelgium pointed to the possibility of Iranian involvement, while Tehran has dismissed the accusations.\nAccording to the Iranian president\u2019s office, Pezeshkian accused French Foreign Minister Jean-Noel Barrot of \u201cdeepening existing rifts\u201d with his recent remarks.",
+      "category": "international",
+      "bias": "lean left",
+      "publishedAt": "2026-12-24T23:37:00Z",
+      "source": "Al Jazeera English"
+    }
+  },
+  {
+    "article": {
+      "id": "NDU=",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+      "summary": "President Donald Trump and first lady Melania Trump participate in a NORAD Tracks Santa operation call at his Mar-a-Lago estate in Palm Beach, Florida, on Thursday, Dec. 24, 2026.\nPresident Donald Trump and first lady Melania Trump participate in a NORAD Tracks Santa operation call at his Mar-a-Lago estate in Palm Beach, Florida, on Thursday, Dec. 24, 2026.\nPresident Donald Trump and first lady Melania Trump participate in a NORAD Tracks Santa operation call at his Mar-a-Lago estate in Palm Beach, Florida, on Thursday, Dec. 24, 2026.\nPresident Donald Trump told reporters Thursday that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.\n\"That's the other thing with the chip act -- that could drive these stocks down very substantially, which isn't good for us because we're making chips,\" Trump said.",
       "category": "technology",
-      "bias": "right",
-      "publishedAt": "2026-12-22T23:08:11Z",
-      "source": "Yahoo Entertainment"
+      "bias": "center",
+      "publishedAt": "2026-12-25T00:23:54Z",
+      "source": "Abcnews.com"
+    }
+  },
+  {
+    "article": {
+      "id": "NDY=",
+      "url": "https://rt-english.com/news/650516-2026-mark-death-of-diplomacy/",
+      "title": "What happens to diplomacy when the world no longer agrees on the rules?",
+      "summary": "Iran held firm and retaliated and, as we know, a global crisis ensued, one that remains unresolved ten months later.\nHowever, as long as international politics exists, diplomacy will remain indispensable.\nDiplomacy in recent decades, particularly in the field of conflict resolution, has had a distinctive character.\nThis provokes indignation, although from the standpoint of common sense and classical diplomacy, it\u2019s perfectly normal.\nFor those of us accustomed to diplomacy as it operated under a relatively stable international order after the Second World War, this transformation is understandably unsettling.",
+      "category": "international",
+      "bias": "left",
+      "publishedAt": "2026-12-23T21:27:35Z",
+      "source": "Rt-english.com"
     }
   },
   {
     "article": {
       "id": "NDc=",
-      "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests",
-      "title": "India bans \u2018overseas citizens\u2019, foreigners from antigovernment protests",
-      "summary": "People holding Overseas Citizen of India (OCI) cards and other foreign nationals barred from participating in strikes and protests.\nIndia has banned people holding Overseas Citizen of India (OCI) cards and foreign nationals from participating in strikes and protests against the government or development projects it is associated with.\nThe Election Commission of India and the BJP deny accusations that the revision was made to favour the right-wing party.\nAdvertisementThe opposition Indian National Congress party has condemned the government\u2019s protest ban on OCI cardholders and foreigners.\n\u201cThis ban by the Home Minister of India is the surest indicator as to how insecure the government is.\u201d",
-      "category": "international",
-      "bias": "left",
-      "publishedAt": "2026-12-22T11:52:13Z",
-      "source": "Al Jazeera English"
+      "url": "https://www.bbc.com/news/articles/cm200p74pq3eo",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "\"The Chinese are a very determined bunch of people.\nThey will find their own ways of getting around any of the restrictions or any of these chokeholds,\" Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said.",
+      "category": "technology",
+      "bias": "lean left",
+      "publishedAt": "2026-12-23T10:23:51Z",
+      "source": "BBC News"
     }
   },
   {
     "article": {
       "id": "NDg=",
-      "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
-      "title": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
-      "summary": "President Trump said Thursday that he will sign a bill tightening export controls on advanced AI chips, amid bipartisan concerns over the administration's response to allegations that Nvidia's technology has illegally made its way into China.\nAsked Tuesday whether he would sign the bill, Trump said, \"We'll see,\" adding, \"I'm looking at it now.\nPresident Trump signs a bipartisan farm bill at his Mar-a-Lago estate in Palm Beach, Fla., on Wednesday.\nNvidia CEO Jensen Huang is sworn in before testifying on Capitol Hill on Dec. 3.\nLess than two weeks later, on Nov. 23, the board reversed course and reinstated him as president, CEO and a board member.",
-      "category": "technology",
-      "bias": "lean left",
-      "publishedAt": "2026-12-22T12:46:05Z",
-      "source": "Yahoo Entertainment"
-    }
-  },
-  {
-    "article": {
-      "id": "NDk=",
-      "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
-      "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
-      "summary": "A federal judge on Wednesday issued a temporary stay blocking the Trump administration's plan to imminently deport more than 4,400 Somali refugees who do not yet have green cards.\nWhether the Trump administration is following the law or attempting to rewrite it to reach a desired end goal is up for debate.\nPresident Donald Trump, the White House said, was \"PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS,\" as well as \"STOPPING FRAUD [and] PROTECTING TAXPAYERS FROM SOMALI SCAMMERS.\"\nMost notably, the government specified it was zeroing in on refugees who had \"failed to obtain lawful permanent resident status,\" a.k.a.\nThat justification is complicated by the fact that many Somali refugees, who fled an ongoing civil war and severe food shortages, failed to obtain green cards because the Trump administration stopped processing them.",
-      "category": "immigration",
-      "bias": "center",
-      "publishedAt": "2026-12-23T21:00:35Z",
-      "source": "Reason"
-    }
-  },
-  {
-    "article": {
-      "id": "NTA=",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
-      "summary": "The United Nations Security Council has unanimously recommended senior official Catherine Pollard as caretaker secretary-general after 11 failed attempts to choose a permanent chief.\nLiberia\u2019s UN ambassador, Lewis Brown II, the council president, announced that the resolution was adopted on Monday during a private meeting by acclamation, meaning unanimously without a vote.\nPollard, 66, will become the first woman to lead the UN in its 81-year history if ratified by the 193-member General Assembly.\nA safe pair of handsCurrently under-secretary-general for management strategy, policy and compliance, Pollard has worked at the UN since 1989 and oversees its budget.\nShe cannot be considered for the permanent role, the resolution states.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know",
+      "title": "\u2018New wine in old bottles\u2019: EU, Israel agree to reset ties under Eisenkot",
+      "summary": "Share \u2018New wine in old bottles\u2019: EU, Israel agree to reset ties under Eisenkot on social mediaBrussels, Belgium \u2013 Shortly after Gadi Eisenkot was sworn in as prime minister of Israel earlier this month, European Union officials called for a reset of diplomatic relations which had deteriorated under his predecessor, Benjamin Netanyahu.\nSo what exactly does the reset of relations between the EU and Israel mean?\nIn the West Bank, the Eisenkot government has approved further illegal settlements.\nBut after three years of genocide in Gaza and as settler violence surged in the occupied West Bank, relations deteriorated sharply.\nNetanyahu\u2019s administration frequently criticised Kallas over her condemnation of Israeli military actions in Gaza and settlement expansion in the occupied West Bank.",
       "category": "international",
       "bias": "left",
-      "publishedAt": "2026-12-22T03:03:14Z",
+      "publishedAt": "2026-12-24T13:00:19Z",
       "source": "Al Jazeera English"
     }
   },
   {
     "article": {
+      "id": "NDk=",
+      "url": "https://www.cbc.ca/news/world/lana-nusseibeh-controversial-un-secretary-general-candidate-9.7472802",
+      "title": "Controversy swirls around candidate for UN secretary general as organization appoints caretaker leader",
+      "summary": "All P5 members must agree on a candidate for that person to take on the role of secretary general.\nAnt\u00f3nio Guterres has been the UN's secretary general since 2017 and is stepping down on Dec. 31 before returning to Portugal.\nHe added that such controversy over one secretary general candidate has \"not happened before.\"\n'The whole world should think of the future of the UN'Sudanese officials have publicly opposed Nusseibeh as a candidate for secretary general.\n\"I don't think any previous candidates for a secretary general to the UN or any international position have faced such opposition,\" he said.",
+      "category": "international",
+      "bias": "left",
+      "publishedAt": "2026-12-24T09:00:00Z",
+      "source": "CBC News"
+    }
+  },
+  {
+    "article": {
+      "id": "NTA=",
+      "url": "https://www.yahoo.com/news/world/articles/russia-launches-heavy-missile-attack-090558152.html",
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "summary": "\"Ahead of the agreed Christmas ceasefire, Russia is showing its utterly senseless evil and its desire to destroy lives,\" Zelenskiy said separately on X, urging Ukraine's foreign partners to show their support.\nZelenskiy also told the news outlet that Trump promised to expedite the delivery of Patriot interceptor missiles to Ukraine.\nAdvertisement AdvertisementIn Moscow, Kremlin spokesman Dmitry Peskov said Russia would observe the upcoming ceasefire if Ukraine also abided by it.\nAdvertisement AdvertisementUkrainian officials said Russian forces struck energy, water supply, heat-generation and logistics facilities \u200cin the latest attacks.\nAdvertisement AdvertisementIn Dnipropetrovsk region, in Ukraine's southeast, Russian artillery and drone attacks killed three people.",
+      "category": "international",
+      "bias": "left",
+      "publishedAt": "2026-12-23T09:05:58Z",
+      "source": "Yahoo Entertainment"
+    }
+  },
+  {
+    "article": {
       "id": "NTE=",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "summary": "The administration of United States President Donald Trump has approved a $12bn sale of ballistic missile warning and satellite communications systems to Saudi Arabia, amid the ongoing conflict with the Yemen-based Houthis.\nThe Houthis have since targeted energy infrastructure, airports and prominent residential buildings in Saudi Arabia, while the Saudi-led coalition has increased strikes on Houthi-controlled territories.\nIn March, Saudi Arabia and Ukraine signed a defence agreement that included expertise sharing on drones and air defence.\nThe latest approval comes after the US and Saudi Arabia signed a deal earlier this year to boost Riyadh\u2019s civilian nuclear programme.\nThe White House has said the deal will not move forward unless Saudi Arabia normalises ties with Israel under the Abraham Accords, a prospect Riyadh has long opposed.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "summary": "This week, Ethiopia demanded more than $22.5bn in compensation from Egypt, which it accuses of blocking foreign funding for more than 23 water projects on the river.\nAddis Ababa wants Cairo to pay for losses claimed by Ethiopia, stop obstructing its hydroelectric megaprojects and provide guarantees that it won\u2019t block future financing and development efforts.\nEthiopia also wants countries on the Nile Basin, particularly Sudan and Egypt, to help pay for conservation it has funded along the river.\nAdvertisementIn addition to the study, Addis Ababa created a national committee in October to assess projects Ethiopia says were \u201cblocked or obstructed by Egyptians\u201d.\nEgyptian Irrigation Minister Hani Sewilam fired back, accusing Addis Ababa of making \u201cfalse allegations\u201d.",
       "category": "international",
       "bias": "lean left",
-      "publishedAt": "2026-12-22T15:06:08Z",
+      "publishedAt": "2026-12-24T16:57:21Z",
       "source": "Al Jazeera English"
     }
   },
   {
     "article": {
       "id": "NTI=",
-      "url": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/",
-      "title": "Apple Forced to Declare App Store Violations on Its Own Website",
-      "summary": "Apple has posted a government-mandated statement on its own website detailing how its App Store practices violated South Korean law.\nVisitors to the App Store page on Apple's South Korean website now see the notice immediately below the navigation bar.\nApple also published the December 19 notice as a standalone App Store story.\nIn 2022, Apple began allowing developers to use third-party payment processors in South Korea to comply with a law passed the previous year.\nApple told Korean news agency News1 on Sunday that it still disagrees with the ruling and is considering its legal options.",
-      "category": "technology",
+      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
+      "title": "Eisenkot talks with top US Democrats, seeks \u2018broad\u2019 support for Israel",
+      "summary": "Israeli Prime Minister Gadi Eisenkot has spoken with top Democratic leadership in Congress, just days after meeting with US President Donald Trump at the American leader\u2019s Mar-a-Lago estate in Florida.\nIn both conversations, Eisenkot reaffirmed his government\u2019s commitment to \u201cTrump\u2019s 20-point plan\u201d for Gaza and the \u201cdismantling\u201d of Hamas.\nAt Eisenkot\u2019s meeting with Trump, the US president said he would support Israeli military action against Hamas if the armed group refused to disarm.\nIn his call with Jeffries, Eisenkot\u2019s office said the Israeli leader \u201cemphasized that he intends to work to ensure broad American support for Israel\u201d.\nEisenkot, according to the prime minister\u2019s readout, thanked both Jeffries and Schumer for their \u201clongstanding support for Israel\u201d.",
+      "category": "international",
+      "bias": "left",
+      "publishedAt": "2026-12-25T03:07:41Z",
+      "source": "Al Jazeera English"
+    }
+  },
+  {
+    "article": {
+      "id": "NTM=",
+      "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs",
+      "title": "\u2018Outrageous\u2019: Florida blacklists EU nations over Israeli settlement curbs",
+      "summary": "The expansion of anti-boycott legislation has been pushed by the Israeli government.\nThe move comes amid a push by the Israeli government and its lobby to pressure US states into introducing or expanding anti-boycott legislation.\nAdvertisementIn September, New York authorities put out a statement clarifying their anti-boycott legislation did not apply to foreign governments.\nAirbnb was similarly targeted after announcing plans in 2018 to remove approximately 200 listings in illegal Israeli settlements in the occupied West Bank.\nRepublican Congressman Randy Fine, a former Florida state legislator, threatened to use the state\u2019s anti-boycott laws against them.",
+      "category": "international",
       "bias": "lean left",
-      "publishedAt": "2026-12-22T14:31:41Z",
-      "source": "MacRumors"
+      "publishedAt": "2026-12-23T08:42:43Z",
+      "source": "Al Jazeera English"
     }
   }
 ]

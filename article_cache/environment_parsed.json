@@ -1,22 +1,22 @@
 [
   {
     "id": "Mjk=",
-    "url": "https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/",
-    "title": "Here are the stunning climate records Earth broke this year",
-    "summary": "The temperature was 1.65 degrees C (2.97 degrees F) above the preindustrial average for the month, according to the World Meteorological Association.\nThe contiguous U.S. sweltered through its warmest meteorological summer, June through August, in the 132-year record, breaking the previous one by 0.2 degrees C (0.4 degrees F).\nJune to August in the region averaged a whopping 2.54 degrees C (4.57 degrees F) above historical levels.\nAt 14.278 million square kilometers, it was the lowest in the satellite record, according to the Alaska Climate Research Center.\nAnd November 19 to December 2 saw the 14 largest daily anomalies on record compared with the 1850\u20131900 average, according to climate researcher Zeke Hausfather.",
+    "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
+    "title": "US AI data centers are lining up 130 new gas power plants \u2014 enough to match Canada's entire 2024 greenhouse gas emissions",
+    "summary": "A new assessment identifies 130 proposed gas power projects intended to supply electricity to data centers, potentially generating substantial greenhouse gas emissions.\nTheir combined generating capacity could reach 191 gigawatts, with projected emissions potentially matching Canada's total output in 2024.\nNevertheless, forecasts suggest natural gas consumption by American AI facilities could increase substantially as computing requirements continue growing through 2035.\nBy that year, the country's AI data centers could consume more natural gas than most individual countries, potentially ranking fifth globally among consumers.\nGeothermal power and small modular nuclear reactors offer alternative electricity sources for data centers, potentially reducing their dependence on natural gas.",
     "category": "environment",
-    "bias": "left",
-    "publishedAt": "2026-12-22T11:00:00Z",
-    "source": "Scientific American"
+    "bias": "lean right",
+    "publishedAt": "2026-12-25T00:40:00Z",
+    "source": "TechRadar"
   },
   {
     "id": "MzA=",
-    "url": "https://grist.org/science/microplastics-are-changing-clouds-and-possibly-the-climate/",
-    "title": "Microplastics are changing clouds \u2014 and possibly the climate",
-    "summary": "Its presence in clouds, however, has spurred a new concern: Are the tiny pieces of plastic floating in the atmosphere influencing our climate, too?\nHere's HowUp in the clouds, water doesn\u2019t freeze at zero degrees Celsius, or 32 degrees Fahrenheit.\nSomewhere in between, there are mixed-phase clouds such as puffy cumulus clouds, which are made of both liquid water and ice.\n\u201cThat means that ice clouds tend to be more transparent,\u201d Kanji said, allowing more sunlight to come through and heat Earth\u2019s surface.\nHere's HowWhile scientists such as Revell are trying to model the impact of microplastics in the clouds on the global climate, it\u2019s not an easy task.",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_campaign=rss",
+    "title": "Anatomy of El Nino 2026",
+    "summary": "Available for 31 daysAs El Nino reaches its expected maximum, Roland Pease hears from experts at the annual American Geophysical Union meeting about the science of this Pacific climate phenomenon, the role of global warming in its intensity this year, and how they are tracking its impacts across much of the globe.\nProgramme Website",
     "category": "environment",
-    "bias": "center",
-    "publishedAt": "2026-12-22T09:15:00Z",
-    "source": "Grist"
+    "bias": "lean left",
+    "publishedAt": "2026-12-24T21:00:00Z",
+    "source": "BBC News"
   }
 ]
