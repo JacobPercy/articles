@@ -1,6 +1,6 @@
 [
   {
-    "id": "Mjk=",
+    "id": "MzM=",
     "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
     "title": "US AI data centers are lining up 130 new gas power plants \u2014 enough to match Canada's entire 2024 greenhouse gas emissions",
     "summary": "A new assessment identifies 130 proposed gas power projects intended to supply electricity to data centers, potentially generating substantial greenhouse gas emissions.\nTheir combined generating capacity could reach 191 gigawatts, with projected emissions potentially matching Canada's total output in 2024.\nNevertheless, forecasts suggest natural gas consumption by American AI facilities could increase substantially as computing requirements continue growing through 2035.\nBy that year, the country's AI data centers could consume more natural gas than most individual countries, potentially ranking fifth globally among consumers.\nGeothermal power and small modular nuclear reactors offer alternative electricity sources for data centers, potentially reducing their dependence on natural gas.",
@@ -10,13 +10,33 @@
     "source": "TechRadar"
   },
   {
-    "id": "MzA=",
+    "id": "MzQ=",
     "url": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_campaign=rss",
     "title": "Anatomy of El Nino 2026",
-    "summary": "Available for 31 daysAs El Nino reaches its expected maximum, Roland Pease hears from experts at the annual American Geophysical Union meeting about the science of this Pacific climate phenomenon, the role of global warming in its intensity this year, and how they are tracking its impacts across much of the globe.\nProgramme Website",
+    "summary": "Available for 30 daysAs El Nino reaches its expected maximum, Roland Pease hears from experts at the annual American Geophysical Union meeting about the science of this Pacific climate phenomenon, the role of global warming in its intensity this year, and how they are tracking its impacts across much of the globe.\nProgramme Website",
     "category": "environment",
     "bias": "lean left",
     "publishedAt": "2026-12-24T21:00:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "MzY=",
+    "url": "https://rt-english.com/news/650540-west-dictates-green-future/",
+    "title": "The Arctic is thawing. Russia won\u2019t let the West dictate its response \u2014 RT World News",
+    "summary": "BRICS+ nations acknowledge that technological and industrial changes are necessary.\nAs a northern nation and the world\u2019s primary Arctic state, Russia feels the consequences of climate change more acutely than others.\nThe BRICS+ approach to the energy transition: Less noise, more actionIt is safe to say that this approach is already being put into practice by BRICS+ nations.\nAs we can see, BRICS+ is already implementing the energy transition.\nBRICS+ countries are simply following their own path.",
+    "category": "environment",
+    "bias": "right",
+    "publishedAt": "2026-12-24T18:24:28Z",
+    "source": "Rt-english.com"
+  },
+  {
+    "id": "Mzk=",
+    "url": "https://www.bbc.co.uk/news/articles/cxvggl1gqmlzo",
+    "title": "All 18 Thanet beaches reopen after oil pollution spill",
+    "summary": "All beaches that closed in Thanet following an oil pollution incident on the Kent coast have now reopened, the council has said.\nThanet District Council closed 18 beaches on 11 November \"to protect the public\" after oil deposits were discovered along the coastline.\nA council statement said: \"All affected beaches are now open, though beach users should be aware that some small oil deposits may remain on all beaches.\n\"Oil deposits may be covered by sand and not be immediately visible.\nFollow BBC Kent on Facebook, external, X, external, and on Instagram, external and listen to BBC Radio Kent on Sounds.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-24T16:08:39Z",
     "source": "BBC News"
   }
 ]
