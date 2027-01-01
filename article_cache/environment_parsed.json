@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "MzQ=",
+    "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "title": "The EPA won\u2019t pull the plug on its online archive just yet",
+    "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it\u2019s going to keep the repository of tens of thousands of historical records alive for now.\nThe EPA website now says that \u201cthe EPA Archive is under review.\nDuring this review, the Archive collection will remain available and searchable\u201d using the search function on the webpage.\nWhen asked about the new timeline, the EPA did not share an updated sunset date for the entire archive.\n\u201cWe are concerned that the agency\u2019s planned sunsetting of this archive will undermine EPA\u2019s credibility and reduce the public\u2019s trust in EPA decision-making.",
+    "category": "environment",
+    "bias": "left",
+    "publishedAt": "2026-12-30T22:59:07Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MzU=",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "summary": "For much of Tuesday 23 June, the engineers responsible for keeping Britain's lights on were relatively relaxed.\nAs French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.\nWithin a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.\nBy around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits.\nSo is keeping Britain's lights on becoming more precarious?",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-31T00:07:05Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "Mzg=",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy0xwxn90lo",
+    "title": "How this year's hot weather affected the sugar in your tea",
+    "summary": "Most of us use sugar every day, whether it is stirred into a cup of tea, sprinkled on cereal or baked into your favourite treat.\nBut while it is a household staple for most, many may not realise much of Britain's sugar starts life as a root vegetable growing in fields across the East Midlands.\nAbout 1.5 million tonnes of sugar beet is processed at the British Sugar factory in Newark, Nottinghamshire, every year.\nHowever, after the hottest and driest year on record in England, farmers say growing the sugar beet crop has become increasingly challenging.\nThe BBC visited the British Sugar site to see how the crop becomes the sugar we see on supermarket shelves - as well as the impact this year's weather has had.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-30T06:06:22Z",
+    "source": "BBC News"
+  }
+]
