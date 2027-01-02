@@ -1,6 +1,6 @@
 [
   {
-    "id": "MzQ=",
+    "id": "MzA=",
     "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
     "title": "The EPA won\u2019t pull the plug on its online archive just yet",
     "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it\u2019s going to keep the repository of tens of thousands of historical records alive for now.\nThe EPA website now says that \u201cthe EPA Archive is under review.\nDuring this review, the Archive collection will remain available and searchable\u201d using the search function on the webpage.\nWhen asked about the new timeline, the EPA did not share an updated sunset date for the entire archive.\n\u201cWe are concerned that the agency\u2019s planned sunsetting of this archive will undermine EPA\u2019s credibility and reduce the public\u2019s trust in EPA decision-making.",
@@ -10,7 +10,17 @@
     "source": "The Verge"
   },
   {
-    "id": "MzU=",
+    "id": "MzE=",
+    "url": "https://www.nydailynews.com/2026/12/31/prince-william-pay-cut-duchy-cornwall-reinvest-sustainable-communities/",
+    "title": "Prince William takes $3M pay cut as his duchy reinvests in sustainability",
+    "summary": "Great Britain's Prince William saw a few million dollars shaved off his annual take as Duke of Cornwall this past year, according to the latest report from the Duchy of Cornwall.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-31T22:40:00Z",
+    "source": "New York Daily News"
+  },
+  {
+    "id": "MzI=",
     "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
     "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
     "summary": "For much of Tuesday 23 June, the engineers responsible for keeping Britain's lights on were relatively relaxed.\nAs French electricity prices soared, traders at the National Energy System Operator (Neso) began selling British power across the undersea cables connecting us to continental Europe.\nWithin a couple of hours, the swing from importing to exporting electricity had deprived Britain's grid operators of power they had been counting on - equivalent to almost a sixth of national demand.\nBy around 7pm, grid frequency - a measure of the balance between supply and demand - had fallen below normal operating limits.\nSo is keeping Britain's lights on becoming more precarious?",
@@ -20,13 +30,53 @@
     "source": "BBC News"
   },
   {
-    "id": "Mzg=",
+    "id": "MzM=",
+    "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "title": "What made California storms bad enough to postpone the Rose Parade",
+    "summary": "Posts from this author will be added to your daily email digest and your homepage feed.\nCalifornia is reeling from unrelenting rain with a series of storms battering the state through New Years\u2019 Day.\nWith the National Weather Service (NWS) forecasting \u201cextreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\u201d officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since 1890.\n\u201cWe have determined that hosting the parade that day is not a safe or viable option,\u201d Rose Parade organizers determined on Wednesday.\nThese conditions have enabled a river of water vapor in the atmosphere fueling these storms to draw more moisture from the Pacific ocean.",
+    "category": "environment",
+    "bias": "left",
+    "publishedAt": "2026-12-31T19:24:54Z",
+    "source": "The Verge"
+  },
+  {
+    "id": "MzQ=",
     "url": "https://www.bbc.co.uk/news/articles/cmwy0xwxn90lo",
     "title": "How this year's hot weather affected the sugar in your tea",
     "summary": "Most of us use sugar every day, whether it is stirred into a cup of tea, sprinkled on cereal or baked into your favourite treat.\nBut while it is a household staple for most, many may not realise much of Britain's sugar starts life as a root vegetable growing in fields across the East Midlands.\nAbout 1.5 million tonnes of sugar beet is processed at the British Sugar factory in Newark, Nottinghamshire, every year.\nHowever, after the hottest and driest year on record in England, farmers say growing the sugar beet crop has become increasingly challenging.\nThe BBC visited the British Sugar site to see how the crop becomes the sugar we see on supermarket shelves - as well as the impact this year's weather has had.",
     "category": "environment",
     "bias": "center",
     "publishedAt": "2026-12-30T06:06:22Z",
+    "source": "BBC News"
+  },
+  {
+    "id": "Mzg=",
+    "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "title": "Here are the climate highs and lows of 2026",
+    "summary": "Global greenhouse-gas emissions are projected to fall by about 0.4% in 2026.\nBut there are still reasons to be optimistic about this measure of how the world is doing on climate change.\nEnergy demand is rising around the world, but most of that new demand is being met with cleaner power sources.\nEVs and solar and wind power are expected to offset between 64% and 79% of the emissions associated with increasing power demand through 2028.\nThe bottom line: We have a lot of the solutions at hand to address the climate crisis, and they\u2019re helping to turn things around.",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-30T10:00:00Z",
+    "source": "MIT Technology Review"
+  },
+  {
+    "id": "NDA=",
+    "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+    "title": "How Copenhagen charts a path forward for clean shipping",
+    "summary": "Moving forward, shipping hubs like Copenhagen must store low-emissions fuels like ammonia or methanol to resupply a new generation of ships that have already ditched dirty petroleum-based fuels.\nIt\u2019s not the first time the city has found itself at the cusp of a technological transformation for shipping.\nWe duck into a bakery and then find a picnic table, where we munch on pastries and watch workers next door use a massive elevator to lower a small boat from storage.\nI ask if there\u2019s any specific low-\u00ademissions technology that he views as most promising.\n\u201cWhat I want the industry to be super bullish about is being more energy efficient,\u201d he says.",
+    "category": "environment",
+    "bias": "left",
+    "publishedAt": "2026-12-31T10:00:00Z",
+    "source": "MIT Technology Review"
+  },
+  {
+    "id": "NDE=",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o",
+    "title": "Butterfly numbers booming in an 'unlikely spot' in Swanage",
+    "summary": "Butterfly numbers, including some of Britain's rarest species, are booming in an \"unlikely spot\" in Dorset.\nThe National Trust said 50 years of surveys found the hills either side of a road in Swanage were home to the rare Adonis blue, along with a number of other species.\nOverall butterfly numbers at the site have increased by 60% since volunteers began monitoring in 1976.\nDr Martin Warren, former chief executive of Butterfly Conservation, who authored a report on the findings, said it was \"one of the richest butterfly sites in the country\".",
+    "category": "environment",
+    "bias": "center",
+    "publishedAt": "2026-12-30T14:14:11Z",
     "source": "BBC News"
   }
 ]
